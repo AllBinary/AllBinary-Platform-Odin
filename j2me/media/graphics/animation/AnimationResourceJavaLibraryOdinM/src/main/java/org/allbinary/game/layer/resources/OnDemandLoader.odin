@@ -85,9 +85,9 @@ OnDemandLoader__m_initAll_2 :: proc(this: i64, p_imageCache: i64, p_loadingStrin
         l_onDemandResources: i64 = 0;
         if true {
             l_onDemandIndex: i64 = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-            jfirst_N68436 := true;
+            jfirst_N68463 := true;
             for {
-                jfirst_N68436 = false;
+                jfirst_N68463 = false;
                 if !jt(jb(jr_predec(&l_onDemandIndex) >= 0)) { break; }
             l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
             if jexc != 0 { break; }
@@ -116,9 +116,9 @@ OnDemandLoader__m_initLevel_4 :: proc(this: i64, p_layerPlacementInterfaceBasicA
         l_onDemandResources: i64 = 0;
         if true {
             l_onDemandIndex: i64 = jr_alen(l_onDemandArray);
-            jfirst_N69060 := true;
+            jfirst_N69087 := true;
             for {
-                jfirst_N69060 = false;
+                jfirst_N69087 = false;
                 if !jt(jb(jr_predec(&l_onDemandIndex) >= 0)) { break; }
             l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
             if jexc != 0 { break; }

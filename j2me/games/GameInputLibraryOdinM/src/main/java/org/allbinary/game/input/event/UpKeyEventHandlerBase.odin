@@ -93,9 +93,9 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1 :: proc(this: i64, p_eventObject:
     l_eventObject: i64 = p_eventObject;
         if true {
             l_index: i64 = jm_size_0(UpKeyEventHandlerBase__uget_list(this));
-            jfirst_N67622 := true;
+            jfirst_N67642 := true;
             for {
-                jfirst_N67622 = false;
+                jfirst_N67642 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             for {
                 l_playerGameInput: i64 = jr_aget(jgetf_objectArray(UpKeyEventHandlerBase__uget_list(this)), l_index);
@@ -155,12 +155,12 @@ UpKeyEventHandlerBase__m_toString_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68732 := true;
+            jfirst_N68752 := true;
             for {
-                if !jfirst_N68732 {
+                if !jfirst_N68752 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68732 = false;
+                jfirst_N68752 = false;
                 if !jt(jb(l_index < jm_size_0(UpKeyEventHandlerBase__uget_list(this)))) { break; }
             for {
                 l_eventListenerInterface: i64 = jm_get_1(UpKeyEventHandlerBase__uget_list(this), l_index);

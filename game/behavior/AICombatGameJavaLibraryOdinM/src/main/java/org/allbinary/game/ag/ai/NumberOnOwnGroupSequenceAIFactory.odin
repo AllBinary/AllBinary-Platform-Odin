@@ -62,12 +62,12 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4 :: proc(this: i64, p_hashtabl
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68178 := true;
+            jfirst_N68212 := true;
             for {
-                if !jfirst_N68178 {
+                if !jfirst_N68212 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68178 = false;
+                jfirst_N68212 = false;
                 if !jt(jb(l_index < jr_alen(l_integerArray))) { break; }
             l_integerCanBeNull: i64 = jm_get_1(l_hashtable, jr_aget(l_integerArray, l_index));
             if jexc != 0 { break; }
@@ -107,12 +107,12 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4 :: proc(this: i64, p_hashtabl
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68942 := true;
+            jfirst_N68976 := true;
             for {
-                if !jfirst_N68942 {
+                if !jfirst_N68976 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68942 = false;
+                jfirst_N68976 = false;
                 if !jt(jb(l_index < jr_alen(l_numberOnSameTeam))) { break; }
             jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }

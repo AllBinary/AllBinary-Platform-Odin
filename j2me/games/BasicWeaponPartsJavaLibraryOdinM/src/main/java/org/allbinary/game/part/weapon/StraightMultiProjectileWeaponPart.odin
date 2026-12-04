@@ -93,12 +93,12 @@ StraightMultiProjectileWeaponPart__m_processScore_5 :: proc(this: i64, p_allbina
         l_next: i64 = ji(0 - l_halfWidth);
         if true {
             l_index: i64 = 0;
-            jfirst_N71890 := true;
+            jfirst_N71970 := true;
             for {
-                if !jfirst_N71890 {
+                if !jfirst_N71970 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71890 = false;
+                jfirst_N71970 = false;
                 if !jt(jb(l_index < StraightMultiProjectileWeaponPart__uget_total(this))) { break; }
             l_sine = (jlmul(l_next, jm_sin_1(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)));
             if jexc != 0 { break; }

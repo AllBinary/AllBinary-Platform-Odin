@@ -56,12 +56,12 @@ SmallLongFactory__m_initWithRange_2 :: proc(this: i64, p_value: i64, p_negativeV
     l_negativeValue: i64 = p_negativeValue;
         if true {
             l_index: i64 = ji(l_value - 1);
-            jfirst_N66109 := true;
+            jfirst_N66110 := true;
             for {
-                if !jfirst_N66109 {
+                if !jfirst_N66110 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66109 = false;
+                jfirst_N66110 = false;
                 if !jt(jb(l_index >= SmallLongFactory__uget_lastMin(this))) { break; }
             jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji(l_index + SmallLongFactory__uget_NEGATIVE_MAX(this)), Long__new_1(l_index));
             if jexc != 0 { break; }
@@ -70,12 +70,12 @@ SmallLongFactory__m_initWithRange_2 :: proc(this: i64, p_value: i64, p_negativeV
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(l_negativeValue - 1);
-            jfirst_N66270 := true;
+            jfirst_N66271 := true;
             for {
-                if !jfirst_N66270 {
+                if !jfirst_N66271 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66270 = false;
+                jfirst_N66271 = false;
                 if !jt(jb(l_index >= SmallLongFactory__uget_lastNegativeMin(this))) { break; }
             jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1(ji(0 - l_index)));
             if jexc != 0 { break; }
@@ -96,12 +96,12 @@ SmallLongFactory__m_init_0 :: proc(this: i64) -> i64 {
             if jt(jb(jt(jb(SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this))) || jt(jb(SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this))))) {
                 if true {
                     l_index: i64 = ji(SmallLongFactory__uget_POSITIVE_MAX(this) - 1);
-                    jfirst_N66730 := true;
+                    jfirst_N66731 := true;
                     for {
-                        if !jfirst_N66730 {
+                        if !jfirst_N66731 {
                             l_index = ji(l_index - 1);
                         }
-                        jfirst_N66730 = false;
+                        jfirst_N66731 = false;
                         if !jt(jb(l_index >= SmallLongFactory__uget_lastMin(this))) { break; }
                     jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji(l_index + SmallLongFactory__uget_NEGATIVE_MAX(this)), Long__new_1(l_index));
                     if jexc != 0 { break; }
@@ -110,12 +110,12 @@ SmallLongFactory__m_init_0 :: proc(this: i64) -> i64 {
                 if jexc != 0 { return 0; }
                 if true {
                     l_index: i64 = ji(SmallLongFactory__uget_NEGATIVE_MAX(this) - 1);
-                    jfirst_N66894 := true;
+                    jfirst_N66895 := true;
                     for {
-                        if !jfirst_N66894 {
+                        if !jfirst_N66895 {
                             l_index = ji(l_index - 1);
                         }
-                        jfirst_N66894 = false;
+                        jfirst_N66895 = false;
                         if !jt(jb(l_index >= SmallLongFactory__uget_lastNegativeMin(this))) { break; }
                     jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1(ji(0 - l_index)));
                     if jexc != 0 { break; }

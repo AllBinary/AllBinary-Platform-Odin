@@ -177,7 +177,7 @@ InputPersistance__m_loadAll_1 :: proc(this: i64, p_abeClientInformation: i64) ->
             if jexc != 0 { return 0; }
         }
         if true {
-            jsave_N68466 := jexc;
+            jsave_N68497 := jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)));
@@ -185,7 +185,7 @@ InputPersistance__m_loadAll_1 :: proc(this: i64, p_abeClientInformation: i64) ->
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N68466; }
+            if jexc == 0 { jexc = jsave_N68497; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -218,12 +218,12 @@ InputPersistance__m_save_2 :: proc(this: i64, p_abeClientInformation: i64, p_has
             l_size: i64 = jr_alen(l_inputObjectArray);
             if true {
                 l_index: i64 = 0;
-                jfirst_N71772 := true;
+                jfirst_N71803 := true;
                 for {
-                    if !jfirst_N71772 {
+                    if !jfirst_N71803 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71772 = false;
+                    jfirst_N71803 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_gameActionInput = jr_aget(l_inputObjectArray, l_index);
                 if jexc != 0 { break; }
@@ -231,12 +231,12 @@ InputPersistance__m_save_2 :: proc(this: i64, p_abeClientInformation: i64, p_has
                 if jexc != 0 { break; }
                 if true {
                     l_index2: i64 = 0;
-                    jfirst_N71909 := true;
+                    jfirst_N71940 := true;
                     for {
-                        if !jfirst_N71909 {
+                        if !jfirst_N71940 {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        jfirst_N71909 = false;
+                        jfirst_N71940 = false;
                         if !jt(jb(l_index2 < jm_size_0(l_list))) { break; }
                     l_gameActionInputIdAsString: i64 = jm_toString_0(jm_getAt_1(l_smallIntegerSingletonFactory, jm_getId_0(l_gameActionInput)));
                     if jexc != 0 { break; }
@@ -269,7 +269,7 @@ InputPersistance__m_save_2 :: proc(this: i64, p_abeClientInformation: i64, p_has
             if jexc != 0 { return 0; }
         }
         if true {
-            jsave_N70984 := jexc;
+            jsave_N71015 := jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
@@ -277,7 +277,7 @@ InputPersistance__m_save_2 :: proc(this: i64, p_abeClientInformation: i64, p_has
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N70984; }
+            if jexc == 0 { jexc = jsave_N71015; }
         }
         if jexc != 0 { return 0; }
     return 0;

@@ -76,15 +76,15 @@ GameKeyEventFactory__m_init_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = GameKeyEventFactory__uget_MAX_SOURCES(this);
-            jfirst_N67202 := true;
+            jfirst_N67212 := true;
             for {
-                jfirst_N67202 = false;
+                jfirst_N67212 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             if true {
                 l_index2: i64 = l_size;
-                jfirst_N67210 := true;
+                jfirst_N67220 := true;
                 for {
-                    jfirst_N67210 = false;
+                    jfirst_N67220 = false;
                     if !jt(jb(jr_predec(&l_index2) >= 0)) { break; }
                 jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2));
                 if jexc != 0 { break; }

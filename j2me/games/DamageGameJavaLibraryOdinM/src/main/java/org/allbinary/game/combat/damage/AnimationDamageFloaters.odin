@@ -50,12 +50,12 @@ AnimationDamageFloaters__init_4 :: proc(this: i64, p_layerInterface: i64, p_anim
         AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray);
         if true {
             l_index: i64 = ji(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1);
-            jfirst_N68367 := true;
+            jfirst_N68401 := true;
             for {
-                if !jfirst_N68367 {
+                if !jfirst_N68401 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68367 = false;
+                jfirst_N68401 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_setFrame_1(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji(jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1));
             if jexc != 0 { break; }
@@ -97,12 +97,12 @@ AnimationDamageFloaters__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 l_index: i64 = 0;
-                jfirst_N69095 := true;
+                jfirst_N69129 := true;
                 for {
-                    if !jfirst_N69095 {
+                    if !jfirst_N69129 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69095 = false;
+                    jfirst_N69129 = false;
                     if !jt(jb(l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))) { break; }
                 l_animationInterface: i64 = jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index);
                 if jexc != 0 { break; }

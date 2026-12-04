@@ -91,12 +91,12 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0 :: proc(this: i64) -> i64 
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N71769 := true;
+            jfirst_N71845 := true;
             for {
-                if !jfirst_N71769 {
+                if !jfirst_N71845 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71769 = false;
+                jfirst_N71845 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_anyType: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

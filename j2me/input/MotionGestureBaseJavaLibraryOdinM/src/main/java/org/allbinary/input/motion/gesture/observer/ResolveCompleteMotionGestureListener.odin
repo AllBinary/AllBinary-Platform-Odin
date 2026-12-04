@@ -68,12 +68,12 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1 :: proc(this:
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(l_size - 1);
-            jfirst_N68316 := true;
+            jfirst_N68348 := true;
             for {
-                if !jfirst_N68316 {
+                if !jfirst_N68348 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68316 = false;
+                jfirst_N68348 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_association: i64 = jr_aget(jgetf_objectArray(l_commandActionsList), l_index);
             if jexc != 0 { break; }

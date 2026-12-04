@@ -69,12 +69,12 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2 :: 
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68067 := true;
+            jfirst_N68096 := true;
             for {
-                if !jfirst_N68067 {
+                if !jfirst_N68096 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68067 = false;
+                jfirst_N68096 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_featureInterface: i64 = jr_aget(jgetf_objectArray(l_featureReleaseList), l_index);
             if jexc != 0 { break; }
@@ -103,12 +103,12 @@ FeaturedResourceRelativeRelationshipFactory__m_duplicate_2 :: proc(this: i64, p_
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68659 := true;
+            jfirst_N68688 := true;
             for {
-                if !jfirst_N68659 {
+                if !jfirst_N68688 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68659 = false;
+                jfirst_N68688 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_relativeRelationship: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

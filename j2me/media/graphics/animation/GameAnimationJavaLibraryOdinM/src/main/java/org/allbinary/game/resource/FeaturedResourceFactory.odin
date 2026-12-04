@@ -82,12 +82,12 @@ FeaturedResourceFactory__m_init_1 :: proc(this: i64, p_level: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68052 := true;
+            jfirst_N68071 := true;
             for {
-                if !jfirst_N68052 {
+                if !jfirst_N68071 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68052 = false;
+                jfirst_N68071 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_featureInterface: i64 = jr_aget(jgetf_objectArray(FeaturedResourceFactory__uget_list(this)), l_index);
             if jexc != 0 { break; }

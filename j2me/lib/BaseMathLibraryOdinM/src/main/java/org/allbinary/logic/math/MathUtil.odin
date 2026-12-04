@@ -55,10 +55,10 @@ MathUtil__m_sqrt_1 :: proc(this: i64, p_value: i64) -> i64 {
         }
         l_accumulated: i64 = jishr(l_value, 1);
         l_result: i64 = jishr((ji(l_accumulated + (jidiv(l_value, l_accumulated)))), 1);
-        jfirst_N66095 := true;
+        jfirst_N66096 := true;
         for {
-            if !jfirst_N66095 && !jt(jb(l_accumulated > l_result)) { break; }
-            jfirst_N66095 = false;
+            if !jfirst_N66096 && !jt(jb(l_accumulated > l_result)) { break; }
+            jfirst_N66096 = false;
             l_accumulated = l_result;
             l_result = jishr((ji(l_accumulated + (jidiv(l_value, l_accumulated)))), 1);
         }
@@ -76,12 +76,12 @@ MathUtil__m_sqrtd_1 :: proc(this: i64, p_x: i64) -> i64 {
         l_result: i64 = jl2d(l_x);
         if true {
             l_index: i64 = 0;
-            jfirst_N66451 := true;
+            jfirst_N66452 := true;
             for {
-                if !jfirst_N66451 {
+                if !jfirst_N66452 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66451 = false;
+                jfirst_N66452 = false;
                 if !jt(jb(l_index < MathUtil__uget_ACCURACY(this))) { break; }
             l_result = jd(jf((jd(jf(l_result) + jf((jd(jf(jl2d(l_x)) / jf(l_result))))))) / jf(jd(2.0)));
             }

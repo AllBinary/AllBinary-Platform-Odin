@@ -80,9 +80,9 @@ CommandCurrentSelectionForm__m_initAnimations_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this));
-            jfirst_N69077 := true;
+            jfirst_N69120 := true;
             for {
-                jfirst_N69077 = false;
+                jfirst_N69120 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, l_nullAnimation);
             if jexc != 0 { break; }
@@ -91,9 +91,9 @@ CommandCurrentSelectionForm__m_initAnimations_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this));
-            jfirst_N69191 := true;
+            jfirst_N69234 := true;
             for {
-                jfirst_N69191 = false;
+                jfirst_N69234 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, l_nullAnimation);
             if jexc != 0 { break; }
@@ -106,9 +106,9 @@ CommandCurrentSelectionForm__m_addAll_1 :: proc(this: i64, p_items: i64) -> i64 
     l_items: i64 = p_items;
         if true {
             l_index: i64 = jr_alen(l_items);
-            jfirst_N69330 := true;
+            jfirst_N69373 := true;
             for {
-                jfirst_N69330 = false;
+                jfirst_N69373 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_addAt_2(this, l_index, jr_aget(l_items, l_index));
             if jexc != 0 { break; }
@@ -154,9 +154,9 @@ CommandCurrentSelectionForm__m_updateAll_2 :: proc(this: i64, p_graphics: i64, p
     l_items: i64 = p_items;
         if true {
             l_index: i64 = jr_alen(l_items);
-            jfirst_N70515 := true;
+            jfirst_N70558 := true;
             for {
-                jfirst_N70515 = false;
+                jfirst_N70558 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_preMeasurement_1(jr_aget(l_items, l_index), l_graphics);
             if jexc != 0 { break; }

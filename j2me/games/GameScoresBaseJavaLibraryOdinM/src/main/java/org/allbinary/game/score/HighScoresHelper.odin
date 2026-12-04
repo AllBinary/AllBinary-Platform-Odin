@@ -78,12 +78,12 @@ HighScoresHelper__m_isAnyHighScores_0 :: proc(this: i64) -> i64 {
         l_highScores: i64 = 0;
         if true {
             l_index: i64 = ji(jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) - 1);
-            jfirst_N66930 := true;
+            jfirst_N66939 := true;
             for {
-                if !jfirst_N66930 {
+                if !jfirst_N66939 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66930 = false;
+                jfirst_N66939 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_highScores = jr_aget(HighScoresHelper__uget_highScoresArrayP(this), l_index);
             if jexc != 0 { break; }

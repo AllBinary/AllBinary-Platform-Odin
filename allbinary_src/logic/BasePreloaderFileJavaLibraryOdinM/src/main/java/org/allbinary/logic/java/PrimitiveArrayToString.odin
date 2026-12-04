@@ -47,12 +47,12 @@ PrimitiveArrayToString__s_toString_1 :: proc(p_floats: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N65785 := true;
+            jfirst_N65787 := true;
             for {
-                if !jfirst_N65785 {
+                if !jfirst_N65787 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N65785 = false;
+                jfirst_N65787 = false;
                 if !jt(jb(l_index < jr_alen(l_floats))) { break; }
             jm_appendfloat_1(l_stringBuffer, jr_aget(l_floats, l_index));
             if jexc != 0 { break; }

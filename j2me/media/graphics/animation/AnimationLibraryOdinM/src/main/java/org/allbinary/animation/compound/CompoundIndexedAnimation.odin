@@ -155,9 +155,9 @@ CompoundIndexedAnimation__m_set_1 :: proc(this: i64, p_gl: i64) -> i64 {
     l_gl: i64 = p_gl;
         if true {
             l_index: i64 = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this));
-            jfirst_N68970 := true;
+            jfirst_N68988 := true;
             for {
-                jfirst_N68970 = false;
+                jfirst_N68988 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_set_1(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
             if jexc != 0 { break; }

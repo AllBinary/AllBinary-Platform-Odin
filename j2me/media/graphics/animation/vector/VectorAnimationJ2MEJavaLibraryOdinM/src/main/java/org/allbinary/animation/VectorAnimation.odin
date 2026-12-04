@@ -48,12 +48,12 @@ VectorAnimation__s_createVectorAnimation_3 :: proc(p_currentPoints2: i64, p_basi
         l_size: i64 = jr_alen(l_currentPoints2);
         if true {
             l_index: i64 = 0;
-            jfirst_N67139 := true;
+            jfirst_N67160 := true;
             for {
-                if !jfirst_N67139 {
+                if !jfirst_N67160 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67139 = false;
+                jfirst_N67160 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(jr_aget(jr_aget(l_currentPoints, 0), l_index), 0, jr_aget(jr_aget(l_currentPoints2, l_index), 0));
             if jexc != 0 { break; }

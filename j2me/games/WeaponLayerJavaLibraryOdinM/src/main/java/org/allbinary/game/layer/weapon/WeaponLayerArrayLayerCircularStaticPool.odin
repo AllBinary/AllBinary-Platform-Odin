@@ -35,6 +35,12 @@ WeaponLayerArrayLayerCircularStaticPool__initFields :: proc(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     WeaponLayerArrayLayerCircularStaticPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
     if jexc != 0 { return 0; }
+    WeaponLayerArrayLayerCircularStaticPool__uset_WEAPONLAYER_ARRAY(this, jr_newArray(ji(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this) * 2)));
+    if jexc != 0 { return 0; }
+    WeaponLayerArrayLayerCircularStaticPool__uset_TWO_WEAPONLAYER_ARRAY(this, jr_newArray(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
+    if jexc != 0 { return 0; }
+    WeaponLayerArrayLayerCircularStaticPool__uset_THREE_WEAPONLAYER_ARRAY(this, jr_newArray(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
+    if jexc != 0 { return 0; }
     return 0;
 }
 WeaponLayerArrayLayerCircularStaticPool__init_0 :: proc(this: i64) -> i64 {
@@ -55,33 +61,27 @@ WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0 :: proc() -> i64 {
     return 0;
 }
 WeaponLayerArrayLayerCircularStaticPool__m_init_0 :: proc(this: i64) -> i64 {
-        l_WEAPONLAYER_ARRAY: i64 = jr_newArray(ji(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this) * 2));
-        if jexc != 0 { return 0; }
-        l_TWO_WEAPONLAYER_ARRAY: i64 = jr_newArray(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this));
-        if jexc != 0 { return 0; }
-        l_THREE_WEAPONLAYER_ARRAY: i64 = jr_newArray(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this));
-        if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N69947 := true;
+            jfirst_N69873 := true;
             for {
-                if !jfirst_N69947 {
+                if !jfirst_N69873 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69947 = false;
+                jfirst_N69873 = false;
                 if !jt(jb(l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))) { break; }
-            jr_aset(l_WEAPONLAYER_ARRAY, l_index, jr_newArray(1));
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(1));
             if jexc != 0 { break; }
-            jr_aset(l_TWO_WEAPONLAYER_ARRAY, l_index, jr_newArray(2));
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(2));
             if jexc != 0 { break; }
-            jr_aset(l_THREE_WEAPONLAYER_ARRAY, l_index, jr_newArray(3));
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(3));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        WeaponLayerArrayLayerCircularStaticPool__uset_WEAPONLAYER_ARRAY(this, l_WEAPONLAYER_ARRAY);
-        WeaponLayerArrayLayerCircularStaticPool__uset_TWO_WEAPONLAYER_ARRAY(this, l_TWO_WEAPONLAYER_ARRAY);
-        WeaponLayerArrayLayerCircularStaticPool__uset_THREE_WEAPONLAYER_ARRAY(this, l_THREE_WEAPONLAYER_ARRAY);
+        WeaponLayerArrayLayerCircularStaticPool__uset_WEAPONLAYER_ARRAY(this, WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this));
+        WeaponLayerArrayLayerCircularStaticPool__uset_TWO_WEAPONLAYER_ARRAY(this, WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this));
+        WeaponLayerArrayLayerCircularStaticPool__uset_THREE_WEAPONLAYER_ARRAY(this, WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this));
     return 0;
 }
 WeaponLayerArrayLayerCircularStaticPool__m_getWeaponLayerArrays_1 :: proc(this: i64, p_size: i64) -> i64 {

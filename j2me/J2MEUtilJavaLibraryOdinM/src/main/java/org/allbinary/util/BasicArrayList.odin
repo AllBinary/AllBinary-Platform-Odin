@@ -112,12 +112,12 @@ BasicArrayList__m_remove_1 :: proc(this: i64, p_anyType: i64) -> i64 {
         if jt(jb(l_anyType == 0)) {
             if true {
                 l_index: i64 = 0;
-                jfirst_N68464 := true;
+                jfirst_N68471 := true;
                 for {
-                    if !jfirst_N68464 {
+                    if !jfirst_N68471 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68464 = false;
+                    jfirst_N68471 = false;
                     if !jt(jb(l_index < BasicArrayList__uget_currentIndex(this))) { break; }
                 if jt(jb(jr_aget(BasicArrayList__uget_objectArray(this), l_index) == 0)) {
                     l_numMoved: i64 = ji(ji(BasicArrayList__uget_currentIndex(this) - l_index) - 1);
@@ -135,12 +135,12 @@ BasicArrayList__m_remove_1 :: proc(this: i64, p_anyType: i64) -> i64 {
         } else {
             if true {
                 l_index: i64 = 0;
-                jfirst_N68062 := true;
+                jfirst_N68069 := true;
                 for {
-                    if !jfirst_N68062 {
+                    if !jfirst_N68069 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68062 = false;
+                    jfirst_N68069 = false;
                     if !jt(jb(l_index < BasicArrayList__uget_currentIndex(this))) { break; }
                 if jt(jb(jt(jb(l_anyType == jr_aget(BasicArrayList__uget_objectArray(this), l_index))) || jt(jm_equals_1(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_index))))) {
                     l_numMoved: i64 = ji(ji(BasicArrayList__uget_currentIndex(this) - l_index) - 1);
@@ -166,12 +166,12 @@ BasicArrayList__m_removeAll2_1 :: proc(this: i64, p_list: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68951 := true;
+            jfirst_N68958 := true;
             for {
-                if !jfirst_N68951 {
+                if !jfirst_N68958 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68951 = false;
+                jfirst_N68958 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jm_remove_1(this, jm_get_1(l_list, l_index))) {
             } else {
@@ -190,12 +190,12 @@ BasicArrayList__m_addAll2_1 :: proc(this: i64, p_list: i64) -> i64 {
         l_listSize: i64 = jgetf_currentIndex(l_list);
         if true {
             l_index: i64 = 0;
-            jfirst_N69266 := true;
+            jfirst_N69273 := true;
             for {
-                if !jfirst_N69266 {
+                if !jfirst_N69273 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69266 = false;
+                jfirst_N69273 = false;
                 if !jt(jb(l_index < l_listSize)) { break; }
             jr_aset(BasicArrayList__uget_objectArray(this), ji(BasicArrayList__uset_currentIndex(this, ji(BasicArrayList__uget_currentIndex(this) + 1)) - 1), jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }
@@ -249,12 +249,12 @@ BasicArrayList__m_indexOf_1 :: proc(this: i64, p_anyType: i64) -> i64 {
         if jt(jb(l_anyType == 0)) {
             if true {
                 l_i: i64 = 0;
-                jfirst_N70577 := true;
+                jfirst_N70584 := true;
                 for {
-                    if !jfirst_N70577 {
+                    if !jfirst_N70584 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N70577 = false;
+                    jfirst_N70584 = false;
                     if !jt(jb(l_i < BasicArrayList__uget_currentIndex(this))) { break; }
                 if jt(jb(jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0)) {
                     { return l_i; }
@@ -265,12 +265,12 @@ BasicArrayList__m_indexOf_1 :: proc(this: i64, p_anyType: i64) -> i64 {
         } else {
             if true {
                 l_i: i64 = 0;
-                jfirst_N70428 := true;
+                jfirst_N70435 := true;
                 for {
-                    if !jfirst_N70428 {
+                    if !jfirst_N70435 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N70428 = false;
+                    jfirst_N70435 = false;
                     if !jt(jb(l_i < BasicArrayList__uget_currentIndex(this))) { break; }
                 if jt(jm_equals_1(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))) {
                     { return l_i; }
@@ -287,12 +287,12 @@ BasicArrayList__m_lastIndexOf_1 :: proc(this: i64, p_anyType: i64) -> i64 {
         if jt(jb(l_anyType == 0)) {
             if true {
                 l_i: i64 = ji(BasicArrayList__uget_currentIndex(this) - 1);
-                jfirst_N70970 := true;
+                jfirst_N70977 := true;
                 for {
-                    if !jfirst_N70970 {
+                    if !jfirst_N70977 {
                         l_i = ji(l_i - 1);
                     }
-                    jfirst_N70970 = false;
+                    jfirst_N70977 = false;
                     if !jt(jb(l_i >= 0)) { break; }
                 if jt(jb(jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0)) {
                     { return l_i; }
@@ -303,12 +303,12 @@ BasicArrayList__m_lastIndexOf_1 :: proc(this: i64, p_anyType: i64) -> i64 {
         } else {
             if true {
                 l_i: i64 = ji(BasicArrayList__uget_currentIndex(this) - 1);
-                jfirst_N70812 := true;
+                jfirst_N70819 := true;
                 for {
-                    if !jfirst_N70812 {
+                    if !jfirst_N70819 {
                         l_i = ji(l_i - 1);
                     }
-                    jfirst_N70812 = false;
+                    jfirst_N70819 = false;
                     if !jt(jb(l_i >= 0)) { break; }
                 if jt(jm_equals_1(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))) {
                     { return l_i; }
@@ -366,12 +366,12 @@ BasicArrayList__m_set_2 :: proc(this: i64, p_index: i64, p_element: i64) -> i64 
 BasicArrayList__m_clear_0 :: proc(this: i64) -> i64 {
         if true {
             l_i: i64 = 0;
-            jfirst_N72012 := true;
+            jfirst_N72019 := true;
             for {
-                if !jfirst_N72012 {
+                if !jfirst_N72019 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N72012 = false;
+                jfirst_N72019 = false;
                 if !jt(jb(l_i < BasicArrayList__uget_currentIndex(this))) { break; }
             jr_aset(BasicArrayList__uget_objectArray(this), l_i, 0);
             if jexc != 0 { break; }
@@ -420,12 +420,12 @@ BasicArrayList__m_clone_0 :: proc(this: i64) -> i64 {
         l_anyType: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N72951 := true;
+            jfirst_N72958 := true;
             for {
-                if !jfirst_N72951 {
+                if !jfirst_N72958 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72951 = false;
+                jfirst_N72958 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_anyType = jr_aget(BasicArrayList__uget_objectArray(this), l_index);
             if jexc != 0 { break; }
@@ -444,12 +444,12 @@ BasicArrayList__m_toString_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N73253 := true;
+            jfirst_N73260 := true;
             for {
-                if !jfirst_N73253 {
+                if !jfirst_N73260 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73253 = false;
+                jfirst_N73260 = false;
                 if !jt(jb(l_index < BasicArrayList__uget_currentIndex(this))) { break; }
             jm_append_1(l_stringBuffer, jm_toString_0(jr_aget(BasicArrayList__uget_objectArray(this), l_index)));
             if jexc != 0 { break; }

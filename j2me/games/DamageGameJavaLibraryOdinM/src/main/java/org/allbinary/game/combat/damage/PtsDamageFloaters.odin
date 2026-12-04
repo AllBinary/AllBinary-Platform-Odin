@@ -68,12 +68,12 @@ PtsDamageFloaters__init_1 :: proc(this: i64, p_layerInterface: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1);
-            jfirst_N68361 := true;
+            jfirst_N68389 := true;
             for {
-                if !jfirst_N68361 {
+                if !jfirst_N68389 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68361 = false;
+                jfirst_N68389 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jr_aset(PtsDamageFloaters__uget_lastDamageString(this), l_index, l_CHAR_ARRAY);
             if jexc != 0 { break; }
@@ -113,12 +113,12 @@ PtsDamageFloaters__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1);
-            jfirst_N69021 := true;
+            jfirst_N69049 := true;
             for {
-                if !jfirst_N69021 {
+                if !jfirst_N69049 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N69021 = false;
+                jfirst_N69049 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(jb(jr_aget(PtsDamageFloaters__uget_lastDamage(this), l_index) != 0)) {
                 l_delta: i64 = ji(10 * (ji(l_index + 2)));

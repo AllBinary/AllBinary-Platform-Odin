@@ -75,12 +75,12 @@ UpGameKeyEventHandler__m_removeAllListeners_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-            jfirst_N67114 := true;
+            jfirst_N67124 := true;
             for {
-                if !jfirst_N67114 {
+                if !jfirst_N67124 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67114 = false;
+                jfirst_N67124 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_removeAllListeners_0(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index));
             if jexc != 0 { break; }
@@ -95,12 +95,12 @@ UpGameKeyEventHandler__m_removeListenerSingleThreaded_1 :: proc(this: i64, p_eve
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-            jfirst_N67315 := true;
+            jfirst_N67325 := true;
             for {
-                if !jfirst_N67315 {
+                if !jfirst_N67325 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67315 = false;
+                jfirst_N67325 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_removeListenerSingleThreaded_1(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if jexc != 0 { break; }
@@ -115,12 +115,12 @@ UpGameKeyEventHandler__m_removeListener_1 :: proc(this: i64, p_eventListenerInte
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-            jfirst_N67547 := true;
+            jfirst_N67557 := true;
             for {
-                if !jfirst_N67547 {
+                if !jfirst_N67557 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67547 = false;
+                jfirst_N67557 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_removeListener_1(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if jexc != 0 { break; }

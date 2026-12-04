@@ -82,21 +82,21 @@ CellPositionFactory__m_init_2 :: proc(this: i64, p_columns: i64, p_rows: i64) ->
         CellPositionFactory__uset_rows(this, l_rows);
         if true {
             l_column: i64 = 0;
-            jfirst_N67144 := true;
+            jfirst_N67151 := true;
             for {
-                if !jfirst_N67144 {
+                if !jfirst_N67151 {
                     l_column = ji(l_column + 1);
                 }
-                jfirst_N67144 = false;
+                jfirst_N67151 = false;
                 if !jt(jb(l_column < l_columns)) { break; }
             if true {
                 l_row: i64 = 0;
-                jfirst_N67152 := true;
+                jfirst_N67159 := true;
                 for {
-                    if !jfirst_N67152 {
+                    if !jfirst_N67159 {
                         l_row = ji(l_row + 1);
                     }
-                    jfirst_N67152 = false;
+                    jfirst_N67159 = false;
                     if !jt(jb(l_row < l_rows)) { break; }
                 jm_createInstance_2(this, l_column, l_row);
                 if jexc != 0 { break; }

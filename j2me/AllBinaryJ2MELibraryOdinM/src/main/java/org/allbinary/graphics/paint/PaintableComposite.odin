@@ -48,12 +48,12 @@ PaintableComposite__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {
     l_graphics: i64 = p_graphics;
         if true {
             l_index: i64 = ji(jr_alen(PaintableComposite__uget_paintableArray(this)) - 1);
-            jfirst_N65820 := true;
+            jfirst_N65823 := true;
             for {
-                if !jfirst_N65820 {
+                if !jfirst_N65823 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N65820 = false;
+                jfirst_N65823 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_paint_1(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
             if jexc != 0 { break; }
@@ -66,12 +66,12 @@ PaintableComposite__m_paintThreed_1 :: proc(this: i64, p_graphics: i64) -> i64 {
     l_graphics: i64 = p_graphics;
         if true {
             l_index: i64 = ji(jr_alen(PaintableComposite__uget_paintableArray(this)) - 1);
-            jfirst_N66023 := true;
+            jfirst_N66026 := true;
             for {
-                if !jfirst_N66023 {
+                if !jfirst_N66026 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66023 = false;
+                jfirst_N66026 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_paintThreed_1(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
             if jexc != 0 { break; }

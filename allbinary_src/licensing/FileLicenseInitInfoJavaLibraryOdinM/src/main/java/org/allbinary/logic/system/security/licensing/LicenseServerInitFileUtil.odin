@@ -122,11 +122,11 @@ LicenseServerInitFileUtil__m_write_0 :: proc(this: i64) -> i64 {
             if jexc != 0 { return 0; }
         }
         if true {
-            jsave_N67780 := jexc;
+            jsave_N67796 := jexc;
             jexc = 0;
             jm_close_1(StreamUtil__s_getInstance_0(), l_fileOutputStream);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N67780; }
+            if jexc == 0 { jexc = jsave_N67796; }
         }
         if jexc != 0 { return 0; }
     return 0;

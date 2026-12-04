@@ -72,12 +72,12 @@ LayerProcessor__m_process_1 :: proc(this: i64, p_allBinaryLayerManager: i64) -> 
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68163 := true;
+            jfirst_N68192 := true;
             for {
-                if !jfirst_N68163 {
+                if !jfirst_N68192 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68163 = false;
+                jfirst_N68192 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_processAt_3(this, l_allBinaryLayerManager, jm_getLayerAt_1(l_layerManager, l_index), l_index);
             if jexc != 0 { break; }

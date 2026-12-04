@@ -83,12 +83,12 @@ BasicArrayListUtil__m_reverse_1 :: proc(this: i64, p_list: i64) -> i64 {
         l_secondSwapIndex: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N67313 := true;
+            jfirst_N67324 := true;
             for {
-                if !jfirst_N67313 {
+                if !jfirst_N67324 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67313 = false;
+                jfirst_N67324 = false;
                 if !jt(jb(l_index <= l_size)) { break; }
             l_secondSwapIndex = ji(l_lastMinusOneIndex - l_index);
             l_temp = jm_removeAt_1(l_list, l_index);
@@ -115,12 +115,12 @@ BasicArrayListUtil__m_log_1 :: proc(this: i64, p_list: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(l_size - 1);
-            jfirst_N67839 := true;
+            jfirst_N67850 := true;
             for {
-                if !jfirst_N67839 {
+                if !jfirst_N67850 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67839 = false;
+                jfirst_N67850 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_usedList: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

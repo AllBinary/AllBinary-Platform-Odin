@@ -197,9 +197,9 @@ AutoCompoundRotationAnimation__m_set_1 :: proc(this: i64, p_gl: i64) -> i64 {
     l_gl: i64 = p_gl;
         if true {
             l_index: i64 = jr_alen(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N70372 := true;
+            jfirst_N70401 := true;
             for {
-                jfirst_N70372 = false;
+                jfirst_N70401 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_set_1(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
             if jexc != 0 { break; }

@@ -95,11 +95,11 @@ StreamUtil__m_getByteArray_3 :: proc(this: i64, p_inputStream: i64, p_outputStre
             if jexc != 0 { return 0; }
         }
         if true {
-            jsave_N66765 := jexc;
+            jsave_N66769 := jexc;
             jexc = 0;
             jm_close_1(this, l_outputStream);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N66765; }
+            if jexc == 0 { jexc = jsave_N66769; }
         }
         if jexc != 0 { return 0; }
     return 0;

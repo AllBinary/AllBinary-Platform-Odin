@@ -58,9 +58,9 @@ J2MEKeyFactory__m_init_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = jr_alen(l_gameKeyArray);
-            jfirst_N67003 := true;
+            jfirst_N67010 := true;
             for {
-                jfirst_N67003 = false;
+                jfirst_N67010 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_add_2(l_inputFactory, jm_getId_0(jr_aget(l_gameKeyArray, l_index)), jr_aget(l_gameKeyArray, l_index));
             if jexc != 0 { break; }

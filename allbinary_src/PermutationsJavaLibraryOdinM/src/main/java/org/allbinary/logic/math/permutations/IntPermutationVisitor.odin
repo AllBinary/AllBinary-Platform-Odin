@@ -60,12 +60,12 @@ IntPermutationVisitor__m_print_2 :: proc(this: i64, p_data: i64, p_stringBuilder
         l_size: i64 = jr_alen(l_data);
         if true {
             l_i: i64 = 0;
-            jfirst_N66682 := true;
+            jfirst_N66688 := true;
             for {
-                if !jfirst_N66682 {
+                if !jfirst_N66688 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N66682 = false;
+                jfirst_N66688 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             jm_appendint_1(l_stringBuilder, jr_aget(l_data, l_i));
             if jexc != 0 { break; }

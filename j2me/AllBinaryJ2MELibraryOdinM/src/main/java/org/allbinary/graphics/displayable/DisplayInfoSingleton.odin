@@ -126,12 +126,12 @@ DisplayInfoSingleton__init_0 :: proc(this: i64) -> i64 {
         l_size: i64 = jr_alen(DisplayInfoSingleton__uget_last(this));
         if true {
             l_index: i64 = 0;
-            jfirst_N69699 := true;
+            jfirst_N69731 := true;
             for {
-                if !jfirst_N69699 {
+                if !jfirst_N69731 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69699 = false;
+                jfirst_N69731 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(DisplayInfoSingleton__uget_last(this), l_index, 0);
             if jexc != 0 { break; }

@@ -55,12 +55,12 @@ LocalPlayerInputIdFactory__init_0 :: proc(this: i64) -> i64 {
     LocalPlayerInputIdFactory__initFields(this);
         if true {
             l_index: i64 = ji(jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this)) - 1);
-            jfirst_N66740 := true;
+            jfirst_N66747 := true;
             for {
-                if !jfirst_N66740 {
+                if !jfirst_N66747 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66740 = false;
+                jfirst_N66747 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this), l_index, (-1));
             if jexc != 0 { break; }
@@ -98,12 +98,12 @@ LocalPlayerInputIdFactory__m_getPlayerForDevice_1 :: proc(this: i64, p_deviceId:
         } else {
             if true {
                 l_index = ji(LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1);
-                jfirst_N67075 := true;
+                jfirst_N67082 := true;
                 for {
-                    if !jfirst_N67075 {
+                    if !jfirst_N67082 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N67075 = false;
+                    jfirst_N67082 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 if jt(jb(jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this), l_index) == l_deviceId)) {
                     { return l_index; }
@@ -134,12 +134,12 @@ LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0 :: proc(this: i64) -> i64 {
         l_total: i64 = 0;
         if true {
             l_index: i64 = ji(LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1);
-            jfirst_N67884 := true;
+            jfirst_N67891 := true;
             for {
-                if !jfirst_N67884 {
+                if !jfirst_N67891 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67884 = false;
+                jfirst_N67891 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(jb(jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this), l_index) == 1)) {
                 l_total = ji(l_total + 1);

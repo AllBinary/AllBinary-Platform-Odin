@@ -65,12 +65,12 @@ PrimitiveLongSingleton__m_getNumberFromChar_1 :: proc(this: i64, p_numberAsChar:
         l_size: i64 = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this));
         if true {
             l_index: i64 = 0;
-            jfirst_N66382 := true;
+            jfirst_N66384 := true;
             for {
-                if !jfirst_N66382 {
+                if !jfirst_N66384 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66382 = false;
+                jfirst_N66384 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jb(jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this), l_index) == l_numberAsChar)) {
                 { return jr_aget(PrimitiveLongSingleton__uget_NUMBER_ARRAY(this), l_index); }

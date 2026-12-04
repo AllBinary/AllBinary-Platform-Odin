@@ -76,12 +76,12 @@ BasicPersitance__m_deleteAll_1 :: proc(this: i64, p_abeClientInformation: i64) -
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N67775 := true;
+            jfirst_N67792 := true;
             for {
-                if !jfirst_N67775 {
+                if !jfirst_N67792 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67775 = false;
+                jfirst_N67792 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_integer: i64 = jr_aget(jgetf_objectArray(BasicPersitance__uget_idList(this)), l_index);
             if jexc != 0 { break; }
@@ -114,7 +114,7 @@ BasicPersitance__m_delete_2 :: proc(this: i64, p_abeClientInformation: i64, p_de
             if jexc != 0 { return 0; }
         }
         if true {
-            jsave_N68086 := jexc;
+            jsave_N68103 := jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(this)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)));
@@ -122,7 +122,7 @@ BasicPersitance__m_delete_2 :: proc(this: i64, p_abeClientInformation: i64, p_de
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N68086; }
+            if jexc == 0 { jexc = jsave_N68103; }
         }
         if jexc != 0 { return 0; }
     return 0;

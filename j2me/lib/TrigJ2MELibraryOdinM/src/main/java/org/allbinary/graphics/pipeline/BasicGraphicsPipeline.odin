@@ -71,12 +71,12 @@ BasicGraphicsPipeline__m_translate_2 :: proc(this: i64, p_x: i64, p_y: i64) -> i
         l_secondPoint: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N66738 := true;
+            jfirst_N66748 := true;
             for {
-                if !jfirst_N66738 {
+                if !jfirst_N66748 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66738 = false;
+                jfirst_N66748 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
             if jexc != 0 { break; }
@@ -116,12 +116,12 @@ BasicGraphicsPipeline__m_rotate_1 :: proc(this: i64, p_angle: i64) -> i64 {
         l_cos: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N67584 := true;
+            jfirst_N67594 := true;
             for {
-                if !jfirst_N67584 {
+                if !jfirst_N67594 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67584 = false;
+                jfirst_N67594 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
             if jexc != 0 { break; }
@@ -164,12 +164,12 @@ BasicGraphicsPipeline__m_mirror_1 :: proc(this: i64, p_width: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68565 := true;
+            jfirst_N68575 := true;
             for {
-                if !jfirst_N68565 {
+                if !jfirst_N68575 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68565 = false;
+                jfirst_N68575 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
             if jexc != 0 { break; }

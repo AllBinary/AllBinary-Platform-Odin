@@ -58,12 +58,12 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1 :: proc(this
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N67197 := true;
+            jfirst_N67217 := true;
             for {
-                if !jfirst_N67197 {
+                if !jfirst_N67217 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67197 = false;
+                jfirst_N67217 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_animationInterfaceArray, l_index, jm_getInstance_1(jr_aget(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this), l_index), l_instanceId));
             if jexc != 0 { break; }

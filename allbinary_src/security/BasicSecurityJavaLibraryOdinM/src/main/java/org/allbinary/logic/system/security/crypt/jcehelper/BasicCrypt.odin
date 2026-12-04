@@ -104,12 +104,12 @@ BasicCrypt__m_mutilate_1 :: proc(this: i64, p_array: i64) -> i64 {
         l_value: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N67274 := true;
+            jfirst_N67281 := true;
             for {
-                if !jfirst_N67274 {
+                if !jfirst_N67281 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67274 = false;
+                jfirst_N67281 = false;
                 if !jt(jb(l_index < jr_alen(BasicCrypt__uget_key(this)))) { break; }
             l_value = jr_aget(BasicCrypt__uget_key(this), l_index);
             if jexc != 0 { break; }

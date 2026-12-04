@@ -58,12 +58,12 @@ DemoCanvasBasicStartInputProcessor__m_processInputList_0 :: proc(this: i64) -> i
         l_gameKeyEvent: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N69331 := true;
+            jfirst_N69369 := true;
             for {
-                if !jfirst_N69331 {
+                if !jfirst_N69369 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69331 = false;
+                jfirst_N69369 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

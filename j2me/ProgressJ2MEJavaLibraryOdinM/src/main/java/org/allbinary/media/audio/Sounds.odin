@@ -76,12 +76,12 @@ Sounds__m_init_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_i: i64 = 0;
-            jfirst_N70039 := true;
+            jfirst_N70079 := true;
             for {
-                if !jfirst_N70039 {
+                if !jfirst_N70079 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N70039 = false;
+                jfirst_N70079 = false;
                 if !jt(jb(l_i < jr_alen(l_soundInterfaceArray))) { break; }
             l_soundInterface: i64 = jr_aget(l_soundInterfaceArray, l_i);
             if jexc != 0 { break; }
@@ -126,12 +126,12 @@ Sounds__m_stopAll_0 :: proc(this: i64) -> i64 {
         l_player: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N70996 := true;
+            jfirst_N71036 := true;
             for {
-                if !jfirst_N70996 {
+                if !jfirst_N71036 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70996 = false;
+                jfirst_N71036 = false;
                 if !jt(jb(l_index < jr_alen(l_soundInterfaceArray))) { break; }
             if jt(jb(jr_aget(l_soundInterfaceArray, l_index) != 0)) {
                 l_player = jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_index));
@@ -158,12 +158,12 @@ Sounds__m_closeAll_0 :: proc(this: i64) -> i64 {
         l_player: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N71501 := true;
+            jfirst_N71541 := true;
             for {
-                if !jfirst_N71501 {
+                if !jfirst_N71541 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71501 = false;
+                jfirst_N71541 = false;
                 if !jt(jb(l_index < jr_alen(l_soundInterfaceArray))) { break; }
             if jt(jb(jr_aget(l_soundInterfaceArray, l_index) != 0)) {
                 l_player = jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_index));

@@ -318,12 +318,12 @@ StartCanvas__m_initCommands_1 :: proc(this: i64, p_cmdListener: i64) -> i64 {
         l_size: i64 = jr_alen(l_commandArray);
         if true {
             l_index: i64 = 0;
-            jfirst_N85801 := true;
+            jfirst_N86025 := true;
             for {
-                if !jfirst_N85801 {
+                if !jfirst_N86025 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N85801 = false;
+                jfirst_N86025 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_addCommand_1(this, jr_aget(l_commandArray, l_index));
             if jexc != 0 { break; }

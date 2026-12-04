@@ -65,12 +65,12 @@ BaseCircularPool__m_init_1 :: proc(this: i64, p_allBinaryObjectFactoryInterface:
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N66258 := true;
+            jfirst_N66262 := true;
             for {
-                if !jfirst_N66258 {
+                if !jfirst_N66262 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66258 = false;
+                jfirst_N66262 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(BaseCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryObjectFactoryInterface));
             if jexc != 0 { break; }

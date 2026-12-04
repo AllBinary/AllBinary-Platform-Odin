@@ -67,12 +67,12 @@ ImageTypeUtil__m_isSupported_1 :: proc(this: i64, p_mediaFileType: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(jm_size_0(ImageTypeUtil__uget_list(this)) - 1);
-            jfirst_N66342 := true;
+            jfirst_N66347 := true;
             for {
-                if !jfirst_N66342 {
+                if !jfirst_N66347 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66342 = false;
+                jfirst_N66347 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_name: i64 = jm_get_1(ImageTypeUtil__uget_list(this), l_index);
             if jexc != 0 { break; }

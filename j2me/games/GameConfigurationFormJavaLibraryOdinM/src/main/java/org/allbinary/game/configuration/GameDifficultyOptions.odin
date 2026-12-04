@@ -138,12 +138,12 @@ GameDifficultyOptions__m_getChoiceGroup_3 :: proc(this: i64, p_list: i64, p_name
         l_anyType: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N68934 := true;
+            jfirst_N68952 := true;
             for {
-                if !jfirst_N68934 {
+                if !jfirst_N68952 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68934 = false;
+                jfirst_N68952 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_anyType = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

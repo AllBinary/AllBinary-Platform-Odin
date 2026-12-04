@@ -1,0 +1,76 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+package allbinary
+// jpackage org.allbinary.media.graphics.geography.map
+// jimport org.allbinary.graphics.CellPosition
+// jimport org.allbinary.graphics.GPoint
+// jimport org.allbinary.graphics.PointFactory
+
+// jclass GeographicMapCellPosition extends CellPosition
+// jfield GeographicMapCellPosition point midPoint
+GeographicMapCellPosition__sinit: i64 = 0;
+GeographicMapCellPosition__clinit :: proc() -> i64 {
+    if GeographicMapCellPosition__sinit != 0 { return 0; }
+    GeographicMapCellPosition__sinit = 1;
+    CellPosition__clinit();
+    return 0;
+}
+GeographicMapCellPosition__initFields :: proc(this: i64) -> i64 {
+    return 0;
+}
+GeographicMapCellPosition__init_6 :: proc(this: i64, p_column: i64, p_row: i64, p_columns: i64, p_rows: i64, p_width: i64, p_height: i64) -> i64 {
+    l_column: i64 = p_column;
+    l_row: i64 = p_row;
+    l_columns: i64 = p_columns;
+    l_rows: i64 = p_rows;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+        CellPosition__init_4(this, l_column, l_row, l_columns, l_rows);
+        if jexc != 0 { return 0; }
+        GeographicMapCellPosition__initFields(this);
+        l_x: i64 = ji(jm_getColumn_0(this) * l_width);
+        if jexc != 0 { return 0; }
+        l_y: i64 = ji(jm_getRow_0(this) * l_height);
+        if jexc != 0 { return 0; }
+        l_pointFactory: i64 = PointFactory__s_getInstance_0();
+        if jexc != 0 { return 0; }
+        GeographicMapCellPosition__uset_point(this, jm_createXY_2(l_pointFactory, l_x, l_y));
+        if jexc != 0 { return 0; }
+        GeographicMapCellPosition__uset_midPoint(this, jm_createXY_2(l_pointFactory, ji(l_x + (jishr(l_width, 1))), ji(l_y + (jishr(l_height, 1)))));
+        if jexc != 0 { return 0; }
+    return 0;
+}
+GeographicMapCellPosition__new_6 :: proc(p_column: i64, p_row: i64, p_columns: i64, p_rows: i64, p_width: i64, p_height: i64) -> i64 {
+    GeographicMapCellPosition__clinit();
+    this := jnew(jcid_GeographicMapCellPosition, jsize_GeographicMapCellPosition);
+    GeographicMapCellPosition__init_6(this, p_column, p_row, p_columns, p_rows, p_width, p_height);
+    if jexc != 0 { return 0; }
+    return this;
+}
+GeographicMapCellPosition__m_getPoint_0 :: proc(this: i64) -> i64 {
+        { return GeographicMapCellPosition__uget_point(this); }
+    return 0;
+}
+GeographicMapCellPosition__m_getMidPoint_0 :: proc(this: i64) -> i64 {
+        { return GeographicMapCellPosition__uget_midPoint(this); }
+    return 0;
+}
+GeographicMapCellPosition__m_setMidPoint_1 :: proc(this: i64, p_midPoint: i64) -> i64 {
+    l_midPoint: i64 = p_midPoint;
+        GeographicMapCellPosition__uset_midPoint(this, l_midPoint);
+    return 0;
+}
+

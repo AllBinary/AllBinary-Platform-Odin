@@ -69,12 +69,12 @@ IndexedBasicArrayListCache__m_init_1 :: proc(this: i64, p_size: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 l_index: i64 = ji(l_size - 1);
-                jfirst_N66685 := true;
+                jfirst_N66691 := true;
                 for {
-                    if !jfirst_N66685 {
+                    if !jfirst_N66691 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N66685 = false;
+                    jfirst_N66691 = false;
                     if !jt(jb(l_index >= IndexedBasicArrayListCache__uget_size(this))) { break; }
                 jm_addDefault_0(this);
                 if jexc != 0 { break; }

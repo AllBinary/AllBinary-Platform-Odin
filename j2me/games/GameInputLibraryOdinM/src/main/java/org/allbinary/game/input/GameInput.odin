@@ -92,9 +92,9 @@ GameInput__m_removeNonAIInputGameKeyEvents_0 :: proc(this: i64) -> i64 {
         l_gameKeyEvent: i64 = 0;
         if true {
             l_index: i64 = jm_size_0(l_list);
-            jfirst_N67846 := true;
+            jfirst_N67858 := true;
             for {
-                jfirst_N67846 = false;
+                jfirst_N67858 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -114,20 +114,20 @@ GameInput__m_update_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68189 := true;
+            jfirst_N68201 := true;
             for {
-                if !jfirst_N68189 {
+                if !jfirst_N68201 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68189 = false;
+                jfirst_N68201 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_anyType: i64 = jr_aget(jgetf_objectArray(l_removeList), l_index);
             if jexc != 0 { break; }
             if true {
                 l_index2: i64 = jm_size_0(l_list);
-                jfirst_N68252 := true;
+                jfirst_N68264 := true;
                 for {
-                    jfirst_N68252 = false;
+                    jfirst_N68264 = false;
                     if !jt(jb(jr_predec(&l_index2) >= 0)) { break; }
                 if jt(jb(jr_aget(jgetf_objectArray(l_list), l_index2) == l_anyType)) {
                     jm_removeAt_1(l_list, l_index2);

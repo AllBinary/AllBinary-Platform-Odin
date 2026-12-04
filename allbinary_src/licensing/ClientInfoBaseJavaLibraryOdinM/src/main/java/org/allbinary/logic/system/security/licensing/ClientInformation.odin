@@ -162,23 +162,23 @@ ClientInformation__m_isLargerOrDifferentServerList_1 :: proc(this: i64, p_list: 
         }
         if true {
             l_index: i64 = l_size;
-            jfirst_N70296 := true;
+            jfirst_N70321 := true;
             for {
-                if !jfirst_N70296 {
+                if !jfirst_N70321 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N70296 = false;
+                jfirst_N70321 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_newServerName: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
             if true {
                 l_index2: i64 = l_currentSize;
-                jfirst_N70378 := true;
+                jfirst_N70403 := true;
                 for {
-                    if !jfirst_N70378 {
+                    if !jfirst_N70403 {
                         l_index2 = ji(l_index2 - 1);
                     }
-                    jfirst_N70378 = false;
+                    jfirst_N70403 = false;
                     if !jt(jb(l_index2 >= 0)) { break; }
                 l_nextOldServerName: i64 = jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(this)), l_index);
                 if jexc != 0 { break; }

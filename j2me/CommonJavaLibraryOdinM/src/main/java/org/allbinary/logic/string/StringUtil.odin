@@ -83,12 +83,12 @@ StringUtil__m_count_2 :: proc(this: i64, p_string: i64, p_aChar: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N66476 := true;
+            jfirst_N66477 := true;
             for {
-                if !jfirst_N66476 {
+                if !jfirst_N66477 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66476 = false;
+                jfirst_N66477 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jb(jm_charAt_1(l_string, l_index) == l_aChar)) {
                 l_count = ji(l_count + 1);

@@ -73,12 +73,12 @@ ArcedMultiBeamWeaponPart__m_processScore_5 :: proc(this: i64, p_allbinaryLayerMa
         l_weaponLayer: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N71383 := true;
+            jfirst_N71463 := true;
             for {
-                if !jfirst_N71383 {
+                if !jfirst_N71463 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71383 = false;
+                jfirst_N71463 = false;
                 if !jt(jb(l_index < ArcedMultiBeamWeaponPart__uget_total(this))) { break; }
             l_weaponLayer = jm_getInstanceWeaponLayer_8(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji(l_minAngle + l_increment)), l_otherAngle, l_weaponProperties, l_scoreableInterface);
             if jexc != 0 { break; }

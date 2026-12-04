@@ -96,12 +96,12 @@ DrawStringUtil__m_drawCenterStrings_6 :: proc(this: i64, p_graphics: i64, p_stri
         l_extraLines: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N67039 := true;
+            jfirst_N67048 := true;
             for {
-                if !jfirst_N67039 {
+                if !jfirst_N67048 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67039 = false;
+                jfirst_N67048 = false;
                 if !jt(jb(l_index < jr_alen(l_stringArray))) { break; }
             l_string: i64 = jr_aget(l_stringArray, l_index);
             if jexc != 0 { break; }

@@ -52,12 +52,12 @@ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1 :: proc(this: i64, p_comman
     l_command: i64 = p_command;
         if true {
             l_index: i64 = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-            jfirst_N66071 := true;
+            jfirst_N66075 := true;
             for {
-                if !jfirst_N66071 {
+                if !jfirst_N66075 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66071 = false;
+                jfirst_N66075 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(jb(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index))) {
                 { return 1; }
@@ -72,12 +72,12 @@ HighScoreCommandsBaseFactory__m_getIndex_1 :: proc(this: i64, p_command: i64) ->
     l_command: i64 = p_command;
         if true {
             l_index: i64 = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-            jfirst_N66274 := true;
+            jfirst_N66278 := true;
             for {
-                if !jfirst_N66274 {
+                if !jfirst_N66278 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66274 = false;
+                jfirst_N66278 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(jb(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index))) {
                 { return l_index; }

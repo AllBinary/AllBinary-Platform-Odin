@@ -102,12 +102,12 @@ CountedLayersHudPaintable__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 
         l_charArray: i64 = 0;
         if true {
             l_index: i64 = CountedLayersHudPaintable__uget_startIndex(this);
-            jfirst_N69938 := true;
+            jfirst_N69979 := true;
             for {
-                if !jfirst_N69938 {
+                if !jfirst_N69979 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69938 = false;
+                jfirst_N69979 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_countedLayerInterfaceFactory = jr_aget(CountedLayersHudPaintable__uget_partInterfaceArray(this), l_index);
             if jexc != 0 { break; }

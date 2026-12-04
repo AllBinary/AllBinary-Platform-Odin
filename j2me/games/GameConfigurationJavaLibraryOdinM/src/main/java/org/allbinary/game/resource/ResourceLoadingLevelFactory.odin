@@ -67,12 +67,12 @@ ResourceLoadingLevelFactory__m_getLevelString_1 :: proc(this: i64, p_level: i64)
     l_level: i64 = p_level;
         if true {
             l_index: i64 = 0;
-            jfirst_N66343 := true;
+            jfirst_N66345 := true;
             for {
-                if !jfirst_N66343 {
+                if !jfirst_N66345 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66343 = false;
+                jfirst_N66345 = false;
                 if !jt(jb(l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this)))) { break; }
             if jt(jb(l_level == jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index)))) {
                 { return jm_getName_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index)); }

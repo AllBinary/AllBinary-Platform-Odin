@@ -99,12 +99,12 @@ TestingInputSingleton__m_processInputList_2 :: proc(this: i64, p_allbinaryLayerM
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N70540 := true;
+            jfirst_N70590 := true;
             for {
-                if !jfirst_N70540 {
+                if !jfirst_N70590 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70540 = false;
+                jfirst_N70590 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameKeyEvent = (jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }

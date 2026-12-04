@@ -75,12 +75,12 @@ BasicInputMappingHelpPaintable__m_update_2 :: proc(this: i64, p_selectedGameKey:
         l_list: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N69202 := true;
+            jfirst_N69232 := true;
             for {
-                if !jfirst_N69202 {
+                if !jfirst_N69232 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69202 = false;
+                jfirst_N69232 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameInputMapping = jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index);
             if jexc != 0 { break; }
@@ -111,12 +111,12 @@ BasicInputMappingHelpPaintable__m_get_1 :: proc(this: i64, p_keyList: i64) -> i6
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N69877 := true;
+            jfirst_N69907 := true;
             for {
-                if !jfirst_N69877 {
+                if !jfirst_N69907 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69877 = false;
+                jfirst_N69907 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_key = jr_aget(jgetf_objectArray(l_keyList), l_index);
             if jexc != 0 { break; }

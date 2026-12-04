@@ -98,12 +98,12 @@ HighScoreNamePersistanceSingleton__m_deleteAll_2 :: proc(this: i64, p_abeClientI
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68746 := true;
+            jfirst_N68773 := true;
             for {
-                if !jfirst_N68746 {
+                if !jfirst_N68773 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68746 = false;
+                jfirst_N68773 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_integer: i64 = jr_aget(jgetf_objectArray(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this)), l_index);
             if jexc != 0 { break; }
@@ -142,7 +142,7 @@ HighScoreNamePersistanceSingleton__m_delete_3 :: proc(this: i64, p_abeClientInfo
             if jexc != 0 { return 0; }
         }
         if true {
-            jsave_N69194 := jexc;
+            jsave_N69221 := jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3(jr_str("Closing RecordStore"), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this)));
@@ -150,7 +150,7 @@ HighScoreNamePersistanceSingleton__m_delete_3 :: proc(this: i64, p_abeClientInfo
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N69194; }
+            if jexc == 0 { jexc = jsave_N69221; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -207,7 +207,7 @@ HighScoreNamePersistanceSingleton__m_load_2 :: proc(this: i64, p_abeClientInform
             if jexc != 0 { return 0; }
         }
         if true {
-            jsave_N69741 := jexc;
+            jsave_N69768 := jexc;
             jexc = 0;
             for {
                 if jt(jb(l_recordStore != 0)) {
@@ -225,7 +225,7 @@ HighScoreNamePersistanceSingleton__m_load_2 :: proc(this: i64, p_abeClientInform
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N69741; }
+            if jexc == 0 { jexc = jsave_N69768; }
         }
         if jexc != 0 { return 0; }
         { return HighScoreNamePersistanceSingleton__uget_name(this); }
@@ -261,7 +261,7 @@ HighScoreNamePersistanceSingleton__m_save_3 :: proc(this: i64, p_abeClientInform
             if jexc != 0 { return 0; }
         }
         if true {
-            jsave_N71150 := jexc;
+            jsave_N71177 := jexc;
             jexc = 0;
             for {
                 if jt(jb(l_recordStore != 0)) {
@@ -279,7 +279,7 @@ HighScoreNamePersistanceSingleton__m_save_3 :: proc(this: i64, p_abeClientInform
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N71150; }
+            if jexc == 0 { jexc = jsave_N71177; }
         }
         if jexc != 0 { return 0; }
     return 0;

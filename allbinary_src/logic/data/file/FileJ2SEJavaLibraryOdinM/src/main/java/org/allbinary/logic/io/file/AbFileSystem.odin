@@ -113,11 +113,11 @@ AbFileSystem__m_readAsString_2 :: proc(this: i64, p_fileName: i64, p_bytes: i64)
             if jexc != 0 { return 0; }
         }
         if true {
-            jsave_N67278 := jexc;
+            jsave_N67284 := jexc;
             jexc = 0;
             jm_close_1(this, l_closeable);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N67278; }
+            if jexc == 0 { jexc = jsave_N67284; }
         }
         if jexc != 0 { return 0; }
         { return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()); }

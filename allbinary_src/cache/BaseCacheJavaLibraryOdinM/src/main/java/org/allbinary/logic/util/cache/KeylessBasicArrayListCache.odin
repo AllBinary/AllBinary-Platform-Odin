@@ -76,12 +76,12 @@ KeylessBasicArrayListCache__m_clear_0 :: proc(this: i64) -> i64 {
         l_basicArrayList: i64 = 0;
         if true {
             l_index: i64 = ji(jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1);
-            jfirst_N67346 := true;
+            jfirst_N67358 := true;
             for {
-                if !jfirst_N67346 {
+                if !jfirst_N67358 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67346 = false;
+                jfirst_N67358 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index));
             if jexc != 0 { break; }
@@ -103,12 +103,12 @@ KeylessBasicArrayListCache__m_log_0 :: proc(this: i64) -> i64 {
         l_basicArrayList: i64 = 0;
         if true {
             l_index: i64 = ji(jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1);
-            jfirst_N67740 := true;
+            jfirst_N67752 := true;
             for {
-                if !jfirst_N67740 {
+                if !jfirst_N67752 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67740 = false;
+                jfirst_N67752 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_append_1(l_stringBuffer, l_S_LABEL);
             if jexc != 0 { break; }

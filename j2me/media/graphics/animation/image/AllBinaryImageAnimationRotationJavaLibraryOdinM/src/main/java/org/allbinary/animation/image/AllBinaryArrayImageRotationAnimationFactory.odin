@@ -108,12 +108,12 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1 :: proc(this: i64, 
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N69702 := true;
+            jfirst_N69743 := true;
             for {
-                if !jfirst_N69702 {
+                if !jfirst_N69743 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69702 = false;
+                jfirst_N69743 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_scaledImageArray, l_index, jm_createImage_5(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))));
             if jexc != 0 { break; }

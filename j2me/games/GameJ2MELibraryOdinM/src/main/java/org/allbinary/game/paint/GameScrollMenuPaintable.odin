@@ -83,12 +83,12 @@ GameScrollMenuPaintable__m_setColor_1 :: proc(this: i64, p_basicColor: i64) -> i
         l_stringComponent: i64 = 0;
         if true {
             l_index: i64 = ji(jm_size_0(l_scrollSelectionForm) - 1);
-            jfirst_N68655 := true;
+            jfirst_N68693 := true;
             for {
-                if !jfirst_N68655 {
+                if !jfirst_N68693 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68655 = false;
+                jfirst_N68693 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_item = jm_get_1(l_scrollSelectionForm, l_index);
             if jexc != 0 { break; }

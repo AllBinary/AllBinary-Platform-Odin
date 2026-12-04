@@ -58,9 +58,9 @@ SimultaneousCompoundRotationAnimation__m_setFrame_1 :: proc(this: i64, p_frameIn
     l_frameIndex: i64 = p_frameIndex;
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N67807 := true;
+            jfirst_N67835 := true;
             for {
-                jfirst_N67807 = false;
+                jfirst_N67835 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_setFrame_1(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_frameIndex);
             if jexc != 0 { break; }
@@ -84,9 +84,9 @@ SimultaneousCompoundRotationAnimation__m_getSize_0 :: proc(this: i64) -> i64 {
 SimultaneousCompoundRotationAnimation__m_previousFrame_0 :: proc(this: i64) -> i64 {
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N68201 := true;
+            jfirst_N68229 := true;
             for {
-                jfirst_N68201 = false;
+                jfirst_N68229 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_previousFrame_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index));
             if jexc != 0 { break; }
@@ -98,9 +98,9 @@ SimultaneousCompoundRotationAnimation__m_previousFrame_0 :: proc(this: i64) -> i
 SimultaneousCompoundRotationAnimation__m_nextFrame_0 :: proc(this: i64) -> i64 {
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N68346 := true;
+            jfirst_N68374 := true;
             for {
-                jfirst_N68346 = false;
+                jfirst_N68374 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_nextFrame_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index));
             if jexc != 0 { break; }
@@ -112,9 +112,9 @@ SimultaneousCompoundRotationAnimation__m_nextFrame_0 :: proc(this: i64) -> i64 {
 SimultaneousCompoundRotationAnimation__m_previousRotation_0 :: proc(this: i64) -> i64 {
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N68502 := true;
+            jfirst_N68530 := true;
             for {
-                jfirst_N68502 = false;
+                jfirst_N68530 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_previousRotation_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index));
             if jexc != 0 { break; }
@@ -126,9 +126,9 @@ SimultaneousCompoundRotationAnimation__m_previousRotation_0 :: proc(this: i64) -
 SimultaneousCompoundRotationAnimation__m_nextRotation_0 :: proc(this: i64) -> i64 {
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N68647 := true;
+            jfirst_N68675 := true;
             for {
-                jfirst_N68647 = false;
+                jfirst_N68675 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_nextRotation_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index));
             if jexc != 0 { break; }
@@ -151,9 +151,9 @@ SimultaneousCompoundRotationAnimation__m_paintXY_3 :: proc(this: i64, p_graphics
     l_y: i64 = p_y;
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N68914 := true;
+            jfirst_N68942 := true;
             for {
-                jfirst_N68914 = false;
+                jfirst_N68942 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_paintXY_3(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
             if jexc != 0 { break; }
@@ -169,9 +169,9 @@ SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4 :: proc(this: i64, p_g
     l_z: i64 = p_z;
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N69153 := true;
+            jfirst_N69181 := true;
             for {
-                jfirst_N69153 = false;
+                jfirst_N69181 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_paintThreedXYZ_4(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
             if jexc != 0 { break; }
@@ -184,9 +184,9 @@ SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1 :: proc(this: i64
     l_direction: i64 = p_direction;
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N69420 := true;
+            jfirst_N69448 := true;
             for {
-                jfirst_N69420 = false;
+                jfirst_N69448 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_setFrameByDirection_1(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction);
             if jexc != 0 { break; }
@@ -199,9 +199,9 @@ SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1 :: proc(this: i64, p_
     l_angle: i64 = p_angle;
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N69603 := true;
+            jfirst_N69631 := true;
             for {
-                jfirst_N69603 = false;
+                jfirst_N69631 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_setFrameToAngle_1(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle);
             if jexc != 0 { break; }
@@ -220,9 +220,9 @@ SimultaneousCompoundRotationAnimation__m_adjustFrame_1 :: proc(this: i64, p_angl
     l_angle: i64 = p_angle;
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N69883 := true;
+            jfirst_N69911 := true;
             for {
-                jfirst_N69883 = false;
+                jfirst_N69911 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_adjustFrame_1(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle);
             if jexc != 0 { break; }
@@ -248,9 +248,9 @@ SimultaneousCompoundRotationAnimation__m_set_1 :: proc(this: i64, p_gl: i64) -> 
     l_gl: i64 = p_gl;
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            jfirst_N70277 := true;
+            jfirst_N70305 := true;
             for {
-                jfirst_N70277 = false;
+                jfirst_N70305 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_set_1(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
             if jexc != 0 { break; }

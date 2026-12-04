@@ -155,12 +155,12 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1 :: proc(this: 
         l_countedPickedUpLayerInterfaceFactory: i64 = 0;
         if true {
             l_index: i64 = PickupBehavior__uget_countedIndex(this);
-            jfirst_N72040 := true;
+            jfirst_N72105 := true;
             for {
-                if !jfirst_N72040 {
+                if !jfirst_N72105 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72040 = false;
+                jfirst_N72105 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index);
             if jexc != 0 { break; }
@@ -168,9 +168,9 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1 :: proc(this: 
             if jexc != 0 { break; }
             if true {
                 l_index2: i64 = jr_alen(l_pickedUpLayerTypeArray);
-                jfirst_N72138 := true;
+                jfirst_N72203 := true;
                 for {
-                    jfirst_N72138 = false;
+                    jfirst_N72203 = false;
                     if !jt(jb(jr_predec(&l_index2) >= 0)) { break; }
                 if jt(jb(jm_getPickedUpLayerType_0(l_countedPickedUpLayerInterfaceFactory) == jr_aget(l_pickedUpLayerTypeArray, l_index2))) {
                     if jt(jb(jm_getTotal_0(l_nextCountedLayerInterfaceFactory) > 0)) {
@@ -196,12 +196,12 @@ PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1 :: proc(this: i64, p_
         l_nextCountedLayerInterfaceFactory: i64 = 0;
         if true {
             l_index: i64 = PickupBehavior__uget_countedIndex(this);
-            jfirst_N72673 := true;
+            jfirst_N72738 := true;
             for {
-                if !jfirst_N72673 {
+                if !jfirst_N72738 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72673 = false;
+                jfirst_N72738 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index);
             if jexc != 0 { break; }

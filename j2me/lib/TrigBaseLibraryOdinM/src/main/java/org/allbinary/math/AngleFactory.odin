@@ -73,12 +73,12 @@ AngleFactory__init_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 1;
-            jfirst_N67652 := true;
+            jfirst_N67662 := true;
             for {
-                if !jfirst_N67652 {
+                if !jfirst_N67662 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67652 = false;
+                jfirst_N67662 = false;
                 if !jt(jb(l_index < 90)) { break; }
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
             if jexc != 0 { break; }
@@ -91,12 +91,12 @@ AngleFactory__init_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 91;
-            jfirst_N67887 := true;
+            jfirst_N67897 := true;
             for {
-                if !jfirst_N67887 {
+                if !jfirst_N67897 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67887 = false;
+                jfirst_N67897 = false;
                 if !jt(jb(l_index < 180)) { break; }
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
             if jexc != 0 { break; }
@@ -109,12 +109,12 @@ AngleFactory__init_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 181;
-            jfirst_N68122 := true;
+            jfirst_N68132 := true;
             for {
-                if !jfirst_N68122 {
+                if !jfirst_N68132 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68122 = false;
+                jfirst_N68132 = false;
                 if !jt(jb(l_index < 270)) { break; }
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
             if jexc != 0 { break; }
@@ -127,12 +127,12 @@ AngleFactory__init_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 271;
-            jfirst_N68357 := true;
+            jfirst_N68367 := true;
             for {
-                if !jfirst_N68357 {
+                if !jfirst_N68367 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68357 = false;
+                jfirst_N68367 = false;
                 if !jt(jb(l_index < l_total)) { break; }
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
             if jexc != 0 { break; }
@@ -183,12 +183,12 @@ AngleFactory__s_main_1 :: proc(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N69273 := true;
+            jfirst_N69283 := true;
             for {
-                if !jfirst_N69273 {
+                if !jfirst_N69283 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69273 = false;
+                jfirst_N69283 = false;
                 if !jt(jb(l_index < 360)) { break; }
             jm_append_1(jm_appendshort_1(jm_append_1(jm_appendint_1(l_stringMaker, l_index), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_getValue_0(jm_getClosestDirection_1(l_angleFactory, l_index))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
             if jexc != 0 { break; }

@@ -62,12 +62,12 @@ BasicPaintablesCanvas__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1);
-            jfirst_N71025 := true;
+            jfirst_N71096 := true;
             for {
-                if !jfirst_N71025 {
+                if !jfirst_N71096 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N71025 = false;
+                jfirst_N71096 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_paint_1(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
             if jexc != 0 { break; }

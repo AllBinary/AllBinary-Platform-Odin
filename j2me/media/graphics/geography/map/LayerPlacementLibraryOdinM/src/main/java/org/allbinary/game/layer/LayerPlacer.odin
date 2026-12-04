@@ -63,12 +63,12 @@ LayerPlacer__m_processList_1 :: proc(this: i64, p_list: i64) -> i64 {
         l_layerPlacementInterface: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N67558 := true;
+            jfirst_N67583 := true;
             for {
-                if !jfirst_N67558 {
+                if !jfirst_N67583 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67558 = false;
+                jfirst_N67583 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_layerPlacementInterface = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

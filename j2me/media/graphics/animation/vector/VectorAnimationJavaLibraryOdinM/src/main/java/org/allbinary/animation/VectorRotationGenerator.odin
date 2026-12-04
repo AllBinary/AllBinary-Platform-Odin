@@ -88,12 +88,12 @@ VectorRotationGenerator__m_getInstanceFrames_4 :: proc(this: i64, p_width: i64, 
             l_size: i64 = jr_alen(l_points);
             if true {
                 l_index: i64 = 0;
-                jfirst_N67993 := true;
+                jfirst_N68011 := true;
                 for {
-                    if !jfirst_N67993 {
+                    if !jfirst_N68011 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67993 = false;
+                    jfirst_N68011 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_add_1(l_pointBasicArrayList, jm_createXY_2(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
                 if jexc != 0 { break; }

@@ -69,12 +69,12 @@ MultiKeyPressesAI__m_update_0 :: proc(this: i64) -> i64 {
         if jt(jm_isOn_0(this)) {
             if true {
                 l_index: i64 = 0;
-                jfirst_N69138 := true;
+                jfirst_N69180 := true;
                 for {
-                    if !jfirst_N69138 {
+                    if !jfirst_N69180 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69138 = false;
+                    jfirst_N69180 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_key: i64 = jm_intValue_0(jr_aget(l_keys, l_index));
                 if jexc != 0 { break; }
@@ -88,12 +88,12 @@ MultiKeyPressesAI__m_update_0 :: proc(this: i64) -> i64 {
         } else {
             if true {
                 l_index: i64 = 0;
-                jfirst_N68917 := true;
+                jfirst_N68959 := true;
                 for {
-                    if !jfirst_N68917 {
+                    if !jfirst_N68959 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68917 = false;
+                    jfirst_N68959 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_key: i64 = jm_intValue_0(jr_aget(l_keys, l_index));
                 if jexc != 0 { break; }

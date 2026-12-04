@@ -54,9 +54,9 @@ RectangleCollisionPointUtil__s_allPointsInside_5 :: proc(p_rectX1: i64, p_rectY1
         l_point: i64 = 0;
         if true {
             l_index: i64 = jm_size_0(l_list);
-            jfirst_N66150 := true;
+            jfirst_N66155 := true;
             for {
-                jfirst_N66150 = false;
+                jfirst_N66155 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_point = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -83,9 +83,9 @@ RectangleCollisionPointUtil__s_allPointsInsideCell_7 :: proc(p_rectX1: i64, p_re
         l_point: i64 = 0;
         if true {
             l_index: i64 = jm_size_0(l_list);
-            jfirst_N66572 := true;
+            jfirst_N66577 := true;
             for {
-                jfirst_N66572 = false;
+                jfirst_N66577 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_point = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

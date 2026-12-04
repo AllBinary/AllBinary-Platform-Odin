@@ -133,7 +133,7 @@ WeaponProperties__m_setSpeed_1 :: proc(this: i64, p_speed: i64) -> i64 {
 }
 WeaponProperties__m_getDamageI_1 :: proc(this: i64, p_range: i64) -> i64 {
     l_range: i64 = p_range;
-        { return jlsub(jm_getDamage_0(this), (jidiv((ji(jm_getDissipation_0(this) * l_range)), jm_getScaled_0(WeaponProperties__uget_speed(this))))); }
+        { return ji(jm_getDamage_0(this) - (jidiv((ji(jm_getDissipation_0(this) * l_range)), jm_getScaled_0(WeaponProperties__uget_speed(this))))); }
     return 0;
 }
 WeaponProperties__m_toStringArray_0 :: proc(this: i64) -> i64 {
@@ -142,11 +142,11 @@ WeaponProperties__m_toStringArray_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jr_aset(l_stringArray, jr_postinc(&l_index), jm_toString_0(jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_DAMAGE()), ji(jm_getDamage_0(this)))));
+        jr_aset(l_stringArray, jr_postinc(&l_index), jm_toString_0(jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this))));
         if jexc != 0 { return 0; }
         jm_delete_2(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
         if jexc != 0 { return 0; }
-        jr_aset(l_stringArray, jr_postinc(&l_index), jm_toString_0(jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_RANGE()), ji(jm_getRange_0(this)))));
+        jr_aset(l_stringArray, jr_postinc(&l_index), jm_toString_0(jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this))));
         if jexc != 0 { return 0; }
         jm_delete_2(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
         if jexc != 0 { return 0; }
@@ -158,11 +158,11 @@ WeaponProperties__m_toStringArray_0 :: proc(this: i64) -> i64 {
 WeaponProperties__m_toString_0 :: proc(this: i64) -> i64 {
         l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_DAMAGE()), ji(jm_getDamage_0(this)));
+        jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this));
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_RANGE()), ji(jm_getRange_0(this)));
+        jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this));
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }

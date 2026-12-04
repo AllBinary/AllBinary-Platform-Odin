@@ -79,12 +79,12 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N69174 := true;
+            jfirst_N69220 := true;
             for {
-                if !jfirst_N69174 {
+                if !jfirst_N69220 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69174 = false;
+                jfirst_N69220 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_terrainEvent: i64 = jm_removeAt_1(l_list, l_index);
             if jexc != 0 { break; }

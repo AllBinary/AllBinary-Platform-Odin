@@ -75,7 +75,7 @@ ByteUtil__m_not_1 :: proc(this: i64, p_array: i64) -> i64 {
         l_size: i64 = jr_alen(l_array);
         l_index: i64 = 0;
         for jt(jb(l_index < l_size)) {
-            jr_aset(l_bytes, l_index, jr_i8((~jr_aget(l_array, l_index))));
+            jr_aset(l_bytes, l_index, jr_i8((~i64(jr_aget(l_array, l_index)))));
             if jexc != 0 { break; }
             l_index = ji(l_index + 1);
         }
@@ -124,12 +124,12 @@ ByteUtil__m_compare_2 :: proc(this: i64, p_newByteArray: i64, p_oldByteArray: i6
         l_size: i64 = jr_alen(l_newByteArray);
         if true {
             l_index: i64 = 0;
-            jfirst_N67087 := true;
+            jfirst_N67088 := true;
             for {
-                if !jfirst_N67087 {
+                if !jfirst_N67088 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67087 = false;
+                jfirst_N67088 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jb(jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index))) {
                 { return 0; }
@@ -162,12 +162,12 @@ ByteUtil__m_compareWithStats_4 :: proc(this: i64, p_newByteArray: i64, p_newSize
         l_size: i64 = l_newSize;
         if true {
             l_index: i64 = 0;
-            jfirst_N67575 := true;
+            jfirst_N67576 := true;
             for {
-                if !jfirst_N67575 {
+                if !jfirst_N67576 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67575 = false;
+                jfirst_N67576 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jb(jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index))) {
                 { return 0; }

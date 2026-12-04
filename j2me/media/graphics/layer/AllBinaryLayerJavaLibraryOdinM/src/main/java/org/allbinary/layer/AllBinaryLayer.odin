@@ -155,7 +155,7 @@ AllBinaryLayer__m_getY2_0 :: proc(this: i64) -> i64 {
     return 0;
 }
 AllBinaryLayer__m_getZ2_0 :: proc(this: i64) -> i64 {
-        { return ji((ji(jm_getZP_0(this) + jm_getDepth_0(this)))); }
+        { return ji((jladd(jm_getZP_0(this), jm_getDepth_0(this)))); }
     return 0;
 }
 AllBinaryLayer__m_getName_0 :: proc(this: i64) -> i64 {

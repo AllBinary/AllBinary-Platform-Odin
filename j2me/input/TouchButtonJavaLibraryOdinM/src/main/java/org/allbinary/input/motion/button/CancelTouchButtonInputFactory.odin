@@ -53,12 +53,12 @@ CancelTouchButtonInputFactory__init_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(jr_alen(CancelTouchButtonInputFactory__uget_cancelInputArray(this)) - 1);
-            jfirst_N67114 := true;
+            jfirst_N67127 := true;
             for {
-                if !jfirst_N67114 {
+                if !jfirst_N67127 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67114 = false;
+                jfirst_N67127 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), l_index, jgetf_NONE(l_basicTouchInputFactory));
             if jexc != 0 { break; }

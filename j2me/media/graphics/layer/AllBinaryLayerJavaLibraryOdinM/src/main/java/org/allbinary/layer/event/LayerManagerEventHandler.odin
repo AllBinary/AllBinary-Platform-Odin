@@ -89,9 +89,9 @@ LayerManagerEventHandler__m_fireEvent_1 :: proc(this: i64, p_eventObject: i64) -
     l_eventObject: i64 = p_eventObject;
         if true {
             l_index: i64 = jm_size_0(LayerManagerEventHandler__uget_list(this));
-            jfirst_N67856 := true;
+            jfirst_N67878 := true;
             for {
-                jfirst_N67856 = false;
+                jfirst_N67878 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             for {
                 l_layerManagerEventListener: i64 = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index);
@@ -118,9 +118,9 @@ LayerManagerEventHandler__m_fireDeleteEvent_1 :: proc(this: i64, p_eventObject: 
     l_eventObject: i64 = p_eventObject;
         if true {
             l_index: i64 = jm_size_0(LayerManagerEventHandler__uget_list(this));
-            jfirst_N68348 := true;
+            jfirst_N68370 := true;
             for {
-                jfirst_N68348 = false;
+                jfirst_N68370 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             for {
                 l_layerManagerEventListener: i64 = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index);

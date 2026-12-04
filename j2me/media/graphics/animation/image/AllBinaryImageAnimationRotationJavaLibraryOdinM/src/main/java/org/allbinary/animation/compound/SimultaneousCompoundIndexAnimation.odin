@@ -53,9 +53,9 @@ SimultaneousCompoundIndexAnimation__m_setFrame_1 :: proc(this: i64, p_frameIndex
     l_frameIndex: i64 = p_frameIndex;
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this));
-            jfirst_N66890 := true;
+            jfirst_N66906 := true;
             for {
-                jfirst_N66890 = false;
+                jfirst_N66906 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_setFrame_1(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_frameIndex);
             if jexc != 0 { break; }
@@ -79,9 +79,9 @@ SimultaneousCompoundIndexAnimation__m_getSize_0 :: proc(this: i64) -> i64 {
 SimultaneousCompoundIndexAnimation__m_previousFrame_0 :: proc(this: i64) -> i64 {
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this));
-            jfirst_N67284 := true;
+            jfirst_N67300 := true;
             for {
-                jfirst_N67284 = false;
+                jfirst_N67300 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_previousFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index));
             if jexc != 0 { break; }
@@ -93,9 +93,9 @@ SimultaneousCompoundIndexAnimation__m_previousFrame_0 :: proc(this: i64) -> i64 
 SimultaneousCompoundIndexAnimation__m_nextFrame_0 :: proc(this: i64) -> i64 {
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this));
-            jfirst_N67429 := true;
+            jfirst_N67445 := true;
             for {
-                jfirst_N67429 = false;
+                jfirst_N67445 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_nextFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index));
             if jexc != 0 { break; }
@@ -118,9 +118,9 @@ SimultaneousCompoundIndexAnimation__m_paintXY_3 :: proc(this: i64, p_graphics: i
     l_y: i64 = p_y;
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this));
-            jfirst_N67707 := true;
+            jfirst_N67723 := true;
             for {
-                jfirst_N67707 = false;
+                jfirst_N67723 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_paintXY_3(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
             if jexc != 0 { break; }
@@ -136,9 +136,9 @@ SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4 :: proc(this: i64, p_grap
     l_z: i64 = p_z;
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this));
-            jfirst_N67946 := true;
+            jfirst_N67962 := true;
             for {
-                jfirst_N67946 = false;
+                jfirst_N67962 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_paintThreedXYZ_4(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
             if jexc != 0 { break; }
@@ -151,9 +151,9 @@ SimultaneousCompoundIndexAnimation__m_set_1 :: proc(this: i64, p_gl: i64) -> i64
     l_gl: i64 = p_gl;
         if true {
             l_index: i64 = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this));
-            jfirst_N68213 := true;
+            jfirst_N68229 := true;
             for {
-                jfirst_N68213 = false;
+                jfirst_N68229 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_set_1(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
             if jexc != 0 { break; }

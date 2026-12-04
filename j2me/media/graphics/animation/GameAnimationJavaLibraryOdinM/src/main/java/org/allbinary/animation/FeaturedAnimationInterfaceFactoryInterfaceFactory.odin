@@ -79,12 +79,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3 :: proc(th
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68293 := true;
+            jfirst_N68323 := true;
             for {
-                if !jfirst_N68293 {
+                if !jfirst_N68323 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68293 = false;
+                jfirst_N68323 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_featureInterface: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -124,12 +124,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
         l_animationInterfaceFactoryInterface: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N69285 := true;
+            jfirst_N69315 := true;
             for {
-                if !jfirst_N69285 {
+                if !jfirst_N69315 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69285 = false;
+                jfirst_N69315 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -167,12 +167,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             if jexc != 0 { return 0; }
             if true {
                 l_index: i64 = 0;
-                jfirst_N70530 := true;
+                jfirst_N70560 := true;
                 for {
-                    if !jfirst_N70530 {
+                    if !jfirst_N70560 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70530 = false;
+                    jfirst_N70560 = false;
                     if !jt(jb(l_index < l_size2)) { break; }
                 jm_append_1(l_stringBuffer, jm_toString_0(jm_get_1(l_resourceTypeAvailableList, l_index)));
                 if jexc != 0 { break; }
@@ -187,12 +187,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             if jexc != 0 { return 0; }
             if true {
                 l_index: i64 = 0;
-                jfirst_N70771 := true;
+                jfirst_N70801 := true;
                 for {
-                    if !jfirst_N70771 {
+                    if !jfirst_N70801 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70771 = false;
+                    jfirst_N70801 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_append_1(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
                 if jexc != 0 { break; }
@@ -218,12 +218,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             if jexc != 0 { return 0; }
             if true {
                 l_index: i64 = 0;
-                jfirst_N69649 := true;
+                jfirst_N69679 := true;
                 for {
-                    if !jfirst_N69649 {
+                    if !jfirst_N69679 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69649 = false;
+                    jfirst_N69679 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index);
                 if jexc != 0 { break; }

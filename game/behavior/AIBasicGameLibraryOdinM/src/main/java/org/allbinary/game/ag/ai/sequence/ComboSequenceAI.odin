@@ -54,12 +54,12 @@ ComboSequenceAI__m_processAI_1 :: proc(this: i64, p_allBinaryLayerManager: i64) 
         l_size: i64 = jr_alen(l_artificialIntelligenceInterfaceArray);
         if true {
             l_index: i64 = 0;
-            jfirst_N68357 := true;
+            jfirst_N68396 := true;
             for {
-                if !jfirst_N68357 {
+                if !jfirst_N68396 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68357 = false;
+                jfirst_N68396 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_setIndex_1(this, l_index);
             if jexc != 0 { break; }

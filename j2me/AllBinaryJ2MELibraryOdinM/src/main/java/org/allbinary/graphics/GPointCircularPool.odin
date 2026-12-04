@@ -40,12 +40,12 @@ GPointCircularPool__init_1 :: proc(this: i64, p_size: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(l_size - 1);
-            jfirst_N66043 := true;
+            jfirst_N66048 := true;
             for {
-                if !jfirst_N66043 {
+                if !jfirst_N66048 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66043 = false;
+                jfirst_N66048 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jr_aset(GPointCircularPool__uget_OBJECT_ARRAY(this), l_index, CustomGPoint__s_getInstance3_2(0, 0));
             if jexc != 0 { break; }

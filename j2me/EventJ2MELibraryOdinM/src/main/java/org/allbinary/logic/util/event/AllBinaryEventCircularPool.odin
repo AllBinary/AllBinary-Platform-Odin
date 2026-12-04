@@ -55,12 +55,12 @@ AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1 :: proc(this: i64
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N66052 := true;
+            jfirst_N66057 := true;
             for {
-                if !jfirst_N66052 {
+                if !jfirst_N66057 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66052 = false;
+                jfirst_N66057 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(AllBinaryEventCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryEventObjectFactoryInterface));
             if jexc != 0 { break; }

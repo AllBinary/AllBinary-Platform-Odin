@@ -111,12 +111,12 @@ HighScoreUtil__m_saveHighScore_0 :: proc(this: i64) -> i64 {
         l_highScoresAsString: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N70319 := true;
+            jfirst_N70351 := true;
             for {
-                if !jfirst_N70319 {
+                if !jfirst_N70351 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70319 = false;
+                jfirst_N70351 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_highScores = jr_aget(HighScoreUtil__uget_highScoresArray(this), l_index);
             if jexc != 0 { break; }

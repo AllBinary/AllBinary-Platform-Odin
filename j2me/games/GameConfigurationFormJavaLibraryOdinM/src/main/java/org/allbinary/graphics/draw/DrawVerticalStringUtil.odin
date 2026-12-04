@@ -91,12 +91,12 @@ DrawVerticalStringUtil__m_updateMeasurement_2 :: proc(this: i64, p_graphics: i64
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(l_size - 1);
-            jfirst_N67098 := true;
+            jfirst_N67107 := true;
             for {
-                if !jfirst_N67098 {
+                if !jfirst_N67107 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67098 = false;
+                jfirst_N67107 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_aChar = jm_charAt_1(l_string, l_index);
             if jexc != 0 { break; }
@@ -121,12 +121,12 @@ DrawVerticalStringUtil__m_paintVerticle_5 :: proc(this: i64, p_graphics: i64, p_
         l_aChar: i64 = 0;
         if true {
             l_index: i64 = ji(l_size - 1);
-            jfirst_N67490 := true;
+            jfirst_N67499 := true;
             for {
-                if !jfirst_N67490 {
+                if !jfirst_N67499 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67490 = false;
+                jfirst_N67499 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_aChar = jm_charAt_1(l_string, l_index);
             if jexc != 0 { break; }
@@ -169,12 +169,12 @@ DrawVerticalStringUtil__m_drawCenterStrings_5 :: proc(this: i64, p_graphics: i64
         l_extraLines: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N68434 := true;
+            jfirst_N68443 := true;
             for {
-                if !jfirst_N68434 {
+                if !jfirst_N68443 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68434 = false;
+                jfirst_N68443 = false;
                 if !jt(jb(l_index < jr_alen(l_stringArray))) { break; }
             l_string: i64 = jr_aget(l_stringArray, l_index);
             if jexc != 0 { break; }

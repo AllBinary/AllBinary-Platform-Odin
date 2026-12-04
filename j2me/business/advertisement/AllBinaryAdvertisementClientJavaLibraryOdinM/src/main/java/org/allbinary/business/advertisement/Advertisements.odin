@@ -89,9 +89,9 @@ Advertisements__m_processRandomPage_0 :: proc(this: i64) -> i64 {
 Advertisements__m_stopAllPage_0 :: proc(this: i64) -> i64 {
         if true {
             l_index: i64 = jm_size_0(Advertisements__uget_pageList(this));
-            jfirst_N67085 := true;
+            jfirst_N67095 := true;
             for {
-                jfirst_N67085 = false;
+                jfirst_N67095 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_advertisementProcessorInterface: i64 = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this)), l_index);
             if jexc != 0 { break; }
@@ -113,9 +113,9 @@ Advertisements__m_addBanner_1 :: proc(this: i64, p_advertisementProcessorInterfa
 Advertisements__m_startAll_0 :: proc(this: i64) -> i64 {
         if true {
             l_index: i64 = jm_size_0(Advertisements__uget_bannerList(this));
-            jfirst_N67399 := true;
+            jfirst_N67409 := true;
             for {
-                jfirst_N67399 = false;
+                jfirst_N67409 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_advertisementProcessorInterface: i64 = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index);
             if jexc != 0 { break; }
@@ -129,9 +129,9 @@ Advertisements__m_startAll_0 :: proc(this: i64) -> i64 {
 Advertisements__m_stopAllBanner_0 :: proc(this: i64) -> i64 {
         if true {
             l_index: i64 = jm_size_0(Advertisements__uget_bannerList(this));
-            jfirst_N67588 := true;
+            jfirst_N67598 := true;
             for {
-                jfirst_N67588 = false;
+                jfirst_N67598 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_advertisementProcessorInterface: i64 = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index);
             if jexc != 0 { break; }

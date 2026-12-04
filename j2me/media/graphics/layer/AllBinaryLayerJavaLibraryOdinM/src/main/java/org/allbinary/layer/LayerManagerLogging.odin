@@ -150,12 +150,12 @@ LayerManagerLogging__m_log_1 :: proc(this: i64, p_layerManager: i64) -> i64 {
         l_allBinaryLayer: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N70696 := true;
+            jfirst_N70722 := true;
             for {
-                if !jfirst_N70696 {
+                if !jfirst_N70722 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70696 = false;
+                jfirst_N70722 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_allBinaryLayer = (jm_getLayerAt_1(l_layerManager, l_index));
             if jexc != 0 { break; }

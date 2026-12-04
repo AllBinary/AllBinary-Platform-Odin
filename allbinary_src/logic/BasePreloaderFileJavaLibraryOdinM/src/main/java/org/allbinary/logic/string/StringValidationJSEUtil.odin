@@ -47,12 +47,12 @@ StringValidationJSEUtil__s_isBlank_1 :: proc(p_string: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_i: i64 = 0;
-            jfirst_N65662 := true;
+            jfirst_N65663 := true;
             for {
-                if !jfirst_N65662 {
+                if !jfirst_N65663 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N65662 = false;
+                jfirst_N65663 = false;
                 if !jt(jb(l_i < l_len)) { break; }
             l_c: i64 = jm_charAt_1(l_string, l_i);
             if jexc != 0 { break; }

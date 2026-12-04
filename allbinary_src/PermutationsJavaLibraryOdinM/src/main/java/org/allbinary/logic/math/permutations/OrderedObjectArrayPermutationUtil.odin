@@ -103,12 +103,12 @@ OrderedObjectArrayPermutationUtil__m_factorial_1 :: proc(this: i64, p_dataLength
         if jt(jb(l_dataLength > 1)) {
             if true {
                 l_i: i64 = 1;
-                jfirst_N67296 := true;
+                jfirst_N67304 := true;
                 for {
-                    if !jfirst_N67296 {
+                    if !jfirst_N67304 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N67296 = false;
+                    jfirst_N67304 = false;
                     if !jt(jb(l_i <= l_dataLength)) { break; }
                 l_temp = jlmul(l_temp, l_i);
                 }
@@ -128,12 +128,12 @@ OrderedObjectArrayPermutationUtil__m_generate_2 :: proc(this: i64, p_data: i64, 
         if jexc != 0 { return 0; }
         if true {
             l_count: i64 = 0;
-            jfirst_N67586 := true;
+            jfirst_N67594 := true;
             for {
-                if !jfirst_N67586 {
+                if !jfirst_N67594 {
                     l_count = jladd(l_count, 1);
                 }
-                jfirst_N67586 = false;
+                jfirst_N67594 = false;
                 if !jt(jb(l_count < jlsub(l_iterations, 1))) { break; }
             jm_getNext_1(this, l_data);
             if jexc != 0 { break; }
@@ -154,12 +154,12 @@ OrderedObjectArrayPermutationUtil__s_main_1 :: proc(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_i: i64 = 0;
-            jfirst_N67938 := true;
+            jfirst_N67946 := true;
             for {
-                if !jfirst_N67938 {
+                if !jfirst_N67946 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N67938 = false;
+                jfirst_N67946 = false;
                 if !jt(jb(l_i < l_TOTAL)) { break; }
             jr_aset(l_data, l_i, ComparableObject__new_0());
             if jexc != 0 { break; }

@@ -73,12 +73,12 @@ SmallBasicColorCacheFactory__m_getAndOrCreate_1 :: proc(this: i64, p_colorAsInt:
         l_basicColor: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N66554 := true;
+            jfirst_N66558 := true;
             for {
-                if !jfirst_N66554 {
+                if !jfirst_N66558 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66554 = false;
+                jfirst_N66558 = false;
                 if !jt(jb(l_index < SmallBasicColorCacheFactory__uget_SIZE(this))) { break; }
             if jt(jb(jr_aget(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this), l_index) == l_colorAsInt)) {
                 { return jr_aget(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), l_index); }

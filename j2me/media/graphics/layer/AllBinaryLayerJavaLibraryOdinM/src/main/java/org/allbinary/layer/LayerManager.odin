@@ -66,12 +66,12 @@ LayerManager__m_update_1 :: proc(this: i64, p_layerInterface: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 l_index: i64 = 0;
-                jfirst_N68316 := true;
+                jfirst_N68341 := true;
                 for {
-                    if !jfirst_N68316 {
+                    if !jfirst_N68341 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68316 = false;
+                    jfirst_N68341 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_nextLayerInterface = jm_get_1(LayerManager__uget_list(this), l_index);
                 if jexc != 0 { break; }
@@ -95,12 +95,12 @@ LayerManager__m_insert_1 :: proc(this: i64, p_layerInterface: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68718 := true;
+            jfirst_N68743 := true;
             for {
-                if !jfirst_N68718 {
+                if !jfirst_N68743 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68718 = false;
+                jfirst_N68743 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_nextLayerInterface = jm_get_1(LayerManager__uget_list(this), l_index);
             if jexc != 0 { break; }
@@ -175,9 +175,9 @@ LayerManager__m_paint_3 :: proc(this: i64, p_g: i64, p_x: i64, p_y: i64) -> i64 
             l_comp: i64 = 0;
             if true {
                 l_index: i64 = jm_size_0(LayerManager__uget_list(this));
-                jfirst_N69889 := true;
+                jfirst_N69914 := true;
                 for {
-                    jfirst_N69889 = false;
+                    jfirst_N69914 = false;
                     if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
                 l_comp = jr_aget(jgetf_objectArray(LayerManager__uget_list(this)), l_index);
                 if jexc != 0 { break; }

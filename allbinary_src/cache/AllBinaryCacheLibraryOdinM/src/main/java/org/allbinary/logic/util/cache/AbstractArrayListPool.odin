@@ -71,12 +71,12 @@ AbstractArrayListPool__m_addArray_1 :: proc(this: i64, p_cacheableInterfaces: i6
     l_cacheableInterfaces: i64 = p_cacheableInterfaces;
         if true {
             l_index: i64 = 0;
-            jfirst_N66865 := true;
+            jfirst_N66875 := true;
             for {
-                if !jfirst_N66865 {
+                if !jfirst_N66875 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66865 = false;
+                jfirst_N66875 = false;
                 if !jt(jb(l_index < jr_alen(l_cacheableInterfaces))) { break; }
             jm_add_1(AbstractArrayListPool__uget_buffers(this), jr_aget(l_cacheableInterfaces, l_index));
             if jexc != 0 { break; }

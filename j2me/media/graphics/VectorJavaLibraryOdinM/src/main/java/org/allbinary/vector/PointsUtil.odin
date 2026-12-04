@@ -57,12 +57,12 @@ PointsUtil__m_adjustXY_3 :: proc(this: i64, p_points: i64, p_x: i64, p_y: i64) -
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N65862 := true;
+            jfirst_N65863 := true;
             for {
-                if !jfirst_N65862 {
+                if !jfirst_N65863 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N65862 = false;
+                jfirst_N65863 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_size2: i64 = jr_alen(jr_aget(l_points, l_index));
             if jexc != 0 { break; }
@@ -70,12 +70,12 @@ PointsUtil__m_adjustXY_3 :: proc(this: i64, p_points: i64, p_x: i64, p_y: i64) -
             if jexc != 0 { break; }
             if true {
                 l_index2: i64 = 0;
-                jfirst_N65988 := true;
+                jfirst_N65989 := true;
                 for {
-                    if !jfirst_N65988 {
+                    if !jfirst_N65989 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N65988 = false;
+                    jfirst_N65989 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 if jt(jb(jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0) != 1000)) {
                     jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 0, ji(jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0) + l_x));
@@ -111,12 +111,12 @@ PointsUtil__m_adjust_3 :: proc(this: i64, p_points: i64, p_x: i64, p_y: i64) -> 
         if jexc != 0 { return 0; }
         if true {
             l_index2: i64 = 0;
-            jfirst_N66837 := true;
+            jfirst_N66838 := true;
             for {
-                if !jfirst_N66837 {
+                if !jfirst_N66838 {
                     l_index2 = ji(l_index2 + 1);
                 }
-                jfirst_N66837 = false;
+                jfirst_N66838 = false;
                 if !jt(jb(l_index2 < jr_alen(l_points))) { break; }
             if jt(jb(jr_aget(jr_aget(l_points, l_index2), 0) != 1000)) {
                 jr_aset(jr_aget(l_newPoints, l_index2), 0, ji(jr_aget(jr_aget(l_points, l_index2), 0) + l_x));

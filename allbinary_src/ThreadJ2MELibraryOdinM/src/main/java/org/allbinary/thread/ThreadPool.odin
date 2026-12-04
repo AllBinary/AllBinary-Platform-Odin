@@ -83,12 +83,12 @@ ThreadPool__m_init_0 :: proc(this: i64) -> i64 {
             l_pooledThread: i64 = 0;
             if true {
                 l_i: i64 = 0;
-                jfirst_N67954 := true;
+                jfirst_N67971 := true;
                 for {
-                    if !jfirst_N67954 {
+                    if !jfirst_N67971 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N67954 = false;
+                    jfirst_N67971 = false;
                     if !jt(jb(l_i < ThreadPool__uget_numThreads(this))) { break; }
                 l_pooledThread = PooledThread__new_1(this);
                 if jexc != 0 { break; }
@@ -121,12 +121,12 @@ ThreadPool__m_runTaskWithPriority_1 :: proc(this: i64, p_task: i64) -> i64 {
                 l_lowerPriorityRunnable: i64 = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this));
                 if true {
                     l_index: i64 = 0;
-                    jfirst_N68400 := true;
+                    jfirst_N68417 := true;
                     for {
-                        if !jfirst_N68400 {
+                        if !jfirst_N68417 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N68400 = false;
+                        jfirst_N68417 = false;
                         if !jt(jb(l_index < l_size)) { break; }
                     l_runnable = jm_get_1(ThreadPool__uget_taskQueue(this), l_index);
                     if jexc != 0 { break; }

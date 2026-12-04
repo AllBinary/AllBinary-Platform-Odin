@@ -62,9 +62,9 @@ BasicArrayListPool__m_addAll_1 :: proc(this: i64, p_usedList: i64) -> i64 {
     l_usedList: i64 = p_usedList;
         if true {
             l_index: i64 = jm_size_0(l_usedList);
-            jfirst_N66721 := true;
+            jfirst_N66733 := true;
             for {
-                jfirst_N66721 = false;
+                jfirst_N66733 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_anyType: i64 = jr_aget(jgetf_objectArray(l_usedList), l_index);
             if jexc != 0 { break; }
@@ -81,9 +81,9 @@ BasicArrayListPool__m_releaseUsedBackToPool_1 :: proc(this: i64, p_usedList: i64
     l_usedList: i64 = p_usedList;
         if true {
             l_index: i64 = jm_size_0(l_usedList);
-            jfirst_N66961 := true;
+            jfirst_N66973 := true;
             for {
-                jfirst_N66961 = false;
+                jfirst_N66973 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_list: i64 = jr_aget(jgetf_objectArray(l_usedList), l_index);
             if jexc != 0 { break; }

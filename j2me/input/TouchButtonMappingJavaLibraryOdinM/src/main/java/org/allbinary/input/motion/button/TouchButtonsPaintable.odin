@@ -63,9 +63,9 @@ TouchButtonsPaintable__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {
         l_touchButton: i64 = 0;
         if true {
             l_index: i64 = jm_size_0(l_list);
-            jfirst_N67673 := true;
+            jfirst_N67694 := true;
             for {
-                jfirst_N67673 = false;
+                jfirst_N67694 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -76,9 +76,9 @@ TouchButtonsPaintable__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = jm_size_0(l_list);
-            jfirst_N67832 := true;
+            jfirst_N67853 := true;
             for {
-                jfirst_N67832 = false;
+                jfirst_N67853 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

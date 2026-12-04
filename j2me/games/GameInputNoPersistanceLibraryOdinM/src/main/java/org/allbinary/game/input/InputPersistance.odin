@@ -104,12 +104,12 @@ InputPersistance__m_save_2 :: proc(this: i64, p_abeClientInformation: i64, p_has
         l_size: i64 = jr_alen(l_inputObjectArray);
         if true {
             l_index: i64 = 0;
-            jfirst_N69123 := true;
+            jfirst_N69149 := true;
             for {
-                if !jfirst_N69123 {
+                if !jfirst_N69149 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69123 = false;
+                jfirst_N69149 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameActionInput = jr_aget(l_inputObjectArray, l_index);
             if jexc != 0 { break; }
@@ -117,12 +117,12 @@ InputPersistance__m_save_2 :: proc(this: i64, p_abeClientInformation: i64, p_has
             if jexc != 0 { break; }
             if true {
                 l_index2: i64 = 0;
-                jfirst_N69248 := true;
+                jfirst_N69274 := true;
                 for {
-                    if !jfirst_N69248 {
+                    if !jfirst_N69274 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N69248 = false;
+                    jfirst_N69274 = false;
                     if !jt(jb(l_index2 < jm_size_0(l_list))) { break; }
                 l_input = jm_get_1(l_list, l_index2);
                 if jexc != 0 { break; }

@@ -102,12 +102,12 @@ LicenseInitInfoUtil__m_write_1 :: proc(this: i64, p_initData: i64) -> i64 {
             l_licenseServerCrypted: i64 = 0;
             if true {
                 l_index: i64 = 0;
-                jfirst_N68237 := true;
+                jfirst_N68259 := true;
                 for {
-                    if !jfirst_N68237 {
+                    if !jfirst_N68259 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68237 = false;
+                    jfirst_N68259 = false;
                     if !jt(jb(l_index < l_numberOfLicenseServers)) { break; }
                 l_licenseServerCrypted = jm_getByteArray_1(l_tsUtil, jm_encrypt_1(WeakCrypt__new_1(3), jm_getServer_1(l_initData, l_index)));
                 if jexc != 0 { break; }
@@ -167,12 +167,12 @@ LicenseInitInfoUtil__m_readAgain_1 :: proc(this: i64, p_initializeCounter: i64) 
                 l_licenseServerDecoded: i64 = 0;
                 if true {
                     l_index: i64 = 0;
-                    jfirst_N69620 := true;
+                    jfirst_N69642 := true;
                     for {
-                        if !jfirst_N69620 {
+                        if !jfirst_N69642 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N69620 = false;
+                        jfirst_N69642 = false;
                         if !jt(jb(l_index < l_numberOfLicenseServers)) { break; }
                     l_decodedByteArray = DatabaseEncoder__s_decode_1(jm_readUTF_0(l_iData));
                     if jexc != 0 { break; }

@@ -49,12 +49,12 @@ FileWrapperUtil__s_wrapFiles_1 :: proc(p_files: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 l_index: i64 = ji(jr_alen(l_files) - 1);
-                jfirst_N66275 := true;
+                jfirst_N66279 := true;
                 for {
-                    if !jfirst_N66275 {
+                    if !jfirst_N66279 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N66275 = false;
+                    jfirst_N66279 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 jr_aset(l_abFileArray, l_index, AbFile__new_1(jr_aget(l_files, l_index)));
                 if jexc != 0 { break; }

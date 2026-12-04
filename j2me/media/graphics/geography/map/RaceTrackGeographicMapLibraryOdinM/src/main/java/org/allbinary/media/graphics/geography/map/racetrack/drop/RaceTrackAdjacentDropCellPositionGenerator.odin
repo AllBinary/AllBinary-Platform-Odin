@@ -1,0 +1,197 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+package allbinary
+// jpackage org.allbinary.media.graphics.geography.map.racetrack.drop
+// jimport org.allbinary.game.identification.GroupCommonFactory
+// jimport org.allbinary.util.BasicArrayList
+// jimport org.allbinary.util.BasicArrayListD
+// jimport org.allbinary.direction.Direction
+// jimport org.allbinary.direction.DirectionFactory
+// jimport org.allbinary.game.identification.BasicGroupFactory
+// jimport org.allbinary.game.layer.AllBinaryGameLayerManager
+// jimport org.allbinary.game.layer.geographic.map.LayerCoveringCellPositionsUtil
+// jimport org.allbinary.graphics.GPoint
+// jimport org.allbinary.layer.AllBinaryLayer
+// jimport org.allbinary.layer.AllBinaryLayerManager
+// jimport org.allbinary.logic.StdUtil
+// jimport org.allbinary.media.graphics.geography.map.BasicGeographicMap
+// jimport org.allbinary.media.graphics.geography.map.BasicGeographicMapCellPositionFactory
+// jimport org.allbinary.media.graphics.geography.map.GeographicMapCellPosition
+// jimport org.allbinary.media.graphics.geography.map.GeographicMapCellType
+// jimport org.allbinary.media.graphics.geography.map.GeographicMapDirectionUtil
+// jimport org.allbinary.media.graphics.geography.map.SimpleGeographicMapCellPositionFactory
+// jimport org.allbinary.media.graphics.geography.map.drop.DropCellPositionGeneratorInterface
+// jimport org.allbinary.media.graphics.geography.map.drop.DropCellPositionHistory
+// jimport org.allbinary.media.graphics.geography.map.racetrack.BaseRaceTrackGeographicMap
+// jimport org.allbinary.media.graphics.geography.map.racetrack.RaceTrackGeographicMapCellType
+// jimport org.allbinary.media.graphics.geography.map.racetrack.RaceTrackGeographicMapCellTypeFactory
+// jimport org.allbinary.util.ABHashtable
+
+// jclass RaceTrackAdjacentDropCellPositionGenerator extends RaceTrackDropCellPositionGenerator
+// jfield RaceTrackAdjacentDropCellPositionGenerator layerCoveringCellPositionsUtil groupCommonFactory surroundingCellPositions hashtable geographicMapDirectionUtil
+RaceTrackAdjacentDropCellPositionGenerator__sinit: i64 = 0;
+RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON: i64 = 0;
+RaceTrackAdjacentDropCellPositionGenerator__sget_SINGLETON :: proc() -> i64 { RaceTrackAdjacentDropCellPositionGenerator__clinit(); return RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON; }
+RaceTrackAdjacentDropCellPositionGenerator__sset_SINGLETON :: proc(v: i64) -> i64 { RaceTrackAdjacentDropCellPositionGenerator__clinit(); RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON = v; return v; }
+RaceTrackAdjacentDropCellPositionGenerator__clinit :: proc() -> i64 {
+    if RaceTrackAdjacentDropCellPositionGenerator__sinit != 0 { return 0; }
+    RaceTrackAdjacentDropCellPositionGenerator__sinit = 1;
+    RaceTrackDropCellPositionGenerator__clinit();
+    RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON = RaceTrackAdjacentDropCellPositionGenerator__new_0();
+    return 0;
+}
+RaceTrackAdjacentDropCellPositionGenerator__initFields :: proc(this: i64) -> i64 {
+    RaceTrackAdjacentDropCellPositionGenerator__uset_layerCoveringCellPositionsUtil(this, LayerCoveringCellPositionsUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    RaceTrackAdjacentDropCellPositionGenerator__uset_groupCommonFactory(this, GroupCommonFactory__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    RaceTrackAdjacentDropCellPositionGenerator__uset_surroundingCellPositions(this, jr_newArray(4));
+    if jexc != 0 { return 0; }
+    RaceTrackAdjacentDropCellPositionGenerator__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if jexc != 0 { return 0; }
+    RaceTrackAdjacentDropCellPositionGenerator__uset_geographicMapDirectionUtil(this, GeographicMapDirectionUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    return 0;
+}
+RaceTrackAdjacentDropCellPositionGenerator__s_getInstance_0 :: proc() -> i64 {
+    RaceTrackAdjacentDropCellPositionGenerator__clinit();
+        { return RaceTrackAdjacentDropCellPositionGenerator__sget_SINGLETON(); }
+    return 0;
+}
+RaceTrackAdjacentDropCellPositionGenerator__init_0 :: proc(this: i64) -> i64 {
+    RaceTrackDropCellPositionGenerator__init_0(this);
+    if jexc != 0 { return 0; }
+    RaceTrackAdjacentDropCellPositionGenerator__initFields(this);
+    return 0;
+}
+RaceTrackAdjacentDropCellPositionGenerator__new_0 :: proc() -> i64 {
+    RaceTrackAdjacentDropCellPositionGenerator__clinit();
+    this := jnew(jcid_RaceTrackAdjacentDropCellPositionGenerator, jsize_RaceTrackAdjacentDropCellPositionGenerator);
+    RaceTrackAdjacentDropCellPositionGenerator__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPosition_2 :: proc(this: i64, p_column: i64, p_row: i64) -> i64 {
+    l_column: i64 = p_column;
+    l_row: i64 = p_row;
+        l_nonRoadGeographicMapCellPosition: i64 = SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
+        l_geographicMapCellPositionFactory: i64 = jm_getGeographicMapCellPositionFactory_0(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this));
+        if jexc != 0 { return 0; }
+        jr_aset(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this), 0, jm_getAt_2(l_geographicMapCellPositionFactory, l_column, ji(l_row - 1)));
+        if jexc != 0 { return 0; }
+        jr_aset(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this), 1, jm_getAt_2(l_geographicMapCellPositionFactory, l_column, ji(l_row + 1)));
+        if jexc != 0 { return 0; }
+        jr_aset(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this), 2, jm_getAt_2(l_geographicMapCellPositionFactory, ji(l_column - 1), l_row));
+        if jexc != 0 { return 0; }
+        jr_aset(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this), 3, jm_getAt_2(l_geographicMapCellPositionFactory, ji(l_column + 1), l_row));
+        if jexc != 0 { return 0; }
+        l_baseRaceTrackGeographicMap: i64 = RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this);
+        l_raceTrackGeographicMapCellTypeFactory: i64 = jm_getGeographicMapCellTypeFactory_0(l_baseRaceTrackGeographicMap);
+        if jexc != 0 { return 0; }
+        l_geographicMapCellPosition: i64 = 0;
+        l_raceTrackGeographicMapCellType: i64 = 0;
+        if true {
+            l_index: i64 = jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this));
+            jfirst_N69325 := true;
+            for {
+                jfirst_N69325 = false;
+                if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
+            l_geographicMapCellPosition = jr_aget(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this), l_index);
+            if jexc != 0 { break; }
+            l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition);
+            if jexc != 0 { break; }
+            if jt(jnot(jm_isPath_1(l_raceTrackGeographicMapCellTypeFactory, l_raceTrackGeographicMapCellType))) {
+                l_nonRoadGeographicMapCellPosition = l_geographicMapCellPosition;
+                { break; }
+            }
+            }
+        }
+        if jexc != 0 { return 0; }
+        { return l_nonRoadGeographicMapCellPosition; }
+    return 0;
+}
+RaceTrackAdjacentDropCellPositionGenerator__m_update_2 :: proc(this: i64, p_allBinaryGameLayerManager: i64, p_geographicMapInterface: i64) -> i64 {
+    l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
+    l_geographicMapInterface: i64 = p_geographicMapInterface;
+        jm_put_2(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), AllBinaryGameLayerManager__sget_ID(), l_allBinaryGameLayerManager);
+        if jexc != 0 { return 0; }
+        RaceTrackDropCellPositionGenerator__m_update_2(this, l_allBinaryGameLayerManager, l_geographicMapInterface);
+        if jexc != 0 { return 0; }
+    return 0;
+}
+RaceTrackAdjacentDropCellPositionGenerator__m_drop_2 :: proc(this: i64, p_allBinaryLayerManager: i64, p_index: i64) -> i64 {
+    l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    l_index: i64 = p_index;
+        l_geographicMapCellPosition: i64 = jm_get_1(RaceTrackAdjacentDropCellPositionGenerator__uget_list(this), l_index);
+        if jexc != 0 { return 0; }
+        l_randomGeographicMapCellPosition: i64 = jm_getFirstNonRoadAdjacentCellPosition_2(this, jm_getColumn_0(l_geographicMapCellPosition), jm_getRow_0(l_geographicMapCellPosition));
+        if jexc != 0 { return 0; }
+        if jt(jb(l_randomGeographicMapCellPosition == 0)) {
+            { return 0; }
+        }
+        l_dropCellPositionHistory: i64 = DropCellPositionHistory__s_getInstance_0();
+        if jexc != 0 { return 0; }
+        if jt(jnot(jm_isCellPositionWithDrop_1(l_dropCellPositionHistory, l_geographicMapCellPosition))) {
+            l_direction: i64 = jm_getDirectionFromCellPositionToAdjacentCellPosition_2(RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil(this), l_randomGeographicMapCellPosition, l_geographicMapCellPosition);
+            if jexc != 0 { return 0; }
+            l_objectCanBeNull: i64 = jm_get_1(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), jgetf_ID(RaceTrackAdjacentDropCellPositionGenerator__uget_groupCommonFactory(this)));
+            if jexc != 0 { return 0; }
+            if jt(jb(l_objectCanBeNull != 0)) {
+            } else {
+                jm_put_2(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), jgetf_ID(RaceTrackAdjacentDropCellPositionGenerator__uget_groupCommonFactory(this)), jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()));
+                if jexc != 0 { return 0; }
+            }
+            jm_put_2(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), jgetf_NAME(DirectionFactory__s_getInstance_0()), l_direction);
+            if jexc != 0 { return 0; }
+            l_point: i64 = jm_getPoint_0(l_randomGeographicMapCellPosition);
+            if jexc != 0 { return 0; }
+            l_x: i64 = jm_getX_0(l_point);
+            if jexc != 0 { return 0; }
+            l_y: i64 = jm_getY_0(l_point);
+            if jexc != 0 { return 0; }
+            l_z: i64 = jm_getZ_0(l_point);
+            if jexc != 0 { return 0; }
+            l_layerInterface: i64 = jm_getNextInstance_4(jm_getRandomInstance_0(RaceTrackAdjacentDropLayerFactory__s_getInstance_0()), RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), l_x, l_y, l_z);
+            if jexc != 0 { return 0; }
+            l_baseRaceTrackGeographicMap: i64 = RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this);
+            l_list: i64 = jm_getAll_4(RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil(this), l_baseRaceTrackGeographicMap, l_randomGeographicMapCellPosition, l_layerInterface, BasicArrayListD__new_0());
+            if jexc != 0 { return 0; }
+            if jt(jm_anyCellPositionWithDrop_1(l_dropCellPositionHistory, l_list)) {
+                { return 0; }
+            }
+            l_geographicMapCellType: i64 = 0;
+            if true {
+                l_index2: i64 = jm_size_0(l_list);
+                jfirst_N71081 := true;
+                for {
+                    jfirst_N71081 = false;
+                    if !jt(jb(jr_predec(&l_index2) >= 0)) { break; }
+                l_geographicMapCellType = jm_getCellTypeAt_1(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), jm_get_1(l_list, l_index2));
+                if jexc != 0 { break; }
+                if jt(jm_isPath_1(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this), l_geographicMapCellType)) {
+                    { return 0; }
+                }
+                }
+            }
+            if jexc != 0 { return 0; }
+            jm_addAll_2(l_dropCellPositionHistory, l_list, l_layerInterface);
+            if jexc != 0 { return 0; }
+            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface));
+            if jexc != 0 { return 0; }
+        }
+    return 0;
+}
+

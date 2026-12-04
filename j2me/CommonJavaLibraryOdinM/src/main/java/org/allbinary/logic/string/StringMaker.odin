@@ -61,12 +61,12 @@ StringMaker__m_appendCharArray_3 :: proc(this: i64, p_charArray: i64, p_start: i
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = l_start;
-            jfirst_N66353 := true;
+            jfirst_N66354 := true;
             for {
-                if !jfirst_N66353 {
+                if !jfirst_N66354 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66353 = false;
+                jfirst_N66354 = false;
                 if !jt(jb(l_index < l_end)) { break; }
             jr_aset(StringMaker__uget_charArray(this), ji(StringMaker__uset_currentLength(this, ji(StringMaker__uget_currentLength(this) + 1)) - 1), jr_aget(l_charArray, l_index));
             if jexc != 0 { break; }

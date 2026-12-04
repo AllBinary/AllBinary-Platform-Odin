@@ -127,12 +127,12 @@ LoadGameForm__m_getChoiceGroup_3 :: proc(this: i64, p_list: i64, p_name: i64, p_
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N69177 := true;
+            jfirst_N69201 := true;
             for {
-                if !jfirst_N69177 {
+                if !jfirst_N69201 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69177 = false;
+                jfirst_N69201 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_anyType: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

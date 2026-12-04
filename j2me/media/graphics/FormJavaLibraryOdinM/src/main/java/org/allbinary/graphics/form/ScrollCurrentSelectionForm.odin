@@ -117,12 +117,12 @@ ScrollCurrentSelectionForm__m_processHorizontalForm_0 :: proc(this: i64) -> i64 
         l_item: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N69187 := true;
+            jfirst_N69217 := true;
             for {
-                if !jfirst_N69187 {
+                if !jfirst_N69217 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69187 = false;
+                jfirst_N69217 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_item = jm_get_1(this, l_index);
             if jexc != 0 { break; }
@@ -150,12 +150,12 @@ ScrollCurrentSelectionForm__m_processVerticalForm_0 :: proc(this: i64) -> i64 {
         l_item2: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N69744 := true;
+            jfirst_N69774 := true;
             for {
-                if !jfirst_N69744 {
+                if !jfirst_N69774 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69744 = false;
+                jfirst_N69774 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_item2 = jm_get_1(this, l_index);
             if jexc != 0 { break; }
@@ -238,12 +238,12 @@ ScrollCurrentSelectionForm__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64
             l_item: i64 = 0;
             if true {
                 l_index: i64 = 0;
-                jfirst_N71200 := true;
+                jfirst_N71230 := true;
                 for {
-                    if !jfirst_N71200 {
+                    if !jfirst_N71230 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71200 = false;
+                    jfirst_N71230 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_item = jm_get_1(this, l_index);
                 if jexc != 0 { break; }

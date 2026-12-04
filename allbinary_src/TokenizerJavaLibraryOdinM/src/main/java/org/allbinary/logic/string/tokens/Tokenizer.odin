@@ -127,12 +127,12 @@ Tokenizer__m_getTokens_1 :: proc(this: i64, p_stringVector: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68030 := true;
+            jfirst_N68042 := true;
             for {
-                if !jfirst_N68030 {
+                if !jfirst_N68042 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68030 = false;
+                jfirst_N68042 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_string = jr_aget(jgetf_objectArray(l_stringVector), l_index);
             if jexc != 0 { break; }

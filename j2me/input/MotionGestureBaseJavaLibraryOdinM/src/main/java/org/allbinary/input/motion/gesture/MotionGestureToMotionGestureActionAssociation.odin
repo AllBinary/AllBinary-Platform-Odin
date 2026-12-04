@@ -74,12 +74,12 @@ MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1 ::
         }
         if true {
             l_i: i64 = ji(l_size - 1);
-            jfirst_N66708 := true;
+            jfirst_N66718 := true;
             for {
-                if !jfirst_N66708 {
+                if !jfirst_N66718 {
                     l_i = ji(l_i - 1);
                 }
-                jfirst_N66708 = false;
+                jfirst_N66718 = false;
                 if !jt(jb(l_i >= 0)) { break; }
             if jt(jb(jr_aget(jgetf_objectArray(l_aList), l_i) != jr_aget(jgetf_objectArray(MotionGestureToMotionGestureActionAssociation__uget_list(this)), l_i))) {
                 { return 0; }

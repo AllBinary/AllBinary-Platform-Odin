@@ -63,12 +63,12 @@ ImageToRotationImageArrayUtil__m_generate_3 :: proc(this: i64, p_image: i64, p_a
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 1;
-            jfirst_N66002 := true;
+            jfirst_N66004 := true;
             for {
-                if !jfirst_N66002 {
+                if !jfirst_N66004 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66002 = false;
+                jfirst_N66004 = false;
                 if !jt(jb(l_index < l_totalFrames)) { break; }
             jr_aset(l_imageArray, l_index, jm_createRotatedImage_2(l_imageRotationUtil, l_image, ji(l_index * l_angleIncrement)));
             if jexc != 0 { break; }

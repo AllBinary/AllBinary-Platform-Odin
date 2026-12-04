@@ -111,12 +111,12 @@ TextAnimation__m_paintXYNoUpdate_3 :: proc(this: i64, p_graphics: i64, p_x: i64,
         l_size: i64 = jr_alen(TextAnimation__uget_textArrayP(this));
         if true {
             l_index: i64 = 0;
-            jfirst_N68787 := true;
+            jfirst_N68814 := true;
             for {
-                if !jfirst_N68787 {
+                if !jfirst_N68814 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68787 = false;
+                jfirst_N68814 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_drawString_4(l_graphics, jr_aget(TextAnimation__uget_textArrayP(this), l_index), l_x, ji(ji(l_y + TextAnimation__uget_offsetY(this)) + (ji(l_index * TextAnimation__uget_fontHeight(this)))), TextAnimation__uget_anchor(this));
             if jexc != 0 { break; }
@@ -166,12 +166,12 @@ TextAnimation__m_setText_1 :: proc(this: i64, p_text: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 l_index: i64 = 0;
-                jfirst_N69860 := true;
+                jfirst_N69887 := true;
                 for {
-                    if !jfirst_N69860 {
+                    if !jfirst_N69887 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69860 = false;
+                    jfirst_N69887 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jr_aset(l_textArray, l_index, jm_get_1(l_list, l_index));
                 if jexc != 0 { break; }

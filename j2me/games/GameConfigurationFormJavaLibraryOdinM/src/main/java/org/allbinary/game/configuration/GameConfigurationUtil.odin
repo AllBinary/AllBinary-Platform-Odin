@@ -155,12 +155,12 @@ GameConfigurationUtil__m_updateChallange_2 :: proc(this: i64, p_gameOptionsForm:
             if jexc != 0 { return 0; }
             if true {
                 l_index: i64 = 0;
-                jfirst_N69386 := true;
+                jfirst_N69406 := true;
                 for {
-                    if !jfirst_N69386 {
+                    if !jfirst_N69406 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69386 = false;
+                    jfirst_N69406 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_item: i64 = jm_get_1(l_gameOptionsForm, l_index);
                 if jexc != 0 { break; }

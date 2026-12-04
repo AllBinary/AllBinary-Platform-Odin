@@ -82,12 +82,12 @@ BasicRandomAI__m_processAI_1 :: proc(this: i64, p_allBinaryLayerManager: i64) ->
                 l_likelyhoodIntegerKeyArray: i64 = 0;
                 if true {
                     l_index: i64 = 0;
-                    jfirst_N69759 := true;
+                    jfirst_N69806 := true;
                     for {
-                        if !jfirst_N69759 {
+                        if !jfirst_N69806 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N69759 = false;
+                        jfirst_N69806 = false;
                         if !jt(jb(l_index < l_size)) { break; }
                     l_key: i64 = jr_aget(BasicRandomAI__uget_keyArray(this), l_index);
                     if jexc != 0 { break; }

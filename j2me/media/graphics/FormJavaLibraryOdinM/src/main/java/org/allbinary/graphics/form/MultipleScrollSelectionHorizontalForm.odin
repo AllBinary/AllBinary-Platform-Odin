@@ -124,7 +124,7 @@ MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5 :: proc(this: i64, p_
     l_item: i64 = p_item;
     l_dx: i64 = p_dx;
     l_dy: i64 = p_dy;
-        l_dx2: i64 = jladd(jm_paintItem_5(this, l_graphics, l_index, l_item, l_dx, l_dy), MultipleScrollSelectionHorizontalForm__uget_border(this));
+        l_dx2: i64 = ji(jm_paintItem_5(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this));
         if jexc != 0 { return 0; }
         jm_paint_4(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy);
         if jexc != 0 { return 0; }
@@ -167,12 +167,12 @@ MultipleScrollSelectionHorizontalForm__m_paint_1 :: proc(this: i64, p_graphics: 
             l_item: i64 = 0;
             if true {
                 l_index: i64 = l_start;
-                jfirst_N70796 := true;
+                jfirst_N70829 := true;
                 for {
-                    if !jfirst_N70796 {
+                    if !jfirst_N70829 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70796 = false;
+                    jfirst_N70829 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_item = jm_get_1(this, l_index);
                 if jexc != 0 { break; }

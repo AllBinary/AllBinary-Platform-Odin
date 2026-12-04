@@ -51,12 +51,12 @@ AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2 :: proc(this: i64
         if jexc != 0 { return 0; }
         if true {
             l_localIndex: i64 = 0;
-            jfirst_N66474 := true;
+            jfirst_N66485 := true;
             for {
-                if !jfirst_N66474 {
+                if !jfirst_N66485 {
                     l_localIndex = ji(l_localIndex + 1);
                 }
-                jfirst_N66474 = false;
+                jfirst_N66485 = false;
                 if !jt(jb(l_localIndex < l_total)) { break; }
             jr_aset(AllBinaryLayerCircularPool__uget_OBJECT_ARRAY(this), l_localIndex, jm_getInstance_0(l_allbinaryLayerFactoryInterface));
             if jexc != 0 { break; }

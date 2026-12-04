@@ -75,12 +75,12 @@ VectorMirrorGenerator__m_getInstance_2 :: proc(this: i64, p_points: i64, p_width
             if jexc != 0 { break; }
             if true {
                 l_frame: i64 = 0;
-                jfirst_N67397 := true;
+                jfirst_N67410 := true;
                 for {
-                    if !jfirst_N67397 {
+                    if !jfirst_N67410 {
                         l_frame = ji(l_frame + 1);
                     }
-                    jfirst_N67397 = false;
+                    jfirst_N67410 = false;
                     if !jt(jb(l_frame < l_size)) { break; }
                 l_nextPoints = jr_aget(l_points, l_frame);
                 if jexc != 0 { break; }
@@ -89,12 +89,12 @@ VectorMirrorGenerator__m_getInstance_2 :: proc(this: i64, p_points: i64, p_width
                 if jexc != 0 { break; }
                 if true {
                     l_index: i64 = 0;
-                    jfirst_N67515 := true;
+                    jfirst_N67528 := true;
                     for {
-                        if !jfirst_N67515 {
+                        if !jfirst_N67528 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N67515 = false;
+                        jfirst_N67528 = false;
                         if !jt(jb(l_index < l_size2)) { break; }
                     jm_add_1(l_pointBasicArrayList, jm_createXY_2(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)));
                     if jexc != 0 { break; }
@@ -108,12 +108,12 @@ VectorMirrorGenerator__m_getInstance_2 :: proc(this: i64, p_points: i64, p_width
             if jexc != 0 { break; }
             if true {
                 l_index: i64 = 0;
-                jfirst_N67784 := true;
+                jfirst_N67797 := true;
                 for {
-                    if !jfirst_N67784 {
+                    if !jfirst_N67797 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67784 = false;
+                    jfirst_N67797 = false;
                     if !jt(jb(l_index < jr_alen(l_points))) { break; }
                 jm_add_1(l_pointsBasicArrayList, jm_getInstance_b_2(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width));
                 if jexc != 0 { break; }

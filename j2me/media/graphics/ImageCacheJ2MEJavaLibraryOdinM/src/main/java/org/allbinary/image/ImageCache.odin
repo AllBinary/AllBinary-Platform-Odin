@@ -73,12 +73,12 @@ ImageCache__m_getIndex_1 :: proc(this: i64, p_key: i64) -> i64 {
         l_size: i64 = jr_alen(l_resourceStringArray);
         if true {
             l_index: i64 = 0;
-            jfirst_N67522 := true;
+            jfirst_N67538 := true;
             for {
-                if !jfirst_N67522 {
+                if !jfirst_N67538 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67522 = false;
+                jfirst_N67538 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jb(jr_aget(l_resourceStringArray, l_index) == l_key)) {
                 { return l_index; }

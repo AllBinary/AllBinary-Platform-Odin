@@ -52,12 +52,12 @@ IndexedAnimationToImageArrayUtil__s_getInstance_3 :: proc(p_width: i64, p_height
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N66647 := true;
+            jfirst_N66662 := true;
             for {
-                if !jfirst_N66647 {
+                if !jfirst_N66662 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66647 = false;
+                jfirst_N66662 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_setFrame_1(l_sequentialAnimationInterface, l_index);
             if jexc != 0 { break; }

@@ -102,12 +102,12 @@ MyRandomFactory__m_shuffleTotal_2 :: proc(this: i64, p_intArray: i64, p_shuffleT
         l_value: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N67182 := true;
+            jfirst_N67186 := true;
             for {
-                if !jfirst_N67182 {
+                if !jfirst_N67186 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67182 = false;
+                jfirst_N67186 = false;
                 if !jt(jb(l_index < l_shuffleTotal)) { break; }
             l_randomIndex = jm_getAbsoluteNextIntAllowZero_1(this, l_size);
             if jexc != 0 { break; }
@@ -142,12 +142,12 @@ MyRandomFactory__m_shuffle2Total_3 :: proc(this: i64, p_intArray: i64, p_intArra
         l_value2: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N67827 := true;
+            jfirst_N67831 := true;
             for {
-                if !jfirst_N67827 {
+                if !jfirst_N67831 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67827 = false;
+                jfirst_N67831 = false;
                 if !jt(jb(l_index < l_shuffleTotal)) { break; }
             l_randomIndex = jm_getAbsoluteNextIntAllowZero_1(this, l_size);
             if jexc != 0 { break; }
@@ -182,12 +182,12 @@ MyRandomFactory__s_main_1 :: proc(p_args: i64) -> i64 {
         l_size2: i64 = 100;
         if true {
             l_index: i64 = 0;
-            jfirst_N68514 := true;
+            jfirst_N68518 := true;
             for {
-                if !jfirst_N68514 {
+                if !jfirst_N68518 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68514 = false;
+                jfirst_N68518 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             jm_append_1(jm_appendint_1(l_stringBuilder, jm_getAbsoluteNextInt_1(l_randomFactory, 3)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
@@ -205,12 +205,12 @@ MyRandomFactory__s_main_1 :: proc(p_args: i64) -> i64 {
         l_size: i64 = jr_alen(l_intArray);
         if true {
             l_index: i64 = 0;
-            jfirst_N68905 := true;
+            jfirst_N68909 := true;
             for {
-                if !jfirst_N68905 {
+                if !jfirst_N68909 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68905 = false;
+                jfirst_N68909 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_intArray, l_index, l_index);
             if jexc != 0 { break; }
@@ -223,12 +223,12 @@ MyRandomFactory__s_main_1 :: proc(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N69092 := true;
+            jfirst_N69096 := true;
             for {
-                if !jfirst_N69092 {
+                if !jfirst_N69096 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69092 = false;
+                jfirst_N69096 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_append_1(jm_appendint_1(l_stringBuilder, jr_aget(l_intArray, l_index)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
@@ -241,12 +241,12 @@ MyRandomFactory__s_main_1 :: proc(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N69326 := true;
+            jfirst_N69330 := true;
             for {
-                if !jfirst_N69326 {
+                if !jfirst_N69330 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69326 = false;
+                jfirst_N69330 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_append_1(jm_appendint_1(l_stringBuilder, jr_aget(l_intArray2, l_index)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
@@ -258,22 +258,22 @@ MyRandomFactory__s_main_1 :: proc(p_args: i64) -> i64 {
         l_found: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N69544 := true;
+            jfirst_N69548 := true;
             for {
-                if !jfirst_N69544 {
+                if !jfirst_N69548 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69544 = false;
+                jfirst_N69548 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_found = 0;
             if true {
                 l_index2: i64 = 0;
-                jfirst_N69573 := true;
+                jfirst_N69577 := true;
                 for {
-                    if !jfirst_N69573 {
+                    if !jfirst_N69577 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N69573 = false;
+                    jfirst_N69577 = false;
                     if !jt(jb(l_index2 < l_size)) { break; }
                 if jt(jb(jr_aget(l_intArray, l_index2) == l_index)) {
                     l_found = 1;

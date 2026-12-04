@@ -86,12 +86,12 @@ AboutPaintable__m_updateMeasurement_1 :: proc(this: i64, p_graphics: i64) -> i64
         l_infoSize: i64 = jr_alen(AboutPaintable__uget_info(this));
         if true {
             l_index: i64 = 0;
-            jfirst_N68437 := true;
+            jfirst_N68455 := true;
             for {
-                if !jfirst_N68437 {
+                if !jfirst_N68455 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68437 = false;
+                jfirst_N68455 = false;
                 if !jt(jb(l_index < l_infoSize)) { break; }
             jr_aset(AboutPaintable__uget_infoBeginWidth(this), l_index, (jishr(jm_stringWidth_1(l_font, jr_aget(AboutPaintable__uget_info(this), l_index)), 1)));
             if jexc != 0 { break; }
@@ -101,12 +101,12 @@ AboutPaintable__m_updateMeasurement_1 :: proc(this: i64, p_graphics: i64) -> i64
         l_size: i64 = jr_alen(AboutPaintable__uget_developers(this));
         if true {
             l_index: i64 = 0;
-            jfirst_N68647 := true;
+            jfirst_N68665 := true;
             for {
-                if !jfirst_N68647 {
+                if !jfirst_N68665 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68647 = false;
+                jfirst_N68665 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(AboutPaintable__uget_developersBeginWidth(this), l_index, (jishr(jm_stringWidth_1(l_font, jr_aget(AboutPaintable__uget_developers(this), l_index)), 1)));
             if jexc != 0 { break; }
@@ -132,12 +132,12 @@ AboutPaintable__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {
         l_infoSize: i64 = jr_alen(AboutPaintable__uget_info(this));
         if true {
             l_index: i64 = 0;
-            jfirst_N69178 := true;
+            jfirst_N69196 := true;
             for {
-                if !jfirst_N69178 {
+                if !jfirst_N69196 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69178 = false;
+                jfirst_N69196 = false;
                 if !jt(jb(l_index < l_infoSize)) { break; }
             jm_drawString_4(l_graphics, jr_aget(AboutPaintable__uget_info(this), l_index), ji(l_halfWidth - jr_aget(AboutPaintable__uget_infoBeginWidth(this), l_index)), ji((ji(4 + l_index)) * AboutPaintable__uget_charHeight(this)), AboutPaintable__uget_anchor(this));
             if jexc != 0 { break; }
@@ -147,12 +147,12 @@ AboutPaintable__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {
         l_size: i64 = jr_alen(AboutPaintable__uget_developers(this));
         if true {
             l_index: i64 = 0;
-            jfirst_N69431 := true;
+            jfirst_N69449 := true;
             for {
-                if !jfirst_N69431 {
+                if !jfirst_N69449 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69431 = false;
+                jfirst_N69449 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_drawString_4(l_graphics, jr_aget(AboutPaintable__uget_developers(this), l_index), ji(l_halfWidth - jr_aget(AboutPaintable__uget_developersBeginWidth(this), l_index)), ji((ji(ji(5 + l_infoSize) + l_index)) * AboutPaintable__uget_charHeight(this)), AboutPaintable__uget_anchor(this));
             if jexc != 0 { break; }

@@ -67,12 +67,12 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1 :: proc(this: i64, p_partI
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68406 := true;
+            jfirst_N68443 := true;
             for {
-                if !jfirst_N68406 {
+                if !jfirst_N68443 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68406 = false;
+                jfirst_N68443 = false;
                 if !jt(jb(l_index < jr_alen(l_partInterfaceArray))) { break; }
             jm_add_1(MakeCountedPartsSingletonArrayFactory__uget_list(this), jr_aget(l_partInterfaceArray, l_index));
             if jexc != 0 { break; }
@@ -86,12 +86,12 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1 :: proc(this: i64, p_partI
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68658 := true;
+            jfirst_N68695 := true;
             for {
-                if !jfirst_N68658 {
+                if !jfirst_N68695 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68658 = false;
+                jfirst_N68695 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index);
             if jexc != 0 { break; }
@@ -119,12 +119,12 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1 :: proc(this: i64, p_partI
         l_newSize: i64 = jr_alen(l_newPartInterfaceArray);
         if true {
             l_index: i64 = 0;
-            jfirst_N69261 := true;
+            jfirst_N69298 := true;
             for {
-                if !jfirst_N69261 {
+                if !jfirst_N69298 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69261 = false;
+                jfirst_N69298 = false;
                 if !jt(jb(l_index < l_newSize)) { break; }
             jr_aset(l_newPartInterfaceArray, l_index, jm_get_1(MakeCountedPartsSingletonArrayFactory__uget_list(this), l_index));
             if jexc != 0 { break; }

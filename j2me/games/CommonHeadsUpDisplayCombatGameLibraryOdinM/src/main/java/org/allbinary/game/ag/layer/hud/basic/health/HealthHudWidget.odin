@@ -85,12 +85,12 @@ HealthHudWidget__m_update_0 :: proc(this: i64) -> i64 {
         if jt(jb(HealthHudWidget__uget_xArray(this) != 0)) {
             if true {
                 l_index: i64 = 0;
-                jfirst_N68932 := true;
+                jfirst_N68957 := true;
                 for {
-                    if !jfirst_N68932 {
+                    if !jfirst_N68957 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68932 = false;
+                    jfirst_N68957 = false;
                     if !jt(jb(l_index < jr_alen(HealthHudWidget__uget_xArray(this)))) { break; }
                 jr_aset(HealthHudWidget__uget_xArray(this), l_index, ji(jm_getX_0(this) + (ji(l_index * 16))));
                 if jexc != 0 { break; }
@@ -130,12 +130,12 @@ HealthHudWidget__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N69923 := true;
+            jfirst_N69948 := true;
             for {
-                if !jfirst_N69923 {
+                if !jfirst_N69948 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69923 = false;
+                jfirst_N69948 = false;
                 if !jt(jb(l_index < HealthHudWidget__uget_max(this))) { break; }
             if jt(jm_isTime_1(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this)))) {
                 jm_paintXY_3(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this));

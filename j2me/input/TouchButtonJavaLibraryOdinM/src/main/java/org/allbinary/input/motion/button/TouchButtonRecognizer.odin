@@ -102,12 +102,12 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3 :: proc(this: i64, p_x: i64, 
             l_touchButton: i64 = 0;
             if true {
                 l_index: i64 = ji(jm_size_0(l_list) - 1);
-                jfirst_N69560 := true;
+                jfirst_N69599 := true;
                 for {
-                    if !jfirst_N69560 {
+                    if !jfirst_N69599 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N69560 = false;
+                    jfirst_N69599 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
                 if jexc != 0 { break; }
@@ -142,12 +142,12 @@ TouchButtonRecognizer__m_pressTouchButtonInput_3 :: proc(this: i64, p_x: i64, p_
         l_gameKeyEvent: i64 = 0;
         if true {
             l_index: i64 = ji(jm_size_0(l_list) - 1);
-            jfirst_N70358 := true;
+            jfirst_N70397 := true;
             for {
-                if !jfirst_N70358 {
+                if !jfirst_N70397 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N70358 = false;
+                jfirst_N70397 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

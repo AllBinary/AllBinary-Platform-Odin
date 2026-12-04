@@ -51,12 +51,12 @@ MultitouchReleaseHelper__m_release_2 :: proc(this: i64, p_touchButtonInput: i64,
         l_gameKeyEvent: i64 = 0;
         if true {
             l_index: i64 = ji(jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this))) - 1);
-            jfirst_N66826 := true;
+            jfirst_N66845 := true;
             for {
-                if !jfirst_N66826 {
+                if !jfirst_N66845 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66826 = false;
+                jfirst_N66845 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_nextTouchButtonInput = jm_get_1(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_index);
             if jexc != 0 { break; }

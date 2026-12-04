@@ -129,12 +129,12 @@ CommandForm__m_removeAllCommands_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68559 := true;
+            jfirst_N68578 := true;
             for {
-                if !jfirst_N68559 {
+                if !jfirst_N68578 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68559 = false;
+                jfirst_N68578 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             Form__m_removeCommand_1(this, jm_pop_0(CommandForm__uget_commandStack(this)));
             if jexc != 0 { break; }

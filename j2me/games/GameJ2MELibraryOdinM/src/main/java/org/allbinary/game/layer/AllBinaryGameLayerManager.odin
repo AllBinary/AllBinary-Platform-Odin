@@ -128,12 +128,12 @@ AllBinaryGameLayerManager__m_setLayerProcessorList_1 :: proc(this: i64, p_list: 
         l_size: i64 = jr_alen(l_layerProcessorInterfaceArray);
         if true {
             l_index: i64 = 0;
-            jfirst_N70067 := true;
+            jfirst_N70109 := true;
             for {
-                if !jfirst_N70067 {
+                if !jfirst_N70109 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70067 = false;
+                jfirst_N70109 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_layerProcessorInterfaceArray, l_index, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }

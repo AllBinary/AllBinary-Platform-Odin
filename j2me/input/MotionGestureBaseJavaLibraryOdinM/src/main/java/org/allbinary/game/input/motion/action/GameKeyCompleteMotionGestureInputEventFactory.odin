@@ -69,12 +69,12 @@ GameKeyCompleteMotionGestureInputEventFactory__m_updateAll_0 :: proc(this: i64) 
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(jm_size_0(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)) - 1);
-            jfirst_N67493 := true;
+            jfirst_N67515 := true;
             for {
-                if !jfirst_N67493 {
+                if !jfirst_N67515 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67493 = false;
+                jfirst_N67515 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_gameKeyCompleteMotionGestureInputEvent: i64 = jr_aget(jgetf_objectArray(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)), l_index);
             if jexc != 0 { break; }

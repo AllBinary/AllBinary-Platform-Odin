@@ -95,12 +95,12 @@ BooleanUtil__m_toStringFromBooleanArray_1 :: proc(this: i64, p_booleanArray: i64
         l_size: i64 = jr_alen(l_booleanArray);
         if true {
             l_index: i64 = 0;
-            jfirst_N67145 := true;
+            jfirst_N67151 := true;
             for {
-                if !jfirst_N67145 {
+                if !jfirst_N67151 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67145 = false;
+                jfirst_N67151 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_appendboolean_1(l_stringMaker, jr_aget(l_booleanArray, l_index));
             if jexc != 0 { break; }

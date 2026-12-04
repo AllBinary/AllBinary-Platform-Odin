@@ -258,12 +258,12 @@ ScrollSelectionForm__m_getItemIndex_1 :: proc(this: i64, p_item: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N72534 := true;
+            jfirst_N72566 := true;
             for {
-                if !jfirst_N72534 {
+                if !jfirst_N72566 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72534 = false;
+                jfirst_N72566 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_nextItem = jm_get_1(this, l_index);
             if jexc != 0 { break; }
@@ -314,12 +314,12 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1 :: proc(this: i64, p_point: i6
         l_diffX: i64 = 0;
         if true {
             l_index: i64 = l_start;
-            jfirst_N73496 := true;
+            jfirst_N73528 := true;
             for {
-                if !jfirst_N73496 {
+                if !jfirst_N73528 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73496 = false;
+                jfirst_N73528 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_item = jm_get_1(this, l_index);
             if jexc != 0 { break; }

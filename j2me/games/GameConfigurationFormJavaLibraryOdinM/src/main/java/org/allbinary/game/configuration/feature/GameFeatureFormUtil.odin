@@ -84,12 +84,12 @@ GameFeatureFormUtil__m_getChoiceGroup_3 :: proc(this: i64, p_hashtable: i64, p_n
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N68264 := true;
+            jfirst_N68289 := true;
             for {
-                if !jfirst_N68264 {
+                if !jfirst_N68289 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68264 = false;
+                jfirst_N68289 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameFeature: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -124,12 +124,12 @@ GameFeatureFormUtil__m_addChoiceGroup_3 :: proc(this: i64, p_form: i64, p_hashta
         l_name: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N69081 := true;
+            jfirst_N69106 := true;
             for {
-                if !jfirst_N69081 {
+                if !jfirst_N69106 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69081 = false;
+                jfirst_N69106 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_name = jr_aget(l_objectArray, l_index);
             if jexc != 0 { break; }
@@ -150,12 +150,12 @@ GameFeatureFormUtil__m_setDefault_1 :: proc(this: i64, p_form: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N69571 := true;
+            jfirst_N69596 := true;
             for {
-                if !jfirst_N69571 {
+                if !jfirst_N69596 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69571 = false;
+                jfirst_N69596 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_item: i64 = jm_get_1(l_form, l_index);
             if jexc != 0 { break; }

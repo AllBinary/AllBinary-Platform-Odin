@@ -71,12 +71,12 @@ SpriteIndexedAnimation__m_setBasicColorP_1 :: proc(this: i64, p_basicColor: i64)
     l_basicColor: i64 = p_basicColor;
         if true {
             l_index: i64 = 0;
-            jfirst_N67991 := true;
+            jfirst_N68011 := true;
             for {
-                if !jfirst_N67991 {
+                if !jfirst_N68011 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67991 = false;
+                jfirst_N68011 = false;
                 if !jt(jb(l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))) { break; }
             if jt(jb(l_basicColor == jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index))) {
                 jm_setFrame_1(this, l_index);

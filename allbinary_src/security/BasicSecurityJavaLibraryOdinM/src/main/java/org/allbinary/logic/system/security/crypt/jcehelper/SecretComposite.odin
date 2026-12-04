@@ -72,12 +72,12 @@ SecretComposite__m_mutilate_1 :: proc(this: i64, p_array: i64) -> i64 {
     l_array: i64 = p_array;
         if true {
             l_index: i64 = 0;
-            jfirst_N66526 := true;
+            jfirst_N66529 := true;
             for {
-                if !jfirst_N66526 {
+                if !jfirst_N66529 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66526 = false;
+                jfirst_N66529 = false;
                 if !jt(jb(l_index < jr_alen(SecretComposite__uget_key(this)))) { break; }
             l_value: i64 = jr_aget(SecretComposite__uget_key(this), l_index);
             if jexc != 0 { break; }

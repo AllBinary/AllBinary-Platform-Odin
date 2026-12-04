@@ -77,12 +77,12 @@ CommandTextItemArrayFactory__m_getInstance_3 :: proc(this: i64, p_vector: i64, p
         l_command: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N68651 := true;
+            jfirst_N68681 := true;
             for {
-                if !jfirst_N68651 {
+                if !jfirst_N68681 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68651 = false;
+                jfirst_N68681 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_command = jm_elementAt_2(l_vectorUtil, l_vector, l_index);
             if jexc != 0 { break; }
@@ -104,12 +104,12 @@ CommandTextItemArrayFactory__m_getInstance_3 :: proc(this: i64, p_vector: i64, p
         l_size2: i64 = jr_alen(l_textItemArray);
         if true {
             l_index: i64 = 0;
-            jfirst_N69186 := true;
+            jfirst_N69216 := true;
             for {
-                if !jfirst_N69186 {
+                if !jfirst_N69216 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69186 = false;
+                jfirst_N69216 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             jr_aset(l_textItemArray, l_index, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index));
             if jexc != 0 { break; }

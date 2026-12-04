@@ -114,12 +114,12 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 :: proc(this: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N70361 := true;
+            jfirst_N70412 := true;
             for {
-                if !jfirst_N70361 {
+                if !jfirst_N70412 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70361 = false;
+                jfirst_N70412 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_lastTrackingEvent = jm_get_1(PacePatrolAI__uget_trackingList(this), 0);
             if jexc != 0 { break; }

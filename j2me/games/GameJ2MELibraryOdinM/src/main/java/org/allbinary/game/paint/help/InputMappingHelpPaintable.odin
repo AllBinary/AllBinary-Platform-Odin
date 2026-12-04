@@ -136,12 +136,12 @@ InputMappingHelpPaintable__m_updateMeasurement_1 :: proc(this: i64, p_graphics: 
         l_size2: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N71217 := true;
+            jfirst_N71253 := true;
             for {
-                if !jfirst_N71217 {
+                if !jfirst_N71253 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71217 = false;
+                jfirst_N71253 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_list = jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index);
             if jexc != 0 { break; }
@@ -149,7 +149,7 @@ InputMappingHelpPaintable__m_updateMeasurement_1 :: proc(this: i64, p_graphics: 
             if jexc != 0 { break; }
             jm_delete_2(l_stringMaker, 0, jm_length_0(l_stringMaker));
             if jexc != 0 { break; }
-            l_actionString = jm_toString_0(jm_append_1(jm_append_1(jm_append_1(jm_append_1(l_stringMaker, jr_strOf(jr_aget(l_inputInfo, l_index))), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))));
+            l_actionString = jm_toString_0(jm_append_1(jm_append_1(jm_append_1(jm_append_1(l_stringMaker, jr_aget(l_inputInfo, l_index)), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))));
             if jexc != 0 { break; }
             jr_aset(jgetf_actionStringArray(l_updateMyFontProperties), l_index, l_actionString);
             if jexc != 0 { break; }
@@ -169,12 +169,12 @@ InputMappingHelpPaintable__m_updateMeasurement_1 :: proc(this: i64, p_graphics: 
             if jexc != 0 { break; }
             if true {
                 l_index2: i64 = 0;
-                jfirst_N72012 := true;
+                jfirst_N72048 := true;
                 for {
-                    if !jfirst_N72012 {
+                    if !jfirst_N72048 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N72012 = false;
+                    jfirst_N72048 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 l_input = jr_aget(jgetf_objectArray(l_list), l_index2);
                 if jexc != 0 { break; }
@@ -234,12 +234,12 @@ InputMappingHelpPaintable__m_update_2 :: proc(this: i64, p_selectedGameKey: i64,
         l_list: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N73699 := true;
+            jfirst_N73735 := true;
             for {
-                if !jfirst_N73699 {
+                if !jfirst_N73735 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73699 = false;
+                jfirst_N73735 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameInputMapping = jr_aget(InputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index);
             if jexc != 0 { break; }
@@ -253,12 +253,12 @@ InputMappingHelpPaintable__m_update_2 :: proc(this: i64, p_selectedGameKey: i64,
             if jexc != 0 { break; }
             if true {
                 l_index2: i64 = 0;
-                jfirst_N73927 := true;
+                jfirst_N73963 := true;
                 for {
-                    if !jfirst_N73927 {
+                    if !jfirst_N73963 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N73927 = false;
+                    jfirst_N73963 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 jr_aset(jr_aget(l_inputBasicColorArray, l_index), l_index2, InputMappingHelpPaintable__uget_basicColor(this));
                 if jexc != 0 { break; }
@@ -310,12 +310,12 @@ InputMappingHelpPaintable__m_get_1 :: proc(this: i64, p_keyList: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = 0;
-            jfirst_N75116 := true;
+            jfirst_N75152 := true;
             for {
-                if !jfirst_N75116 {
+                if !jfirst_N75152 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75116 = false;
+                jfirst_N75152 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_key = jr_aget(jgetf_objectArray(l_keyList), l_index);
             if jexc != 0 { break; }
@@ -363,12 +363,12 @@ InputMappingHelpPaintable__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 
         l_beginWidth: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N76150 := true;
+            jfirst_N76186 := true;
             for {
-                if !jfirst_N76150 {
+                if !jfirst_N76186 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76150 = false;
+                jfirst_N76186 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_y = ji((ji(l_index + 3)) * jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this)));
             l_deltaX = 0;
@@ -388,12 +388,12 @@ InputMappingHelpPaintable__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 
             if jexc != 0 { break; }
             if true {
                 l_index2: i64 = 0;
-                jfirst_N76612 := true;
+                jfirst_N76648 := true;
                 for {
-                    if !jfirst_N76612 {
+                    if !jfirst_N76648 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N76612 = false;
+                    jfirst_N76648 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 l_input = jr_aget(jgetf_objectArray(l_list), l_index2);
                 if jexc != 0 { break; }

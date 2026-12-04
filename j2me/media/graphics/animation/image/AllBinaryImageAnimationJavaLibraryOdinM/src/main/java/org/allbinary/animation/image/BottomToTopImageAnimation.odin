@@ -76,7 +76,7 @@ BottomToTopImageAnimation__m_setFrame_1 :: proc(this: i64, p_index: i64) -> i64 
     return 0;
 }
 BottomToTopImageAnimation__m_update_0 :: proc(this: i64) -> i64 {
-        BottomToTopImageAnimation__uset_startHeight(this, jldiv(jlmul(jm_getDrawHeight_0(this), jm_getFrame_0(this)), jm_getSize_0(this)));
+        BottomToTopImageAnimation__uset_startHeight(this, jidiv(ji(jm_getDrawHeight_0(this) * jm_getFrame_0(this)), jm_getSize_0(this)));
         if jexc != 0 { return 0; }
         BottomToTopImageAnimation__uset_currentHeight(this, ji(jm_getDrawHeight_0(this) - BottomToTopImageAnimation__uget_startHeight(this)));
         if jexc != 0 { return 0; }

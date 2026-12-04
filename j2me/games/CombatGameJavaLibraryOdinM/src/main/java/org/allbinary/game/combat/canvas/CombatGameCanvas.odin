@@ -109,9 +109,9 @@ CombatGameCanvas__m_processPlayingGame_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-            jfirst_N76443 := true;
+            jfirst_N76582 := true;
             for {
-                jfirst_N76443 = false;
+                jfirst_N76582 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_process_1(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index), CombatGameCanvas__uget_gameLayerManager(this));
             if jexc != 0 { break; }
@@ -125,9 +125,9 @@ CombatGameCanvas__m_cleanupGame_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-            jfirst_N76638 := true;
+            jfirst_N76777 := true;
             for {
-                jfirst_N76638 = false;
+                jfirst_N76777 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jm_clear_0(jm_getList_0(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index)));
             if jexc != 0 { break; }

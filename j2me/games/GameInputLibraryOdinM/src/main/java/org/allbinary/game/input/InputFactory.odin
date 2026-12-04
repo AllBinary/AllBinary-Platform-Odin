@@ -67,12 +67,12 @@ InputFactory__init_0 :: proc(this: i64) -> i64 {
         l_size: i64 = jr_alen(InputFactory__uget_inputIntegerArray(this));
         if true {
             l_index: i64 = 0;
-            jfirst_N67225 := true;
+            jfirst_N67233 := true;
             for {
-                if !jfirst_N67225 {
+                if !jfirst_N67233 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67225 = false;
+                jfirst_N67233 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(InputFactory__uget_inputIntegerArray(this), l_index, InputFactory__uget_NO_INPUT(this));
             if jexc != 0 { break; }

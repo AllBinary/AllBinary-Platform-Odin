@@ -90,12 +90,12 @@ GamePerformanceInitUpdatePaintable__m_paint_1 :: proc(this: i64, p_graphics: i64
         l_size: i64 = ji(jr_alen(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this)) - 2);
         if true {
             l_index: i64 = l_size;
-            jfirst_N69213 := true;
+            jfirst_N69241 := true;
             for {
-                if !jfirst_N69213 {
+                if !jfirst_N69241 {
                     l_index = ji(l_index - 2);
                 }
-                jfirst_N69213 = false;
+                jfirst_N69241 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_charArray = jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this), l_index);
             if jexc != 0 { break; }

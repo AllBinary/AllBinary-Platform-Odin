@@ -131,12 +131,12 @@ TitleAnimation__m_setFrame_1 :: proc(this: i64, p_frame: i64) -> i64 {
     l_frame: i64 = p_frame;
         if true {
             l_index: i64 = 0;
-            jfirst_N70179 := true;
+            jfirst_N70207 := true;
             for {
-                if !jfirst_N70179 {
+                if !jfirst_N70207 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70179 = false;
+                jfirst_N70207 = false;
                 if !jt(jb(l_index < TitleAnimation__uget_sizeP(this))) { break; }
             jm_setFrame_1(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_frame);
             if jexc != 0 { break; }
@@ -162,12 +162,12 @@ TitleAnimation__m_reset_0 :: proc(this: i64) -> i64 {
 TitleAnimation__m_previousFrame_0 :: proc(this: i64) -> i64 {
         if true {
             l_index: i64 = 0;
-            jfirst_N70571 := true;
+            jfirst_N70599 := true;
             for {
-                if !jfirst_N70571 {
+                if !jfirst_N70599 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70571 = false;
+                jfirst_N70599 = false;
                 if !jt(jb(l_index < TitleAnimation__uget_sizeP(this))) { break; }
             jm_previousFrame_0(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index));
             if jexc != 0 { break; }
@@ -200,12 +200,12 @@ TitleAnimation__m_paintXY_3 :: proc(this: i64, p_graphics: i64, p_ax: i64, p_ay:
         l_deltaY: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N71154 := true;
+            jfirst_N71182 := true;
             for {
-                if !jfirst_N71154 {
+                if !jfirst_N71182 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71154 = false;
+                jfirst_N71182 = false;
                 if !jt(jb(l_index < TitleAnimation__uget_sizeP(this))) { break; }
             l_deltaX = ji(jr_aget(TitleAnimation__uget_dxArray(this), l_index) + l_x);
             if jexc != 0 { break; }

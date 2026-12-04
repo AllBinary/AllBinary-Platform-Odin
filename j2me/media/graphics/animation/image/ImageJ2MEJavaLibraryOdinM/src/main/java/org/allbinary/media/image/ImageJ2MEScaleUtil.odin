@@ -58,9 +58,9 @@ ImageJ2MEScaleUtil__m_scaleArray_3 :: proc(this: i64, p_images: i64, p_width: i6
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = jr_alen(l_images);
-            jfirst_N65854 := true;
+            jfirst_N65855 := true;
             for {
-                jfirst_N65854 = false;
+                jfirst_N65855 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             jr_aset(l_scaledImages, l_index, jm_scale_3(this, jr_aget(l_images, l_index), l_width, l_height));
             if jexc != 0 { break; }
@@ -91,16 +91,16 @@ ImageJ2MEScaleUtil__m_scale_3 :: proc(this: i64, p_image: i64, p_width: i64, p_h
         l_dy: i64 = 0;
         if true {
             l_index: i64 = l_height;
-            jfirst_N66697 := true;
+            jfirst_N66698 := true;
             for {
-                jfirst_N66697 = false;
+                jfirst_N66698 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_dy = jishr((ji(l_index * l_heightRatioFactor)), 3);
             if true {
                 l_index2: i64 = l_width;
-                jfirst_N66756 := true;
+                jfirst_N66757 := true;
                 for {
-                    jfirst_N66756 = false;
+                    jfirst_N66757 = false;
                     if !jt(jb(jr_predec(&l_index2) >= 0)) { break; }
                 l_dx = jishr((ji(l_index2 * l_widthRatioFactor)), 3);
                 jr_aset(l_scaledData, jr_postdec(&l_scaledIndex), jr_aget(l_originalData, ji((ji(l_sourceWidth * l_dy)) + l_dx)));

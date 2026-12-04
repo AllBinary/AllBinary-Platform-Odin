@@ -124,12 +124,12 @@ GameOptionsForm__m_addTextFields_0 :: proc(this: i64) -> i64 {
         l_textField: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N70483 := true;
+            jfirst_N70528 := true;
             for {
-                if !jfirst_N70483 {
+                if !jfirst_N70528 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70483 = false;
+                jfirst_N70528 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameConfigurationTextInput = jm_get_1(l_hashtable, jr_aget(l_objectArray, l_index));
             if jexc != 0 { break; }
@@ -157,12 +157,12 @@ GameOptionsForm__m_addConfiguration_0 :: proc(this: i64) -> i64 {
         l_gauge: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N71121 := true;
+            jfirst_N71166 := true;
             for {
-                if !jfirst_N71121 {
+                if !jfirst_N71166 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71121 = false;
+                jfirst_N71166 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameConfiguration = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -204,12 +204,12 @@ GameOptionsForm__m_save_1 :: proc(this: i64, p_abeClientInformation: i64) -> i64
         l_item: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N71862 := true;
+            jfirst_N71907 := true;
             for {
-                if !jfirst_N71862 {
+                if !jfirst_N71907 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71862 = false;
+                jfirst_N71907 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_item = jm_get_1(this, l_index);
             if jexc != 0 { break; }
@@ -246,12 +246,12 @@ GameOptionsForm__m_save_1 :: proc(this: i64, p_abeClientInformation: i64) -> i64
         l_integer: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N72639 := true;
+            jfirst_N72684 := true;
             for {
-                if !jfirst_N72639 {
+                if !jfirst_N72684 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72639 = false;
+                jfirst_N72684 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             l_integer = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

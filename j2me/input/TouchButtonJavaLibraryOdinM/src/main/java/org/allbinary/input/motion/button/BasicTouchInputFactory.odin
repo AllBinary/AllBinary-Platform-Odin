@@ -145,12 +145,12 @@ BasicTouchInputFactory__m_updateAllFromList_2 :: proc(this: i64, p_list: i64, p_
         l_touchButtonInput: i64 = 0;
         if true {
             l_index: i64 = ji(jm_size_0(l_list) - 1);
-            jfirst_N70177 := true;
+            jfirst_N70200 := true;
             for {
-                if !jfirst_N70177 {
+                if !jfirst_N70200 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N70177 = false;
+                jfirst_N70200 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_touchButtonInput = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

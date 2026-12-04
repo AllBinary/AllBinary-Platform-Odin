@@ -68,12 +68,12 @@ StringValidationUtil__m_isNumber_1 :: proc(this: i64, p_value: i64) -> i64 {
         l_numberOfDecimalPoints: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N66234 := true;
+            jfirst_N66237 := true;
             for {
-                if !jfirst_N66234 {
+                if !jfirst_N66237 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66234 = false;
+                jfirst_N66237 = false;
                 if !jt(jb(l_index < jm_length_0(l_value))) { break; }
             l_digit: i64 = jm_charAt_1(l_value, l_index);
             if jexc != 0 { break; }

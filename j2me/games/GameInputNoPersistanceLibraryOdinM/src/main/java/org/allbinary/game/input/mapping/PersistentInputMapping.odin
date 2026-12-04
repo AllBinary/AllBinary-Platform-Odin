@@ -160,12 +160,12 @@ PersistentInputMapping__m_init_1 :: proc(this: i64, p_abeClientInformation: i64)
         l_gameActionInput: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N70303 := true;
+            jfirst_N70334 := true;
             for {
-                if !jfirst_N70303 {
+                if !jfirst_N70334 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70303 = false;
+                jfirst_N70334 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_hashtable = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

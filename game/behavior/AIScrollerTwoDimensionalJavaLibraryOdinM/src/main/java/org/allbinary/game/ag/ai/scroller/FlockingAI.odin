@@ -73,12 +73,12 @@ FlockingAI__m_processAI_1 :: proc(this: i64, p_allBinaryLayerManager: i64) -> i6
         l_ownerLayerInterface: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N71491 := true;
+            jfirst_N71572 := true;
             for {
-                if !jfirst_N71491 {
+                if !jfirst_N71572 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71491 = false;
+                jfirst_N71572 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_allBinaryLayer = jm_get_1(l_list, l_index);
             if jexc != 0 { break; }

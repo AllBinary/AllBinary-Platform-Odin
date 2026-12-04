@@ -1,0 +1,60 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+package allbinary
+// jpackage org.allbinary.game.displayable.canvas
+// jimport org.allbinary.graphics.form.item.ABCustomItem
+// jimport org.allbinary.graphics.Rectangle
+// jimport org.allbinary.graphics.color.BasicColor
+// jimport org.allbinary.graphics.form.FormTypeFactory
+// jimport org.allbinary.graphics.form.ItemPaintableFactory
+// jimport org.allbinary.graphics.form.ScrollCurrentSelectionForm
+
+// jclass PreGameScrollSelectionForm extends ScrollCurrentSelectionForm
+PreGameScrollSelectionForm__sinit: i64 = 0;
+PreGameScrollSelectionForm__clinit :: proc() -> i64 {
+    if PreGameScrollSelectionForm__sinit != 0 { return 0; }
+    PreGameScrollSelectionForm__sinit = 1;
+    ScrollCurrentSelectionForm__clinit();
+    return 0;
+}
+PreGameScrollSelectionForm__initFields :: proc(this: i64) -> i64 {
+    return 0;
+}
+PreGameScrollSelectionForm__init_5 :: proc(this: i64, p_title: i64, p_items: i64, p_formPaintableFactory: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
+    l_title: i64 = p_title;
+    l_items: i64 = p_items;
+    l_formPaintableFactory: i64 = p_formPaintableFactory;
+    l_backgroundBasicColor: i64 = p_backgroundBasicColor;
+    l_foregroundBasicColor: i64 = p_foregroundBasicColor;
+        ScrollCurrentSelectionForm__init_8(this, l_title, l_items, l_formPaintableFactory, 0, 3, 0, l_backgroundBasicColor, l_foregroundBasicColor);
+        if jexc != 0 { return 0; }
+        PreGameScrollSelectionForm__initFields(this);
+    return 0;
+}
+PreGameScrollSelectionForm__new_5 :: proc(p_title: i64, p_items: i64, p_formPaintableFactory: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
+    PreGameScrollSelectionForm__clinit();
+    this := jnew(jcid_PreGameScrollSelectionForm, jsize_PreGameScrollSelectionForm);
+    PreGameScrollSelectionForm__init_5(this, p_title, p_items, p_formPaintableFactory, p_backgroundBasicColor, p_foregroundBasicColor);
+    if jexc != 0 { return 0; }
+    return this;
+}
+PreGameScrollSelectionForm__m_init_1 :: proc(this: i64, p_rectangle: i64) -> i64 {
+    l_rectangle: i64 = p_rectangle;
+        ScrollCurrentSelectionForm__m_init_2(this, l_rectangle, jgetf_TEMP_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+    return 0;
+}
+

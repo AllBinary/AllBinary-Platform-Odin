@@ -67,7 +67,7 @@ Globals__m_init_2 :: proc(this: i64, p_classLoader: i64, p_pathString: i64) -> i
         if jexc != 0 { return 0; }
         jm_setWebappPath_1(l_appUrlGlobals, l_pathString);
         if jexc != 0 { return 0; }
-        jm_init_1(Globals__uget_URLGLOBALS(this), l_appUrlGlobals);
+        URLGLOBALS__s_init_1(l_appUrlGlobals);
         if jexc != 0 { return 0; }
         WebappClassLoaderInfo__s_setLoader_1(l_classLoader);
         if jexc != 0 { return 0; }
@@ -98,7 +98,7 @@ Globals__m_init_2 :: proc(this: i64, p_classLoader: i64, p_pathString: i64) -> i
             if jexc != 0 { return 0; }
             jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jm_getWebappPath_0(Globals__uget_URLGLOBALS(this)));
+            jm_append_1(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
             if jexc != 0 { return 0; }
             jm_putF_3(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
             if jexc != 0 { return 0; }
@@ -107,7 +107,7 @@ Globals__m_init_2 :: proc(this: i64, p_classLoader: i64, p_pathString: i64) -> i
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jr_str("Webapp Path Set To: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_getWebappPath_0(Globals__uget_URLGLOBALS(this)));
+        jm_append_1(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
         if jexc != 0 { return 0; }
         jm_putF_3(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
         if jexc != 0 { return 0; }

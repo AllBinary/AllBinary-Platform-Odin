@@ -100,12 +100,12 @@ OrderedIntArrayPermutationUtil__m_factorial_1 :: proc(this: i64, p_dataLength: i
         if jt(jb(l_dataLength > 1)) {
             if true {
                 l_i: i64 = 1;
-                jfirst_N67021 := true;
+                jfirst_N67027 := true;
                 for {
-                    if !jfirst_N67021 {
+                    if !jfirst_N67027 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N67021 = false;
+                    jfirst_N67027 = false;
                     if !jt(jb(l_i <= l_dataLength)) { break; }
                 l_temp = jlmul(l_temp, l_i);
                 }
@@ -125,12 +125,12 @@ OrderedIntArrayPermutationUtil__m_generate_2 :: proc(this: i64, p_data: i64, p_v
         if jexc != 0 { return 0; }
         if true {
             l_count: i64 = 0;
-            jfirst_N67311 := true;
+            jfirst_N67317 := true;
             for {
-                if !jfirst_N67311 {
+                if !jfirst_N67317 {
                     l_count = jladd(l_count, 1);
                 }
-                jfirst_N67311 = false;
+                jfirst_N67317 = false;
                 if !jt(jb(l_count < jlsub(l_iterations, 1))) { break; }
             jm_getNext_1(this, l_data);
             if jexc != 0 { break; }
@@ -151,12 +151,12 @@ OrderedIntArrayPermutationUtil__s_main_1 :: proc(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             l_i: i64 = 0;
-            jfirst_N67647 := true;
+            jfirst_N67653 := true;
             for {
-                if !jfirst_N67647 {
+                if !jfirst_N67653 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N67647 = false;
+                jfirst_N67653 = false;
                 if !jt(jb(l_i < l_TOTAL)) { break; }
             jr_aset(l_data, l_i, l_i);
             if jexc != 0 { break; }

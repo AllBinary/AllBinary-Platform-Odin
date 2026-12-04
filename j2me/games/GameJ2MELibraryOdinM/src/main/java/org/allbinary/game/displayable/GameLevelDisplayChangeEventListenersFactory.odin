@@ -70,9 +70,9 @@ GameLevelDisplayChangeEventListenersFactory__m_clear_0 :: proc(this: i64) -> i64
         l_displayChangeEventListener: i64 = 0;
         if true {
             l_index: i64 = jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this));
-            jfirst_N67000 := true;
+            jfirst_N67013 := true;
             for {
-                jfirst_N67000 = false;
+                jfirst_N67013 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_displayChangeEventListener = jr_aget(jgetf_objectArray(GameLevelDisplayChangeEventListenersFactory__uget_list(this)), l_index);
             if jexc != 0 { break; }

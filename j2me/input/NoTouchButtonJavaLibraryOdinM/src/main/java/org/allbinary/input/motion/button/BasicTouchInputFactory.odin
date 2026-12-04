@@ -131,12 +131,12 @@ BasicTouchInputFactory__m_updateAllList_2 :: proc(this: i64, p_list: i64, p_inpu
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(jm_size_0(l_list) - 1);
-            jfirst_N69714 := true;
+            jfirst_N69737 := true;
             for {
-                if !jfirst_N69714 {
+                if !jfirst_N69737 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N69714 = false;
+                jfirst_N69737 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_touchButtonInput: i64 = jm_get_1(l_list, l_index);
             if jexc != 0 { break; }

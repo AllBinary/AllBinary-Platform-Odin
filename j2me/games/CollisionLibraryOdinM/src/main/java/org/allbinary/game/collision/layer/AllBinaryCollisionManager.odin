@@ -61,12 +61,12 @@ AllBinaryCollisionManager__m_process_3 :: proc(this: i64, p_layerManager: i64, p
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(l_startIndex + 1);
-            jfirst_N68078 := true;
+            jfirst_N68115 := true;
             for {
-                if !jfirst_N68078 {
+                if !jfirst_N68115 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68078 = false;
+                jfirst_N68115 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_collidableInterfaceCompositeInterface2: i64 = jm_getLayerAt_1(l_layerManager, l_index);
             if jexc != 0 { break; }

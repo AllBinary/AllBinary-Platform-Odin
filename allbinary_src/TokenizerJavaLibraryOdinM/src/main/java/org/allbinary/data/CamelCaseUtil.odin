@@ -76,12 +76,12 @@ CamelCaseUtil__m_getAsCamelCase_2 :: proc(this: i64, p_string: i64, p_stringBuil
         l_word: i64 = 0;
         if true {
             l_i: i64 = 0;
-            jfirst_N67183 := true;
+            jfirst_N67195 := true;
             for {
-                if !jfirst_N67183 {
+                if !jfirst_N67195 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N67183 = false;
+                jfirst_N67195 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             l_word = jm_get_1(l_list, l_i);
             if jexc != 0 { break; }

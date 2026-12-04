@@ -1,0 +1,97 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+package allbinary
+// jpackage org.allbinary.media.graphics.geography.map.drop
+// jimport org.allbinary.util.BasicArrayList
+// jimport org.allbinary.util.BasicArrayListD
+// jimport org.allbinary.game.layer.AllBinaryGameLayerManager
+// jimport org.allbinary.game.layer.AllBinaryTiledLayer
+// jimport org.allbinary.game.rand.MyRandomFactory
+// jimport org.allbinary.layer.AllBinaryLayerManager
+// jimport org.allbinary.logic.NullUtil
+// jimport org.allbinary.media.graphics.geography.map.BasicGeographicMapCellPositionFactory
+// jimport org.allbinary.media.graphics.geography.map.GeographicMapCellPosition
+// jimport org.allbinary.media.graphics.geography.map.BasicGeographicMap
+
+// jclass AnyRandomDropCellPositionGenerator extends BaseDropCellPositionGenerator
+// jfield AnyRandomDropCellPositionGenerator list geographicMapInterface
+AnyRandomDropCellPositionGenerator__sinit: i64 = 0;
+AnyRandomDropCellPositionGenerator__clinit :: proc() -> i64 {
+    if AnyRandomDropCellPositionGenerator__sinit != 0 { return 0; }
+    AnyRandomDropCellPositionGenerator__sinit = 1;
+    BaseDropCellPositionGenerator__clinit();
+    return 0;
+}
+AnyRandomDropCellPositionGenerator__initFields :: proc(this: i64) -> i64 {
+    AnyRandomDropCellPositionGenerator__uset_list(this, BasicArrayListD__new_0());
+    if jexc != 0 { return 0; }
+    AnyRandomDropCellPositionGenerator__uset_geographicMapInterface(this, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    if jexc != 0 { return 0; }
+    return 0;
+}
+AnyRandomDropCellPositionGenerator__init_0 :: proc(this: i64) -> i64 {
+    BaseDropCellPositionGenerator__init_0(this);
+    if jexc != 0 { return 0; }
+    return AnyRandomDropCellPositionGenerator__initFields(this);
+}
+AnyRandomDropCellPositionGenerator__new_0 :: proc() -> i64 {
+    AnyRandomDropCellPositionGenerator__clinit();
+    this := jnew(jcid_AnyRandomDropCellPositionGenerator, jsize_AnyRandomDropCellPositionGenerator);
+    AnyRandomDropCellPositionGenerator__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+AnyRandomDropCellPositionGenerator__m_update_2 :: proc(this: i64, p_allBinaryGameLayerManager: i64, p_geographicMapInterface: i64) -> i64 {
+    l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
+    l_geographicMapInterface: i64 = p_geographicMapInterface;
+        AnyRandomDropCellPositionGenerator__uset_geographicMapInterface(this, l_geographicMapInterface);
+        l_basicGeographicMapCellPositionFactory: i64 = jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface);
+        if jexc != 0 { return 0; }
+        l_randomFactory: i64 = MyRandomFactory__s_getInstance_0();
+        if jexc != 0 { return 0; }
+        l_tiledLayer: i64 = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface);
+        if jexc != 0 { return 0; }
+        l_total: i64 = ji(jm_getColumns_0(l_tiledLayer) * jm_getRows_0(l_tiledLayer));
+        if jexc != 0 { return 0; }
+        l_randomColumn: i64 = 0;
+        l_randomRow: i64 = 0;
+        l_geographicMapCellPosition: i64 = 0;
+        if true {
+            l_index: i64 = l_total;
+            jfirst_N67354 := true;
+            for {
+                jfirst_N67354 = false;
+                if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
+            l_randomColumn = jm_getAbsoluteNextInt_1(l_randomFactory, jm_getColumns_0(l_tiledLayer));
+            if jexc != 0 { break; }
+            l_randomRow = jm_getAbsoluteNextInt_1(l_randomFactory, jm_getRows_0(l_tiledLayer));
+            if jexc != 0 { break; }
+            l_geographicMapCellPosition = jm_getAt_2(l_basicGeographicMapCellPositionFactory, l_randomColumn, l_randomRow);
+            if jexc != 0 { break; }
+            if jt(jm_isDropAllowedAt_1(this, l_geographicMapCellPosition)) {
+                jm_add_1(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
+                if jexc != 0 { break; }
+            }
+            }
+        }
+        if jexc != 0 { return 0; }
+    return 0;
+}
+AnyRandomDropCellPositionGenerator__m_processTick_1 :: proc(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+    l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    return 0;
+}
+

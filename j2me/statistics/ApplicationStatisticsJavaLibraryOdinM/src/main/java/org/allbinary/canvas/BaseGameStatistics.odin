@@ -192,24 +192,24 @@ BaseGameStatistics__m_toStringAt_1 :: proc(this: i64, p_totalTime: i64) -> i64 {
     l_totalTime: i64 = p_totalTime;
         l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_strOf(jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 0)));
+        jm_append_1(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 0));
         if jexc != 0 { return 0; }
         jm_appendlong_1(l_stringBuffer, l_totalTime);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_strOf(jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 2)));
+        jm_append_1(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 2));
         if jexc != 0 { return 0; }
         jm_appendlong_1(l_stringBuffer, BaseGameStatistics__uget_totalFrames(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_strOf(jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 4)));
+        jm_append_1(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 4));
         if jexc != 0 { return 0; }
         jm_appendlong_1(l_stringBuffer, jldiv(BaseGameStatistics__uget_totalFrames(this), l_totalTime));
         if jexc != 0 { return 0; }
         if jt(jb(BaseGameStatistics__uget_totalRefreshes(this) > 0)) {
-            jm_append_1(l_stringBuffer, jr_strOf(jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 6)));
+            jm_append_1(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 6));
             if jexc != 0 { return 0; }
             jm_appendlong_1(l_stringBuffer, BaseGameStatistics__uget_totalRefreshes(this));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jr_strOf(jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 8)));
+            jm_append_1(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 8));
             if jexc != 0 { return 0; }
             jm_appendlong_1(l_stringBuffer, jldiv(BaseGameStatistics__uget_totalRefreshes(this), l_totalTime));
             if jexc != 0 { return 0; }

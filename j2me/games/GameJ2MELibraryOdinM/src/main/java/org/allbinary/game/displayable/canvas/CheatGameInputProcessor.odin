@@ -71,12 +71,12 @@ CheatGameInputProcessor__m_update_0 :: proc(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 l_index: i64 = 0;
-                jfirst_N75082 := true;
+                jfirst_N75211 := true;
                 for {
-                    if !jfirst_N75082 {
+                    if !jfirst_N75211 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N75082 = false;
+                    jfirst_N75211 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_anyType: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
                 if jexc != 0 { break; }

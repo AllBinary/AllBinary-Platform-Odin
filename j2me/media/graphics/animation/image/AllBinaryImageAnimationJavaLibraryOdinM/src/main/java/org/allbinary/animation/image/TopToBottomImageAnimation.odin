@@ -89,7 +89,7 @@ TopToBottomImageAnimation__m_setFrame_1 :: proc(this: i64, p_index: i64) -> i64 
     return 0;
 }
 TopToBottomImageAnimation__m_update_0 :: proc(this: i64) -> i64 {
-        TopToBottomImageAnimation__uset_currentHeight(this, jldiv(jlmul(jm_getDrawHeight_0(this), jm_getFrame_0(this)), jm_getSize_0(this)));
+        TopToBottomImageAnimation__uset_currentHeight(this, jidiv(ji(jm_getDrawHeight_0(this) * jm_getFrame_0(this)), jm_getSize_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
