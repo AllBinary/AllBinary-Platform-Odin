@@ -73,16 +73,16 @@ ArcedMultiBeamWeaponPart__m_processScore_5 :: proc(this: i64, p_allbinaryLayerMa
         l_weaponLayer: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N71463 := true;
+            jfirst_N66692 := true;
             for {
-                if !jfirst_N71463 {
+                if !jfirst_N66692 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71463 = false;
+                jfirst_N66692 = false;
                 if !jt(jb(l_index < ArcedMultiBeamWeaponPart__uget_total(this))) { break; }
             l_weaponLayer = jm_getInstanceWeaponLayer_8(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji(l_minAngle + l_increment)), l_otherAngle, l_weaponProperties, l_scoreableInterface);
             if jexc != 0 { break; }
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+            jm_append_1(l_allbinaryLayerManager, l_weaponLayer);
             if jexc != 0 { break; }
             l_next = ji(l_next + l_increment);
             }

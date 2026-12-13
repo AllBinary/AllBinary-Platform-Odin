@@ -94,7 +94,7 @@ AllBinaryMidlet__m_setDisplay_1 :: proc(this: i64, p_newDisplay: i64) -> i64 {
         l_title: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
         if jt(jb(l_newDisplay != NullCanvas__sget_NULL_CANVAS())) {
-            l_title = jm_getTitle_0(l_newDisplay);
+            l_title = jr_displayTitle(jm_getTitle_0(l_newDisplay));
             if jexc != 0 { return 0; }
             jm_putF_3(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(jm_append_1(jm_append_1(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this));
             if jexc != 0 { return 0; }

@@ -72,7 +72,7 @@ BasicProjectileWeaponPart__m_processScore_5 :: proc(this: i64, p_allbinaryLayerM
     l_scoreableInterface: i64 = p_scoreableInterface;
         l_weaponLayer: i64 = jm_getInstanceWeaponLayer_8(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
         if jexc != 0 { return 0; }
-        jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+        jm_append_1(l_allbinaryLayerManager, l_weaponLayer);
         if jexc != 0 { return 0; }
     return 0;
 }

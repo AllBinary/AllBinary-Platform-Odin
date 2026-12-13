@@ -63,19 +63,19 @@ DropLayerProcessor__m_process_1 :: proc(this: i64, p_allBinaryLayerManager: i64)
         l_dropLayerInterface: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N68221 := true;
+            jfirst_N66017 := true;
             for {
-                if !jfirst_N68221 {
+                if !jfirst_N66017 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68221 = false;
+                jfirst_N66017 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_layerInterface = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
             l_dropLayerInterface = l_layerInterface;
             l_layerInterface = jm_getDroppedLayer_0(l_dropLayerInterface);
             if jexc != 0 { break; }
-            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface));
+            jm_append_1(l_allBinaryLayerManager, l_layerInterface);
             if jexc != 0 { break; }
             }
         }
