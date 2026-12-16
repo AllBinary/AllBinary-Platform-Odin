@@ -80,7 +80,7 @@ SelectionHudPaintable__m_updateMeasurement_1 :: proc(this: i64, p_graphics: i64)
         if jexc != 0 { return 0; }
         l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
-        jm_setHeight_1(this, jladd(jgetf_STANDARD_BUTTON_SIZE(l_commonButtons), jm_getHeight_0(l_font)));
+        jm_setHeight_1(this, ji(jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getHeight_0(l_font)));
         if jexc != 0 { return 0; }
         SelectionHudPaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -93,7 +93,7 @@ SelectionHudPaintable__m_update_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         l_displayInfoSingleton: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        SelectionHudPaintable__uset_x(this, jladd(jgetf_STANDARD_BUTTON_SIZE(l_commonButtons), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper)));
+        SelectionHudPaintable__uset_x(this, ji(jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper)));
         if jexc != 0 { return 0; }
         SelectionHudPaintable__uset_textX(this, ji(jm_getX_0(this) + 4));
         if jexc != 0 { return 0; }

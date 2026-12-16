@@ -186,12 +186,12 @@ RTSPlayerGameInput__m_processInput_1 :: proc(this: i64, p_layerManager: i64) -> 
             l_key: i64 = 0;
             if true {
                 l_index: i64 = 0;
-                jfirst_N80271 := true;
+                jfirst_N100867 := true;
                 for {
-                    if !jfirst_N80271 {
+                    if !jfirst_N100867 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N80271 = false;
+                    jfirst_N100867 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_gameKeyEvent: i64 = jm_get_1(RTSPlayerGameInput__uget_inputList(this), l_index);
                 if jexc != 0 { break; }
@@ -295,12 +295,12 @@ RTSPlayerGameInput__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {
         if jt(jb(jm_size_0(l_list) > 0)) {
             if true {
                 l_index: i64 = ji(jm_size_0(l_list) - 1);
-                jfirst_N82800 := true;
+                jfirst_N103396 := true;
                 for {
-                    if !jfirst_N82800 {
+                    if !jfirst_N103396 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N82800 = false;
+                    jfirst_N103396 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 l_rtsLayer: i64 = jm_get_1(l_list, l_index);
                 if jexc != 0 { break; }
@@ -308,7 +308,7 @@ RTSPlayerGameInput__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {
                 if jexc != 0 { break; }
                 l_height = jm_getHeight_0(l_rtsLayer);
                 if jexc != 0 { break; }
-                jm_drawRect_4(l_graphics, jlsub(jm_getXP_0(l_rtsLayer), jm_getXP_0(l_allBinaryTiledLayer)), jlsub(jm_getYP_0(l_rtsLayer), jm_getYP_0(l_allBinaryTiledLayer)), l_width, l_height);
+                jm_drawRect_4(l_graphics, ji(jm_getXP_0(l_rtsLayer) - jm_getXP_0(l_allBinaryTiledLayer)), ji(jm_getYP_0(l_rtsLayer) - jm_getYP_0(l_allBinaryTiledLayer)), l_width, l_height);
                 if jexc != 0 { break; }
                 }
             }

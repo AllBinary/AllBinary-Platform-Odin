@@ -71,7 +71,7 @@ DisposalUtil__m_disposeImage_1 :: proc(this: i64, p_image: i64) -> i64 {
 DisposalUtil__m_disposeResource_1 :: proc(this: i64, p_resource: i64) -> i64 {
     l_resource: i64 = p_resource;
         if jt(jnot(jm_isDisposed_0(l_resource))) {
-            jr_println(jr_strOf(jgetf_CLOSE(DisposalUtil__uget_commonStrings(this))));
+            jr_println(jgetf_CLOSE(DisposalUtil__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
             jm_dispose_0(l_resource);
             if jexc != 0 { return 0; }

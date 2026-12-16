@@ -59,7 +59,7 @@ WaypointBehaviorBase__new_0 :: proc() -> i64 {
     return this;
 }
 WaypointBehaviorBase__m_getName_0 :: proc(this: i64) -> i64 {
-        { return jr_classNameOf(this); }
+        { return Class__m_getName_0(Object__m_getClass_0(this)); }
     return 0;
 }
 WaypointBehaviorBase__m_isRunning_0 :: proc(this: i64) -> i64 {

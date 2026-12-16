@@ -80,9 +80,9 @@ VelocityWidget__m_updateMeasurement_1 :: proc(this: i64, p_graphics: i64) -> i64
         if jexc != 0 { return 0; }
         BasicHud__m_updateMeasurement_1(this, l_graphics);
         if jexc != 0 { return 0; }
-        VelocityWidget__uset_offset(this, jladd(MyFontProcessor__s_defaultStringWidth_2(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))), MyFontProcessor__s_defaultStringWidth_2(l_font, 2)));
+        VelocityWidget__uset_offset(this, ji(MyFontProcessor__s_defaultStringWidth_2(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) + MyFontProcessor__s_defaultStringWidth_2(l_font, 2)));
         if jexc != 0 { return 0; }
-        VelocityWidget__uset_offset2(this, jlsub(ji(VelocityWidget__uget_offset(this) - MyFontProcessor__s_defaultStringWidth_2(l_font, VelocityWidget__uget_totalDigits(this))), MyFontProcessor__s_defaultStringWidth_2(l_font, 2)));
+        VelocityWidget__uset_offset2(this, ji(ji(VelocityWidget__uget_offset(this) - MyFontProcessor__s_defaultStringWidth_2(l_font, VelocityWidget__uget_totalDigits(this))) - MyFontProcessor__s_defaultStringWidth_2(l_font, 2)));
         if jexc != 0 { return 0; }
     return 0;
 }

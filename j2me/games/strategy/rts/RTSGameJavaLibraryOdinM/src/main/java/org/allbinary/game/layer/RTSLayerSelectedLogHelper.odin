@@ -156,7 +156,7 @@ RTSLayerSelectedLogHelper__m_turnTo_8 :: proc(this: i64, p_associatedAdvancedRTS
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jgetf_FORWARD_SLASH(RTSLayerSelectedLogHelper__uget_commonSeps(this)));
         if jexc != 0 { return 0; }
-        jm_appendshort_1(l_stringBuffer, jr_i16(jm_getValue_0(l_movementAngle)));
+        jm_appendshort_1(l_stringBuffer, jm_getValue_0(l_movementAngle));
         if jexc != 0 { return 0; }
         if jt(jb(l_angleInfo != 0)) {
             l_angleIncrement: i64 = jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo));
@@ -237,7 +237,7 @@ RTSLayerSelectedLogHelper__m_rotateRight_1 :: proc(this: i64, p_associatedAdvanc
 RTSLayerSelectedLogHelper__m_handle_2 :: proc(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_movementAngle: i64) -> i64 {
     l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     l_movementAngle: i64 = p_movementAngle;
-        jm_putF_3(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendshort_1(jm_append_1(jm_append_1(jm_append_1(jm_append_1(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - movementAngle: ")), jgetf_name(l_movementAngle)), jgetf_FORWARD_SLASH(RTSLayerSelectedLogHelper__uget_commonSeps(this))), jr_i16(jm_getValue_0(l_movementAngle)))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
+        jm_putF_3(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendshort_1(jm_append_1(jm_append_1(jm_append_1(jm_append_1(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - movementAngle: ")), jgetf_name(l_movementAngle)), jgetf_FORWARD_SLASH(RTSLayerSelectedLogHelper__uget_commonSeps(this))), jm_getValue_0(l_movementAngle))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }

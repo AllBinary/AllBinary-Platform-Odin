@@ -44,7 +44,7 @@ BaseDropCellPositionGenerator__new_0 :: proc() -> i64 {
     return this;
 }
 BaseDropCellPositionGenerator__m_getName_0 :: proc(this: i64) -> i64 {
-        { return jr_classNameOf(this); }
+        { return Class__m_getName_0(Object__m_getClass_0(this)); }
     return 0;
 }
 BaseDropCellPositionGenerator__m_update_2 :: proc(this: i64, p_allBinaryGameLayerManager: i64, p_geographicMapInterface: i64) -> i64 {

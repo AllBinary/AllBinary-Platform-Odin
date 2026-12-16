@@ -86,9 +86,9 @@ ImageModifierUtil__m_setColor_4 :: proc(this: i64, p_unusedOriginalImage: i64, p
             l_newBufferedImage = jm_getImage_0(l_swtImage);
             if jexc != 0 { return 0; }
         }
-        l_r: i64 = jr_i16(jgetf_red(l_basicColor));
-        l_g: i64 = jr_i16(jgetf_green(l_basicColor));
-        l_b: i64 = jr_i16(jgetf_blue(l_basicColor));
+        l_r: i64 = jgetf_red(l_basicColor);
+        l_g: i64 = jgetf_green(l_basicColor);
+        l_b: i64 = jgetf_blue(l_basicColor);
         l_width: i64 = jm_getWidth_0(l_image);
         if jexc != 0 { return 0; }
         l_height: i64 = jm_getHeight_0(l_image);
@@ -102,21 +102,21 @@ ImageModifierUtil__m_setColor_4 :: proc(this: i64, p_unusedOriginalImage: i64, p
             l_index3: i64 = 0;
             if true {
                 l_index: i64 = 0;
-                jfirst_N70556 := true;
+                jfirst_N72276 := true;
                 for {
-                    if !jfirst_N70556 {
+                    if !jfirst_N72276 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70556 = false;
+                    jfirst_N72276 = false;
                     if !jt(jb(l_index < l_width)) { break; }
                 if true {
                     l_index2: i64 = 0;
-                    jfirst_N70564 := true;
+                    jfirst_N72284 := true;
                     for {
-                        if !jfirst_N70564 {
+                        if !jfirst_N72284 {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        jfirst_N70564 = false;
+                        jfirst_N72284 = false;
                         if !jt(jb(l_index2 < l_height)) { break; }
                     l_index3 = ji((ji(l_index2 * jgetf_bytesPerLine(l_imageData))) + (ji(l_index * 4)));
                     l_rx = jishl(((jr_aget(jgetf_data(l_imageData), l_index3) & 0xFF)), 16);
@@ -185,12 +185,12 @@ ImageModifierUtil__m_changeColor_4 :: proc(this: i64, p_unusedOriginalImage: i64
             l_size: i64 = jr_alen(jgetf_data(l_imageData));
             if true {
                 l_index: i64 = 0;
-                jfirst_N72551 := true;
+                jfirst_N74271 := true;
                 for {
-                    if !jfirst_N72551 {
+                    if !jfirst_N74271 {
                         l_index = ji(l_index + 4);
                     }
-                    jfirst_N72551 = false;
+                    jfirst_N74271 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_rx = jishl(((jr_aget(jgetf_data(l_imageData), l_index) & 0xFF)), 16);
                 if jexc != 0 { break; }
@@ -259,12 +259,12 @@ ImageModifierUtil__m_getImageArray_1 :: proc(this: i64, p_originalImageArray: i6
             l_originalImage: i64 = 0;
             if true {
                 l_index: i64 = 0;
-                jfirst_N74314 := true;
+                jfirst_N76034 := true;
                 for {
-                    if !jfirst_N74314 {
+                    if !jfirst_N76034 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N74314 = false;
+                    jfirst_N76034 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_originalImage = jr_aget(l_originalImageArray, l_index);
                 if jexc != 0 { break; }

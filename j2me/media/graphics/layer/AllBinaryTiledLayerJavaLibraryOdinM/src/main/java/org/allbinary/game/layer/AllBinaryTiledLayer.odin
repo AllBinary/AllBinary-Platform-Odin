@@ -96,21 +96,21 @@ AllBinaryTiledLayer__m_setCells_1 :: proc(this: i64, p_mapTwoDArray: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             l_col: i64 = 0;
-            jfirst_N67861 := true;
+            jfirst_N68491 := true;
             for {
-                if !jfirst_N67861 {
+                if !jfirst_N68491 {
                     l_col = ji(l_col + 1);
                 }
-                jfirst_N67861 = false;
+                jfirst_N68491 = false;
                 if !jt(jb(l_col < l_columns)) { break; }
             if true {
                 l_row: i64 = 0;
-                jfirst_N67869 := true;
+                jfirst_N68499 := true;
                 for {
-                    if !jfirst_N67869 {
+                    if !jfirst_N68499 {
                         l_row = ji(l_row + 1);
                     }
-                    jfirst_N67869 = false;
+                    jfirst_N68499 = false;
                     if !jt(jb(l_row < l_rows)) { break; }
                 jm_setCell_3(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col));
                 if jexc != 0 { break; }
@@ -132,21 +132,21 @@ AllBinaryTiledLayer__m_updateCells_3 :: proc(this: i64, p_mapTwoDArray: i64, p_f
         if jexc != 0 { return 0; }
         if true {
             l_col: i64 = 0;
-            jfirst_N68219 := true;
+            jfirst_N68849 := true;
             for {
-                if !jfirst_N68219 {
+                if !jfirst_N68849 {
                     l_col = ji(l_col + 1);
                 }
-                jfirst_N68219 = false;
+                jfirst_N68849 = false;
                 if !jt(jb(l_col < l_columns)) { break; }
             if true {
                 l_row: i64 = 0;
-                jfirst_N68227 := true;
+                jfirst_N68857 := true;
                 for {
-                    if !jfirst_N68227 {
+                    if !jfirst_N68857 {
                         l_row = ji(l_row + 1);
                     }
-                    jfirst_N68227 = false;
+                    jfirst_N68857 = false;
                     if !jt(jb(l_row < l_rows)) { break; }
                 if jt(jb(l_fromTileId == jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))) {
                     jr_aset(jr_aget(l_mapTwoDArray, l_row), l_col, l_toTileId);
@@ -163,7 +163,7 @@ AllBinaryTiledLayer__m_updateCells_3 :: proc(this: i64, p_mapTwoDArray: i64, p_f
     return 0;
 }
 AllBinaryTiledLayer__m_getName_0 :: proc(this: i64) -> i64 {
-        { return jr_classNameOf(this); }
+        { return Class__m_getName_0(Object__m_getClass_0(this)); }
     return 0;
 }
 AllBinaryTiledLayer__m_paint_1 :: proc(this: i64, p_graphics: i64) -> i64 {

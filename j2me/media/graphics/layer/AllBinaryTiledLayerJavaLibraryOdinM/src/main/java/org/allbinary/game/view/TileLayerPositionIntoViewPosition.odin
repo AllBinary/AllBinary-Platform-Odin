@@ -48,15 +48,15 @@ TileLayerPositionIntoViewPosition__new_0 :: proc() -> i64 {
     return this;
 }
 TileLayerPositionIntoViewPosition__m_getX_0 :: proc(this: i64) -> i64 {
-        { return jlsub(ViewPosition__m_getX_0(this), jm_getXP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this))); }
+        { return ji(ViewPosition__m_getX_0(this) - jm_getXP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this))); }
     return 0;
 }
 TileLayerPositionIntoViewPosition__m_getY_0 :: proc(this: i64) -> i64 {
-        { return jlsub(ViewPosition__m_getY_0(this), jm_getYP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this))); }
+        { return ji(ViewPosition__m_getY_0(this) - jm_getYP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this))); }
     return 0;
 }
 TileLayerPositionIntoViewPosition__m_getZ_0 :: proc(this: i64) -> i64 {
-        { return jlsub(ViewPosition__m_getZ_0(this), jm_getZP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this))); }
+        { return ji(ViewPosition__m_getZ_0(this) - jm_getZP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this))); }
     return 0;
 }
 TileLayerPositionIntoViewPosition__m_setTiledLayer_1 :: proc(this: i64, p_tiledLayer: i64) -> i64 {

@@ -248,12 +248,12 @@ BuildingRTSFormInput__m_attemptBuild_4 :: proc(this: i64, p_rtsPlayerLayerInterf
         l_geographicMapCellType: i64 = 0;
         if true {
             l_index: i64 = ji(jm_size_0(l_occupyList) - 1);
-            jfirst_N84400 := true;
+            jfirst_N100568 := true;
             for {
-                if !jfirst_N84400 {
+                if !jfirst_N100568 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N84400 = false;
+                jfirst_N100568 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_geographicMapCompositeInterface: i64 = l_layerManager;
             l_geographicMapInterface: i64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0);
@@ -365,7 +365,7 @@ BuildingRTSFormInput__m_add_3 :: proc(this: i64, p_rtsPlayerLayerInterface: i64,
         if jexc != 0 { return 0; }
         jm_setSelectedRTSLayer_2(l_rtsPlayerGameInput, l_layerInterface, jm_getSelectedGeographicCellPosition_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_layerManager, jr_strOf(l_layerInterface));
+        jm_append_1(l_layerManager, l_layerInterface);
         if jexc != 0 { return 0; }
         jm_add_1(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0());
         if jexc != 0 { return 0; }

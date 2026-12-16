@@ -80,9 +80,9 @@ UpgradableRTSLayerHudPaintable__m_update_0 :: proc(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         l_commonButtons: i64 = CommonButtons__s_getInstance_0();
         if jexc != 0 { return 0; }
-        UpgradableRTSLayerHudPaintable__uset_costY(this, (jladd(UpgradableRTSLayerHudPaintable__uget_y(this), jgetf_STANDARD_BUTTON_SIZE(l_commonButtons))));
-        UpgradableRTSLayerHudPaintable__uset_costY1(this, (ji(jladd(UpgradableRTSLayerHudPaintable__uget_y(this), jgetf_STANDARD_BUTTON_SIZE(l_commonButtons)) - UpgradableRTSLayerHudPaintable__uget_charHeight(this))));
-        UpgradableRTSLayerHudPaintable__uset_percentCompleteX2(this, ji(jladd(UpgradableRTSLayerHudPaintable__uget_imageX(this), jgetf_STANDARD_BUTTON_SIZE(l_commonButtons)) - UpgradableRTSLayerHudPaintable__uget_charWidth(this)));
+        UpgradableRTSLayerHudPaintable__uset_costY(this, (ji(UpgradableRTSLayerHudPaintable__uget_y(this) + jgetf_STANDARD_BUTTON_SIZE(l_commonButtons))));
+        UpgradableRTSLayerHudPaintable__uset_costY1(this, (ji(ji(UpgradableRTSLayerHudPaintable__uget_y(this) + jgetf_STANDARD_BUTTON_SIZE(l_commonButtons)) - UpgradableRTSLayerHudPaintable__uget_charHeight(this))));
+        UpgradableRTSLayerHudPaintable__uset_percentCompleteX2(this, ji(ji(UpgradableRTSLayerHudPaintable__uget_imageX(this) + jgetf_STANDARD_BUTTON_SIZE(l_commonButtons)) - UpgradableRTSLayerHudPaintable__uget_charWidth(this)));
         l_displayInfoSingleton: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
         if jt(jb(jm_getLastWidth_0(l_displayInfoSingleton) > 320)) {

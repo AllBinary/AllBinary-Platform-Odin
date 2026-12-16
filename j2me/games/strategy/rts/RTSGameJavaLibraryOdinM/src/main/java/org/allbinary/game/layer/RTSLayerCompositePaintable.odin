@@ -58,7 +58,7 @@ RTSLayerCompositePaintable__new_1 :: proc(p_upgradableRTSLayerHudPaintable: i64)
 RTSLayerCompositePaintable__m_update_1 :: proc(this: i64, p_rtsLayer: i64) -> i64 {
     l_rtsLayer: i64 = p_rtsLayer;
         if jt(jm_isUpgradeable_0(l_rtsLayer)) {
-            jm_setUpgradeCost_1(this, jm_toString_0(jm_appendint_1(jm_append_1(StringMaker__new_0(), RTSLayerCompositePaintable__uget_UPGRADE(this)), ji(jm_getUpgradeCost_0(l_rtsLayer)))));
+            jm_setUpgradeCost_1(this, jm_toString_0(jm_appendint_1(jm_append_1(StringMaker__new_0(), RTSLayerCompositePaintable__uget_UPGRADE(this)), jm_getUpgradeCost_0(l_rtsLayer))));
             if jexc != 0 { return 0; }
         } else {
             jm_setUpgradeCost_1(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));

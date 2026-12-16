@@ -121,11 +121,11 @@ ImageCopyUtil__m_createImage_1 :: proc(this: i64, p_originalImage: i64) -> i64 {
         l_image: i64 = 0;
         if jt(jm_isMutable_0(l_originalImage2)) {
             l_originalMutableImage: i64 = l_originalImage2;
-            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1(jm_getImageData_0(jgetf_image(l_originalMutableImage))));
+            l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1(jm_getImageData_0(jgetf_image(l_originalMutableImage))));
             if jexc != 0 { return 0; }
         } else {
             l_originalImmutableImage: i64 = l_originalImage2;
-            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1(jm_getImageData_0(jgetf_image(l_originalImmutableImage))));
+            l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1(jm_getImageData_0(jgetf_image(l_originalImmutableImage))));
             if jexc != 0 { return 0; }
         }
         l_image = SwtOpenGLESImageBridge__s_addImage_2(ImageCopyUtil__uget_openGLUtil(this), l_image);
@@ -163,7 +163,7 @@ ImageCopyUtil__m_createImageWH_4 :: proc(this: i64, p_originalImage: i64, p_widt
                 if jexc != 0 { return 0; }
                 l_imageData: i64 = jm_scaledTo_2(l_imageData2, l_width, l_height);
                 if jexc != 0 { return 0; }
-                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_b_1(l_imageData));
+                l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_b_1(l_imageData));
                 if jexc != 0 { return 0; }
             } else {
                 l_image = SwtMutableImage__new_2(jm_getName_0(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage));
@@ -177,7 +177,7 @@ ImageCopyUtil__m_createImageWH_4 :: proc(this: i64, p_originalImage: i64, p_widt
                 if jt(jb(jt(jb(l_width > 0)) && jt(jb(l_height > 0)))) {
                     l_imageData: i64 = jm_scaledTo_2(l_imageData2, l_width, l_height);
                     if jexc != 0 { return 0; }
-                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_b_1(l_imageData));
+                    l_image = SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_b_1(l_imageData));
                     if jexc != 0 { return 0; }
                 } else {
                     jm_putF_3(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_UNABLE(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)));
@@ -225,8 +225,8 @@ ImageCopyUtil__m_createImage2_4 :: proc(this: i64, p_originalImage: i64, p_width
                 jsetf_scaleX(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleX(l_openGLESImageProperties)) * jf(jd(0.75)))));
                 jsetf_scaleY(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleY(l_openGLESImageProperties)) * jf(jd(0.75)))));
                 if jt(jb(jirem(jm_getHeight_0(l_originalImage), 2) != 0)) {
-                    jsetf_scaleX2(l_openGLESImageProperties, jladd(jgetf_scaleX2(l_openGLESImageProperties), jd2f(jd(jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLWidth)))))));
-                    jsetf_scaleY2(l_openGLESImageProperties, jladd(jgetf_scaleY2(l_openGLESImageProperties), jd2f(jd(jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLHeight)))))));
+                    jsetf_scaleX2(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleX2(l_openGLESImageProperties)) + jf(jd2f(jd(jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLWidth)))))))));
+                    jsetf_scaleY2(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleY2(l_openGLESImageProperties)) + jf(jd2f(jd(jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLHeight)))))))));
                 }
                 l_image = SwtOpenGLESImageBridge__s_asImage_1(l_openGLESImage);
                 if jexc != 0 { return 0; }
@@ -245,9 +245,9 @@ ImageCopyUtil__m_createImage2_4 :: proc(this: i64, p_originalImage: i64, p_width
                     jsetf_openGLESImageTranslate(l_openGLESImage, OpenGLESDeviceImageTranslate__new_0());
                     if jexc != 0 { return 0; }
                     l_openGLESDeviceImageTranslate: i64 = jgetf_openGLESImageTranslate(l_openGLESImage);
-                    jsetf_translateX(l_openGLESDeviceImageTranslate, jldiv(jd2f(jd(jf(jm_getLastWidth_0(l_displayInfoSingleton)) / jf(jd(1.4)))), jgetf_scaleX(l_openGLESImageProperties)));
+                    jsetf_translateX(l_openGLESDeviceImageTranslate, jd2f(jd(jf(jd2f(jd(jf(jd2f(jl2d(jm_getLastWidth_0(l_displayInfoSingleton)))) / jf(jd(1.4))))) / jf(jgetf_scaleX(l_openGLESImageProperties)))));
                     if jexc != 0 { return 0; }
-                    jsetf_translateY(l_openGLESDeviceImageTranslate, jldiv(jidiv(jm_getLastHeight_0(l_displayInfoSingleton), 4), jgetf_scaleY(l_openGLESImageProperties)));
+                    jsetf_translateY(l_openGLESDeviceImageTranslate, jd2f(jd(jf(jd2f(jl2d(jidiv(jm_getLastHeight_0(l_displayInfoSingleton), 4)))) / jf(jgetf_scaleY(l_openGLESImageProperties)))));
                     if jexc != 0 { return 0; }
                     jsetf_scaleX(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleX(l_openGLESImageProperties)) * jf(jd(0.25)))));
                     jsetf_scaleY(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleY(l_openGLESImageProperties)) * jf(jd(0.25)))));
@@ -258,7 +258,7 @@ ImageCopyUtil__m_createImage2_4 :: proc(this: i64, p_originalImage: i64, p_width
                         jsetf_openGLESImageTranslate(l_openGLESImage, OpenGLESDeviceImageTranslate__new_0());
                         if jexc != 0 { return 0; }
                         l_openGLESDeviceImageTranslate: i64 = jgetf_openGLESImageTranslate(l_openGLESImage);
-                        jsetf_translateX(l_openGLESDeviceImageTranslate, jldiv(jidiv(ji(0 - jm_getLastWidth_0(l_displayInfoSingleton)), 40), jgetf_scaleX(l_openGLESImageProperties)));
+                        jsetf_translateX(l_openGLESDeviceImageTranslate, jd2f(jd(jf(jd2f(jl2d(jidiv(ji(0 - jm_getLastWidth_0(l_displayInfoSingleton)), 40)))) / jf(jgetf_scaleX(l_openGLESImageProperties)))));
                         if jexc != 0 { return 0; }
                     }
                     if jt(jm_startsWith_1(jm_getName_0(l_image), ImageCopyUtil__uget_LEADERBOARD(this))) {
@@ -278,7 +278,7 @@ ImageCopyUtil__m_createImage2_4 :: proc(this: i64, p_originalImage: i64, p_width
                     if jexc != 0 { return 0; }
                     l_imageData: i64 = jm_scaledTo_2(l_imageData2, l_width, l_height);
                     if jexc != 0 { return 0; }
-                    l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_b_1(l_imageData));
+                    l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_b_1(l_imageData));
                     if jexc != 0 { return 0; }
                 } else {
                     l_image = SwtMutableImage__new_2(jm_getName_0(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage));
@@ -291,7 +291,7 @@ ImageCopyUtil__m_createImage2_4 :: proc(this: i64, p_originalImage: i64, p_width
                     if jexc != 0 { return 0; }
                     l_imageData: i64 = jm_scaledTo_2(l_imageData2, l_width, l_height);
                     if jexc != 0 { return 0; }
-                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_b_1(l_imageData));
+                    l_image = SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_b_1(l_imageData));
                     if jexc != 0 { return 0; }
                 } else {
                     l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1(l_originalImmutableImage));
@@ -345,35 +345,35 @@ ImageCopyUtil__m_createImageScale_3 :: proc(this: i64, p_originalImage: i64, p_c
             if jexc != 0 { return 0; }
             if true {
                 l_i: i64 = 0;
-                jfirst_N86317 := true;
+                jfirst_N93171 := true;
                 for {
-                    if !jfirst_N86317 {
+                    if !jfirst_N93171 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N86317 = false;
+                    jfirst_N93171 = false;
                     if !jt(jb(l_i < l_height)) { break; }
-                jm_getPixels_5(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)));
+                jm_getPixels_b_5(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)));
                 if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { return 0; }
             if true {
                 l_index: i64 = l_halfWidthDelta;
-                jfirst_N86467 := true;
+                jfirst_N93321 := true;
                 for {
-                    if !jfirst_N86467 {
+                    if !jfirst_N93321 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N86467 = false;
+                    jfirst_N93321 = false;
                     if !jt(jb(l_index < l_width)) { break; }
                 if true {
                     l_index2: i64 = l_halfHeightDelta;
-                    jfirst_N86475 := true;
+                    jfirst_N93329 := true;
                     for {
-                        if !jfirst_N86475 {
+                        if !jfirst_N93329 {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        jfirst_N86475 = false;
+                        jfirst_N93329 = false;
                         if !jt(jb(l_index2 < l_height)) { break; }
                     jr_aset(l_newPixelArray, ji(l_index + (ji(l_index2 * l_width))), jr_aget(l_originalPixelArray, ji((ji(l_index - l_halfWidthDelta)) + (ji((ji(l_index2 - l_halfHeightDelta)) * l_width)))));
                     if jexc != 0 { break; }
@@ -404,35 +404,35 @@ ImageCopyUtil__m_createImageScale_3 :: proc(this: i64, p_originalImage: i64, p_c
             if jexc != 0 { return 0; }
             if true {
                 l_i: i64 = 0;
-                jfirst_N85163 := true;
+                jfirst_N92017 := true;
                 for {
-                    if !jfirst_N85163 {
+                    if !jfirst_N92017 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N85163 = false;
+                    jfirst_N92017 = false;
                     if !jt(jb(l_i < l_height)) { break; }
-                jm_getPixels_5(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)));
+                jm_getPixels_b_5(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)));
                 if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { return 0; }
             if true {
                 l_index: i64 = l_halfWidthDelta;
-                jfirst_N85313 := true;
+                jfirst_N92167 := true;
                 for {
-                    if !jfirst_N85313 {
+                    if !jfirst_N92167 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N85313 = false;
+                    jfirst_N92167 = false;
                     if !jt(jb(l_index < l_width)) { break; }
                 if true {
                     l_index2: i64 = l_halfHeightDelta;
-                    jfirst_N85321 := true;
+                    jfirst_N92175 := true;
                     for {
-                        if !jfirst_N85321 {
+                        if !jfirst_N92175 {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        jfirst_N85321 = false;
+                        jfirst_N92175 = false;
                         if !jt(jb(l_index2 < l_height)) { break; }
                     jr_aset(l_newPixelArray, ji(l_index + (ji(l_index2 * l_width))), jr_aget(l_originalPixelArray, ji((ji(l_index - l_halfWidthDelta)) + (ji((ji(l_index2 - l_halfHeightDelta)) * l_width)))));
                     if jexc != 0 { break; }

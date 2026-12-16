@@ -109,7 +109,7 @@ RaceTrackRandomDropCellPositionGenerator__m_drop_2 :: proc(this: i64, p_allBinar
         if jexc != 0 { return 0; }
         jm_setTiledLayer_1(l_pickupLayer, l_tiledLayer);
         if jexc != 0 { return 0; }
-        jm_append_1(l_allBinaryLayerManager, jr_strOf(l_pickupLayer));
+        jm_append_1(l_allBinaryLayerManager, l_pickupLayer);
         if jexc != 0 { return 0; }
     return 0;
 }

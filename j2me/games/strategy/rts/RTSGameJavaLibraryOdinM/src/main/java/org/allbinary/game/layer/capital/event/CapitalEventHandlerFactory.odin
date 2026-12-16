@@ -30,12 +30,12 @@ CapitalEventHandlerFactory__clinit :: proc() -> i64 {
     {
         if true {
             l_index: i64 = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1);
-            jfirst_N67085 := true;
+            jfirst_N79435 := true;
             for {
-                if !jfirst_N67085 {
+                if !jfirst_N79435 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67085 = false;
+                jfirst_N79435 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jr_aset(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index, CapitalEventHandler__new_0());
             if jexc != 0 { break; }
@@ -63,7 +63,7 @@ CapitalEventHandlerFactory__new_0 :: proc() -> i64 {
 CapitalEventHandlerFactory__s_getInstance_1 :: proc(p_groupInterface: i64) -> i64 {
     CapitalEventHandlerFactory__clinit();
     l_groupInterface: i64 = p_groupInterface;
-        l_groupId: i64 = ji(jm_getGroupId_0(l_groupInterface));
+        l_groupId: i64 = jm_getGroupId_0(l_groupInterface);
         if jexc != 0 { return 0; }
         { return jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_groupId); }
     return 0;
@@ -72,12 +72,12 @@ CapitalEventHandlerFactory__s_removeAll_0 :: proc() -> i64 {
     CapitalEventHandlerFactory__clinit();
         if true {
             l_index: i64 = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1);
-            jfirst_N67384 := true;
+            jfirst_N79734 := true;
             for {
-                if !jfirst_N67384 {
+                if !jfirst_N79734 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67384 = false;
+                jfirst_N79734 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_removeAllListeners_0(jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index));
             if jexc != 0 { break; }

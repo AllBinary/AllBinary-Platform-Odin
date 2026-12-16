@@ -68,7 +68,7 @@ RaceTrackGeographicMap__m_isValid_1 :: proc(this: i64, p_geographicMapCellPositi
             if jexc != 0 { return 0; }
             jm_append_1(l_stringBuffer, jr_str("Column: "));
             if jexc != 0 { return 0; }
-            jm_appendint_1(l_stringBuffer, ji(jm_getColumn_0(l_geographicMapCellPosition)));
+            jm_appendint_1(l_stringBuffer, jm_getColumn_0(l_geographicMapCellPosition));
             if jexc != 0 { return 0; }
             jm_append_1(l_stringBuffer, jr_str(" not in: "));
             if jexc != 0 { return 0; }
@@ -86,7 +86,7 @@ RaceTrackGeographicMap__m_isValid_1 :: proc(this: i64, p_geographicMapCellPositi
             if jexc != 0 { return 0; }
             jm_append_1(l_stringBuffer, jr_str("Row: "));
             if jexc != 0 { return 0; }
-            jm_appendint_1(l_stringBuffer, ji(jm_getRow_0(l_geographicMapCellPosition)));
+            jm_appendint_1(l_stringBuffer, jm_getRow_0(l_geographicMapCellPosition));
             if jexc != 0 { return 0; }
             jm_append_1(l_stringBuffer, jr_str(" not in: "));
             if jexc != 0 { return 0; }

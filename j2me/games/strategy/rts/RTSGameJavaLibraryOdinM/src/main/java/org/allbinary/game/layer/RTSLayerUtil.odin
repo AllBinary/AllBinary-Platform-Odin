@@ -95,9 +95,9 @@ RTSLayerUtil__m_downgrade_1 :: proc(this: i64, p_rtsLayer: i64) -> i64 {
         l_partInterface: i64 = 0;
         if true {
             l_index: i64 = l_size;
-            jfirst_N70332 := true;
+            jfirst_N81829 := true;
             for {
-                jfirst_N70332 = false;
+                jfirst_N81829 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_partInterface = jr_aget(l_partInterfaceArray, l_index);
             if jexc != 0 { break; }
@@ -120,9 +120,9 @@ RTSLayerUtil__m_upgrade_1 :: proc(this: i64, p_rtsLayer: i64) -> i64 {
         l_partInterface: i64 = 0;
         if true {
             l_index: i64 = l_size;
-            jfirst_N70786 := true;
+            jfirst_N82283 := true;
             for {
-                jfirst_N70786 = false;
+                jfirst_N82283 = false;
                 if !jt(jb(jr_predec(&l_index) >= 0)) { break; }
             l_partInterface = jr_aget(l_partInterfaceArray, l_index);
             if jexc != 0 { break; }
@@ -142,7 +142,7 @@ RTSLayerUtil__m_getCostExponential_1 :: proc(this: i64, p_cost: i64) -> i64 {
 }
 RTSLayerUtil__m_getWeaponPropertiesCost_1 :: proc(this: i64, p_weaponProperties: i64) -> i64 {
     l_weaponProperties: i64 = p_weaponProperties;
-        l_cost: i64 = (jladd(jladd(jm_getDamage_0(l_weaponProperties), jm_getRange_0(l_weaponProperties)), (jishr((jldiv(RTSLayerUtil__uget_MAX_RELOAD_TIME(this), jm_getReloadTime_0(l_weaponProperties))), 1))));
+        l_cost: i64 = (jladd(ji(jm_getDamage_0(l_weaponProperties) + jm_getRange_0(l_weaponProperties)), (jlshr((jldiv(RTSLayerUtil__uget_MAX_RELOAD_TIME(this), jm_getReloadTime_0(l_weaponProperties))), 1))));
         if jexc != 0 { return 0; }
         l_cost = jm_getCostExponential_1(this, l_cost);
         if jexc != 0 { return 0; }
@@ -159,12 +159,12 @@ RTSLayerUtil__m_getCost_1 :: proc(this: i64, p_rtsLayer: i64) -> i64 {
         l_weaponProperties: i64 = 0;
         if true {
             l_index: i64 = ji(l_size - 1);
-            jfirst_N71676 := true;
+            jfirst_N83173 := true;
             for {
-                if !jfirst_N71676 {
+                if !jfirst_N83173 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N71676 = false;
+                jfirst_N83173 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_partInterface = jr_aget(l_partInterfaceArray, l_index);
             if jexc != 0 { break; }
@@ -190,12 +190,12 @@ RTSLayerUtil__m_getDowngradeCost_1 :: proc(this: i64, p_rtsLayer: i64) -> i64 {
         l_currentWeaponCost: i64 = 0;
         if true {
             l_index: i64 = ji(l_size - 1);
-            jfirst_N72166 := true;
+            jfirst_N83663 := true;
             for {
-                if !jfirst_N72166 {
+                if !jfirst_N83663 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N72166 = false;
+                jfirst_N83663 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_partInterface = jr_aget(l_partInterfaceArray, l_index);
             if jexc != 0 { break; }
@@ -227,12 +227,12 @@ RTSLayerUtil__m_getUpgradeCost_1 :: proc(this: i64, p_rtsLayer: i64) -> i64 {
         l_currentWeaponCost: i64 = 0;
         if true {
             l_index: i64 = ji(l_size - 1);
-            jfirst_N72929 := true;
+            jfirst_N84426 := true;
             for {
-                if !jfirst_N72929 {
+                if !jfirst_N84426 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N72929 = false;
+                jfirst_N84426 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_partInterface = jr_aget(l_partInterfaceArray, l_index);
             if jexc != 0 { break; }
@@ -256,12 +256,12 @@ RTSLayerUtil__m_destroyAndClear_1 :: proc(this: i64, p_list: i64) -> i64 {
         l_rtsLayer: i64 = 0;
         if true {
             l_index: i64 = ji(jm_size_0(l_list) - 1);
-            jfirst_N73448 := true;
+            jfirst_N84945 := true;
             for {
-                if !jfirst_N73448 {
+                if !jfirst_N84945 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N73448 = false;
+                jfirst_N84945 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_rtsLayer = jm_get_1(l_list, l_index);
             if jexc != 0 { break; }

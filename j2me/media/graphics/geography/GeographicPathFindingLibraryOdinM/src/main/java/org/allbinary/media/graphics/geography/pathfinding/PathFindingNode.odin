@@ -72,7 +72,7 @@ PathFindingNode__m_setGeographicMapCellPositionP_1 :: proc(this: i64, p_geograph
 PathFindingNode__m_toString_0 :: proc(this: i64) -> i64 {
         l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_classNameOf(this));
+        jm_append_1(l_stringBuffer, Class__m_getName_0(Object__m_getClass_0(this)));
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()));
         if jexc != 0 { return 0; }

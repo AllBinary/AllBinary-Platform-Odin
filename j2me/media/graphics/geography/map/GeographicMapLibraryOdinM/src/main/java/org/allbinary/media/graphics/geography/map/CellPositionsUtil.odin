@@ -75,21 +75,21 @@ CellPositionsUtil__m_getAll_5 :: proc(this: i64, p_geographicMapInterface: i64, 
         }
         if true {
             l_rowIndex: i64 = 0;
-            jfirst_N67063 := true;
+            jfirst_N68172 := true;
             for {
-                if !jfirst_N67063 {
+                if !jfirst_N68172 {
                     l_rowIndex = ji(l_rowIndex + 1);
                 }
-                jfirst_N67063 = false;
+                jfirst_N68172 = false;
                 if !jt(jb(l_rowIndex < l_rows)) { break; }
             if true {
                 l_columnIndex: i64 = 0;
-                jfirst_N67071 := true;
+                jfirst_N68180 := true;
                 for {
-                    if !jfirst_N67071 {
+                    if !jfirst_N68180 {
                         l_columnIndex = ji(l_columnIndex + 1);
                     }
-                    jfirst_N67071 = false;
+                    jfirst_N68180 = false;
                     if !jt(jb(l_columnIndex < l_columns)) { break; }
                 l_geographicMapCellPosition: i64 = jm_getAt_2(l_geographicMapCellPositionFactory, ji(jm_getColumn_0(l_topRightGeographicMapCellPosition) + l_columnIndex), ji(jm_getRow_0(l_topRightGeographicMapCellPosition) + l_rowIndex));
                 if jexc != 0 { break; }
@@ -112,12 +112,12 @@ CellPositionsUtil__m_getAllSurrounding_3 :: proc(this: i64, p_geographicMapInter
         if jexc != 0 { return 0; }
         if true {
             l_index: i64 = ji(jm_size_0(l_occupyList) - 1);
-            jfirst_N67603 := true;
+            jfirst_N68712 := true;
             for {
-                if !jfirst_N67603 {
+                if !jfirst_N68712 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67603 = false;
+                jfirst_N68712 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_layerGeographicMapCellPosition: i64 = jm_get_1(l_occupyList, l_index);
             if jexc != 0 { break; }
@@ -125,12 +125,12 @@ CellPositionsUtil__m_getAllSurrounding_3 :: proc(this: i64, p_geographicMapInter
             if jexc != 0 { break; }
             if true {
                 l_index2: i64 = ji(jm_size_0(l_surroundingGeographicMapCellPositionList) - 1);
-                jfirst_N67759 := true;
+                jfirst_N68868 := true;
                 for {
-                    if !jfirst_N67759 {
+                    if !jfirst_N68868 {
                         l_index2 = ji(l_index2 - 1);
                     }
-                    jfirst_N67759 = false;
+                    jfirst_N68868 = false;
                     if !jt(jb(l_index2 >= 0)) { break; }
                 l_geographicMapCellPosition: i64 = jm_get_1(l_surroundingGeographicMapCellPositionList, l_index2);
                 if jexc != 0 { break; }
@@ -161,16 +161,16 @@ CellPositionsUtil__m_getAllSurroundingAt_3 :: proc(this: i64, p_geographicMapInt
         l_column: i64 = 0;
         if true {
             l_index: i64 = 0;
-            jfirst_N68613 := true;
+            jfirst_N69722 := true;
             for {
-                if !jfirst_N68613 {
+                if !jfirst_N69722 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68613 = false;
+                jfirst_N69722 = false;
                 if !jt(jb(l_index < 8)) { break; }
-            l_column = jladd(jm_getColumn_0(l_layerGeographicMapCellPosition), jr_aget(jr_aget(CellPositionsUtil__uget_surroundArray(this), l_index), 0));
+            l_column = ji(jm_getColumn_0(l_layerGeographicMapCellPosition) + jr_aget(jr_aget(CellPositionsUtil__uget_surroundArray(this), l_index), 0));
             if jexc != 0 { break; }
-            l_row = jladd(jm_getRow_0(l_layerGeographicMapCellPosition), jr_aget(jr_aget(CellPositionsUtil__uget_surroundArray(this), l_index), 1));
+            l_row = ji(jm_getRow_0(l_layerGeographicMapCellPosition) + jr_aget(jr_aget(CellPositionsUtil__uget_surroundArray(this), l_index), 1));
             if jexc != 0 { break; }
             if jt(jm_isOnTileLayer_2(l_tiledLayer, l_column, l_row)) {
                 l_geographicMapCellPosition: i64 = jm_getAt_2(l_geographicMapCellPositionFactory, l_column, l_row);
