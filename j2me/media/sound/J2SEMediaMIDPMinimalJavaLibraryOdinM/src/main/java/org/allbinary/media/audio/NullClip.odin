@@ -138,7 +138,7 @@ NullClip__m_getLevel_0 :: proc(this: i64) -> i64 {
     return 0;
 }
 NullClip__m_getLineInfo_0 :: proc(this: i64) -> i64 {
-        { return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT()); }
+        { return Info__new_2(Object__m_getClass_0(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT()); }
     return 0;
 }
 NullClip__m_open_0 :: proc(this: i64) -> i64 {
